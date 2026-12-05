@@ -119,7 +119,6 @@ ol.specs li .math { display: inline-block; min-width: 54px; font-weight: 400; fo
 .prose .callout { margin-top: 44px; padding: 26px 30px; border-radius: 28px; background: var(--ink); color: #e6e6e6; }
 .prose .callout ul { margin: 0 0 0 18px; }
 .prose .callout strong { color: var(--paper); }
-.prose .draft { display: inline-block; font-family: var(--mono); font-size: 12px; padding: 6px 12px; border-radius: 999px; background: #fde8e8; color: #b00; margin-bottom: 24px; }
 .prose table { border-collapse: collapse; margin: 16px 0; }
 .prose th, .prose td { padding: 8px 16px 8px 0; text-align: left; vertical-align: top; }
 

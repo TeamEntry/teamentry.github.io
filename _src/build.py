@@ -71,7 +71,7 @@ def wide(a, lang):
 def fill(s, c):
     contact = (f'<section class="contact-card"><div><h2>{c["ui"]["contact_title"]}</h2><p>{c["ui"]["contact_body"]}</p></div>'
                f'<a class="button" href="mailto:{MAIL}">{MAIL}</a></section>')
-    return (s.replace("{CONTACT}", contact).replace("{DRAFT}", c["ui"]["draft"]).replace("{MAIL}", MAIL))
+    return (s.replace("{CONTACT}", contact).replace("{MAIL}", MAIL))
 
 
 def lang_menu(up, path, lang):
