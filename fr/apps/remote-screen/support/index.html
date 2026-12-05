@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RemoteScreen Assistance | TeamEntry</title>
+<meta name="description" content="TeamEntry crée des apps gratuites pour iPhone, iPad, Mac et Android.">
+<link rel="alternate" hreflang="en" href="../../../../en/apps/remote-screen/support/"><link rel="alternate" hreflang="ko" href="../../../../ko/apps/remote-screen/support/"><link rel="alternate" hreflang="ja" href="../../../../ja/apps/remote-screen/support/"><link rel="alternate" hreflang="zh-Hans" href="../../../../zh/apps/remote-screen/support/"><link rel="alternate" hreflang="fr" href="../../../../fr/apps/remote-screen/support/">
+<link rel="icon" href="../../../../img/mark.svg">
+<link rel="stylesheet" href="../../../../site.css?v=13">
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="../../../../fr/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3H3v18h4M17 3h4v18h-4" fill="none" stroke="currentColor" stroke-width="2.6"/><rect x="9" y="9" width="6" height="6" fill="currentColor"/></svg>TeamEntry</a><span class="crumb">RemoteScreen</span>
+  <nav><a href="../../../../fr/apps/remote-screen/">Aperçu</a><a href="../../../../fr/apps/remote-screen/support/" class=on>Assistance</a><a href="../../../../fr/apps/remote-screen/privacy/">Confidentialité</a></nav>
+  <details class="lang"><summary><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18"/></svg>Français</summary><div class="menu"><a href="../../../../en/apps/remote-screen/support/" hreflang="en" lang="en">English</a><a href="../../../../ko/apps/remote-screen/support/" hreflang="ko" lang="ko">한국어</a><a href="../../../../ja/apps/remote-screen/support/" hreflang="ja" lang="ja">日本語</a><a href="../../../../zh/apps/remote-screen/support/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="../../../../fr/apps/remote-screen/support/" hreflang="fr" lang="fr" class=on>Français</a></div></details>
+</div></header>
+<main>
+<section class="doc"><div class="wrap narrow prose"><h1 class="article__title">Assistance RemoteScreen</h1>
+    <p class="article__meta">Prise en main, FAQ et contact</p>
+
+    <section class="contact-card"><div><h2>Contact</h2><p>Écrivez-nous pour signaler un bug ou poser une question.</p></div><a class="button" href="mailto:lgw9898@gmail.com">lgw9898@gmail.com</a></section>
+
+    <h2>Prise en main</h2>
+    <ol>
+      <li>Installez et ouvrez l'app RemoteScreen pour Mac sur le Mac que vous voulez voir.</li>
+      <li>
+        Sur le Mac, ouvrez <strong>Réglages Système &gt; Confidentialité et sécurité</strong> et autorisez
+        <strong>Enregistrement de l'écran et de l'audio système</strong> et <strong>Accessibilité</strong>.
+      </li>
+      <li>
+        Connectez les deux appareils au même réseau <a href="https://tailscale.com">Tailscale</a>.
+        Si vous utilisez seulement le même Wi-Fi, activez <strong>Accepter les connexions du réseau local</strong> dans les réglages de l'app Mac.
+      </li>
+      <li>Cliquez sur <strong>Ajouter un appareil</strong> dans la barre des menus du Mac pour afficher un code QR, puis scannez-le avec l'app iPhone ou iPad pour effectuer le jumelage.</li>
+      <li>Ensuite, touchez votre Mac dans la liste et confirmez avec Face ID.</li>
+    </ol>
+    <p>Pas de Mac à proximité ? Touchez <strong>Explorer avec un Mac de démonstration</strong> sur le premier écran pour essayer toutes les commandes.</p>
+
+    <h2>Questions fréquentes</h2>
+    <div class="faq">
+      <details class="faq__item">
+        <summary class="faq__question">Mon iPhone ne parvient pas à se connecter à mon Mac</summary>
+        <div class="faq__answer">
+          <p>Vérifiez les points suivants dans l'ordre.</p>
+          <ul>
+            <li>Le Mac est réveillé et l'état dans sa barre des menus indique <strong>En attente</strong></li>
+            <li>Si vous utilisez Tailscale, il est activé sur les deux appareils et les deux sont connectés au même compte</li>
+            <li>Si vous avez défini vos propres ACL Tailscale, le port UDP 47100 du Mac est autorisé</li>
+            <li>
+              Si vous vous connectez par Wi-Fi, <strong>Accepter les connexions du réseau local</strong> est activé et le commutateur
+              <strong>Réseau local</strong> de cet appareil est activé dans <strong>Appareils jumelés</strong>
+            </li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="faq__item">
+        <summary class="faq__question">Ai-je besoin de Tailscale ?</summary>
+        <div class="faq__answer">
+          <p>
+            Pas si vous utilisez seulement le même Wi-Fi. Avec <strong>Accepter les connexions du réseau local</strong> activé,
+            vous pouvez effectuer le jumelage et vous connecter sans Tailscale. Pour accéder à votre Mac depuis un autre réseau, Tailscale est nécessaire.
+          </p>
+        </div>
+      </details>
+
+      <details class="faq__item">
+        <summary class="faq__question">Je vois l'écran, mais les clics et la saisie ne fonctionnent pas</summary>
+        <div class="faq__answer">
+          <p>
+            Sur le Mac, vérifiez que RemoteScreen est activé dans
+            <strong>Réglages Système &gt; Confidentialité et sécurité &gt; Accessibilité</strong>.
+            S'il l'est déjà, désactivez puis réactivez le commutateur, puis rouvrez l'app Mac.
+          </p>
+        </div>
+      </details>
+
+      <details class="faq__item">
+        <summary class="faq__question">Un avertissement indique que l'empreinte du certificat a changé</summary>
+        <div class="faq__answer">
+          <p>
+            Il apparaît lorsque la clé du serveur du Mac a changé ou qu'un autre Mac utilise la même adresse.
+            S'il s'agit de votre Mac, supprimez-le sur votre iPhone et effectuez de nouveau le jumelage.
+          </p>
+        </div>
+      </details>
+
+      <details class="faq__item">
+        <summary class="faq__question">Combien de données cellulaires l'app utilise-t-elle ?</summary>
+        <div class="faq__answer">
+          <p>
+            Chaque option de qualité dans les réglages affiche une estimation par heure.
+            Par défaut, Automatique réduit la résolution et la fréquence d'images en mode cellulaire et en mode Économie de données.
+            Sur le même Wi-Fi, l'app n'utilise pas les données de votre forfait.
+          </p>
+        </div>
+      </details>
+
+      <details class="faq__item">
+        <summary class="faq__question">Mon écran est-il enregistré quelque part ?</summary>
+        <div class="faq__answer">
+          <p>
+            Non. Votre écran et vos saisies ne circulent, chiffrés, qu'entre votre Mac et vos appareils, et ne passent jamais par les serveurs de TeamEntry.
+            Consultez la <a href="../privacy/">politique de confidentialité</a> pour en savoir plus.
+          </p>
+        </div>
+      </details>
+
+      <details class="faq__item">
+        <summary class="faq__question">Comment déconnecter ou supprimer un appareil jumelé ?</summary>
+        <div class="faq__answer">
+          <p>
+            Dans la barre des menus du Mac, utilisez <strong>Déconnecter</strong> ou <strong>Tout déconnecter</strong> pour les appareils qui regardent en ce moment.
+            Choisissez <strong>Supprimer le jumelage</strong> dans <strong>Appareils jumelés</strong> pour couper immédiatement l'accès d'un appareil.
+            Sur iPhone ou iPad, utilisez <strong>Supprimer cet ordinateur</strong> sur ce Mac.
+          </p>
+        </div>
+      </details>
+    </div></div></section>
+</main>
+<footer><div class="wrap"><span class="math">0 · ∞</span><a href="mailto:lgw9898@gmail.com">lgw9898@gmail.com</a></div></footer>
+<script>
+document.addEventListener("click", function (e) {
+  document.querySelectorAll("details.lang[open]").forEach(function (d) { if (!d.contains(e.target)) d.removeAttribute("open"); });
+});
+</script>
+</body>
+</html>

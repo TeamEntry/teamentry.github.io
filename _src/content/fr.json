@@ -1,0 +1,202 @@
+{
+ "ui": {
+  "nav_doctrine": "Doctrine",
+  "nav_apps": "Apps",
+  "nav_overview": "Aperçu",
+  "nav_support": "Assistance",
+  "nav_privacy": "Confidentialité",
+  "app_store": "Télécharger dans l'App Store",
+  "google_play": "Disponible sur Google Play",
+  "soon": "Bientôt disponible",
+  "contact_title": "Contact",
+  "contact_body": "Écrivez-nous pour signaler un bug ou poser une question.",
+  "draft": "BROUILLON. À vérifier avec l'app avant publication."
+ },
+ "home": {
+  "description": "TeamEntry crée des apps gratuites pour iPhone, iPad, Mac et Android."
+ },
+ "apps": {
+  "daily-todo": {
+   "name": "DailyTodo",
+   "summary": "Notes et tâches dans un calendrier, synchronisé sur tous vos appareils.",
+   "platforms": "iPhone, iPad, Mac",
+   "headline": "Simple.<br>Gratuit.<br>Synchronisé.",
+   "features": [
+    [
+     "Le même calendrier partout",
+     ""
+    ],
+    [
+     "Votre semaine sur une page",
+     ""
+    ],
+    [
+     "Des widgets à cocher",
+     ""
+    ],
+    [
+     "Rappels par groupe",
+     ""
+    ],
+    [
+     "Calendriers partagés",
+     ""
+    ],
+    [
+     "Thèmes et stickers",
+     ""
+    ]
+   ]
+  },
+  "kiku": {
+   "name": "Keycap",
+   "summary": "Transformez votre clavier avec les touches de votre choix.",
+   "platforms": "iPhone, Android",
+   "headline": "Chaque touche,<br>à votre façon.",
+   "features": [
+    [
+     "Plus de 200 thèmes",
+     ""
+    ],
+    [
+     "Chaque touche, une à une",
+     ""
+    ],
+    [
+     "Sons et vibrations",
+     ""
+    ],
+    [
+     "Kaomoji",
+     ""
+    ],
+    [
+     "Rien de ce que vous tapez ne sort",
+     ""
+    ],
+    [
+     "iPhone et Android",
+     ""
+    ]
+   ]
+  },
+  "remote-screen": {
+   "name": "RemoteScreen",
+   "summary": "Voyez et contrôlez votre Mac depuis votre iPhone et votre iPad.",
+   "platforms": "iPhone, iPad, Mac",
+   "headline": "Votre Mac,<br>au creux de la main.",
+   "features": [
+    [
+     "Écran en direct",
+     ""
+    ],
+    [
+     "Contrôles naturels",
+     ""
+    ],
+    [
+     "Tous les écrans",
+     ""
+    ],
+    [
+     "Image dans l'image",
+     ""
+    ],
+    [
+     "Un seul jumelage",
+     ""
+    ],
+    [
+     "Essai sans Mac",
+     ""
+    ]
+   ]
+  },
+  "link-cloud": {
+   "name": "LinkCloud",
+   "summary": "Enregistrez, classez et ouvrez vos liens. La même liste sur tous vos appareils.",
+   "platforms": "iPhone, Mac",
+   "headline": "Chaque lien.<br>Chaque appareil.",
+   "features": [
+    [
+     "Enregistrez de partout",
+     ""
+    ],
+    [
+     "Synchronisé par iCloud",
+     ""
+    ],
+    [
+     "Dossiers et tags",
+     ""
+    ],
+    [
+     "Verrouillage par Face ID",
+     ""
+    ],
+    [
+     "Recherche partout",
+     ""
+    ],
+    [
+     "Notes sur les liens",
+     ""
+    ]
+   ]
+  },
+  "tunestats": {
+   "name": "TuneStats",
+   "summary": "Vos écoutes de toutes vos apps de musique, en un seul portrait de vos goûts.",
+   "platforms": "iPhone",
+   "headline": "Vos goûts,<br>sur une page.",
+   "features": [
+    [
+     "Votre grille des favoris",
+     ""
+    ],
+    [
+     "Cartes de bilan",
+     ""
+    ],
+    [
+     "Des stats qui comptent",
+     ""
+    ],
+    [
+     "Toute app de musique",
+     ""
+    ],
+    [
+     "Widgets",
+     ""
+    ],
+    [
+     "Sombre et discret",
+     ""
+    ]
+   ]
+  }
+ },
+ "docs": {
+  "daily-todo": {
+   "support": "<h1 class=\"article__title\">Assistance DailyTodo</h1>\n<p class=\"article__meta\">Prise en main, FAQ et contact</p>\n{CONTACT}\n<h2>Prise en main</h2>\n<ol>\n<li>Téléchargez DailyTodo depuis l'App Store sur votre iPhone, iPad ou Mac.</li>\n<li>Touchez une date pour écrire une note ou ajouter une tâche pour ce jour.</li>\n<li>Connectez-vous à iCloud avec le même compte Apple sur chaque appareil, et votre calendrier se synchronise tout seul.</li>\n</ol>\n<h2>Questions fréquentes</h2>\n<div class=\"faq\">\n<details><summary>Mon calendrier ne se synchronise pas entre mes appareils</summary><p>Vérifiez que chaque appareil est connecté à iCloud avec le même compte Apple et qu'iCloud Drive est activé. Rouvrez ensuite l'app.</p></details>\n<details><summary>Ai-je besoin d'un compte ?</summary><p>Non. DailyTodo utilise votre propre iCloud. Il n'y a aucun compte TeamEntry.</p></details>\n<details><summary>Est-ce payant ?</summary><p>Non. DailyTodo est gratuit, sans abonnement et sans publicité.</p></details>\n</div>",
+   "privacy": "<p class=\"draft\">{DRAFT}</p>\n<h1 class=\"article__title\">Politique de confidentialité</h1>\n<p class=\"article__meta\">S'applique à DailyTodo sur iPhone, iPad et Mac.</p>\n<div class=\"callout\"><ul>\n<li>DailyTodo ne collecte aucune donnée personnelle telle que votre nom ou vos coordonnées.</li>\n<li>Il n'y a ni compte, ni publicité, ni outil d'analyse.</li>\n<li>Vos notes et tâches restent sur votre appareil et dans votre propre iCloud.</li>\n</ul></div>\n<h2>1. Informations traitées par l'app</h2>\n<p>Les notes, tâches, rappels, tags et réglages que vous créez sont enregistrés sur votre appareil. Si vous êtes connecté à iCloud, ils se synchronisent via votre base de données iCloud privée afin que vos autres appareils puissent les afficher. TeamEntry ne peut pas lire ces données.</p>\n<h2>2. Partage</h2>\n<p>Un calendrier n'est partagé que lorsque vous y invitez quelqu'un. Les fichiers ne sont exportés que si vous choisissez de les exporter, vers l'emplacement que vous indiquez.</p>\n<h2>3. Tiers</h2>\n<p>L'app ne contient aucun SDK tiers de publicité, d'analyse ou de rapports de plantage. Les téléchargements depuis l'App Store et les rapports de plantage que vous choisissez de partager sont gérés par Apple selon la politique de confidentialité d'Apple.</p>\n<h2>4. Conservation et suppression</h2>\n<p>TeamEntry ne conserve aucune donnée d'utilisateur sur ses propres serveurs. Supprimer l'app efface les données de cet appareil. Vous pouvez supprimer ce qui reste dans iCloud depuis les réglages de stockage iCloud de votre appareil.</p>\n<h2>5. Modifications</h2>\n<p>Si cette politique change, nous publierons ici la nouvelle version avec une nouvelle date d'entrée en vigueur.</p>\n<h2>6. Contact</h2>\n<p>Pour toute question sur la confidentialité, écrivez à {MAIL}.</p>"
+  },
+  "tunestats": {
+   "support": "<h1 class=\"article__title\">Assistance TuneStats</h1>\n<p class=\"article__meta\">Prise en main, FAQ et contact</p>\n{CONTACT}\n<h2>Prise en main</h2>\n<ol>\n<li>Téléchargez TuneStats depuis l'App Store dès sa sortie.</li>\n<li>Importez votre historique d'écoute depuis les apps de musique que vous utilisez. L'app vous guide pour chacune.</li>\n<li>Votre grille des favoris, vos stats et votre bilan se remplissent au fil de l'arrivée de votre historique.</li>\n</ol>\n<h2>Questions fréquentes</h2>\n<div class=\"faq\">\n<details><summary>Est-ce payant ?</summary><p>Non. TuneStats est gratuit, sans abonnement et sans publicité.</p></details>\n<details><summary>Certains jours semblent vides</summary><p>Si votre historique ne contient aucune écoute pour un jour, TuneStats l'affiche comme vide plutôt que de deviner.</p></details>\n</div>",
+   "privacy": "<p class=\"draft\">{DRAFT}</p>\n<h1 class=\"article__title\">Politique de confidentialité</h1>\n<p class=\"article__meta\">S'applique à TuneStats sur iPhone.</p>\n<div class=\"callout\"><ul>\n<li>TuneStats ne collecte aucune donnée personnelle telle que votre nom ou vos coordonnées.</li>\n<li>Il n'y a ni compte TeamEntry, ni publicité.</li>\n<li>Votre historique d'écoute reste sur votre appareil.</li>\n</ul></div>\n<h2>1. Informations traitées par l'app</h2>\n<p>L'historique d'écoute que vous importez, ainsi que les stats qui en sont tirées, sont enregistrés sur votre appareil.</p>\n<h2>2. Autorisations</h2>\n<ul>\n<li><strong>Apple Music :</strong> utilisée uniquement si vous l'autorisez, pour lire vos écoutes.</li>\n<li><strong>Ajout à Photos :</strong> utilisée uniquement lorsque vous enregistrez une carte ou une image de grille.</li>\n</ul>\n<h2>3. Informations musicales</h2>\n<p>Pour afficher les pochettes et les détails des morceaux, l'app recherche les noms de morceaux, d'albums et d'artistes dans des catalogues musicaux publics et en charge les pochettes.</p>\n<h2>4. Tiers</h2>\n<p>Pour savoir comment l'app est utilisée et où elle échoue, l'app utilise Google Firebase Analytics. Google traite ces données selon la politique de confidentialité de Google.</p>\n<h2>5. Conservation et suppression</h2>\n<p>TeamEntry ne conserve aucune donnée d'utilisateur sur ses propres serveurs. Supprimer l'app efface les données de votre appareil.</p>\n<h2>6. Contact</h2>\n<p>Pour toute question sur la confidentialité, écrivez à {MAIL}.</p>"
+  },
+  "kiku": {
+   "support": "<h1 class=\"article__title\">Assistance Keycap</h1>\n    <p class=\"article__meta\">Prise en main, FAQ et contact</p>\n\n    {CONTACT}\n\n    <h2>Prise en main</h2>\n    <ol>\n      <li>Téléchargez Keycap depuis l'App Store et ouvrez-le. Le guide du premier lancement vous accompagne pas à pas.</li>\n      <li>Dans <strong>Réglages &gt; Général &gt; Clavier &gt; Claviers &gt; Ajouter un clavier</strong>, choisissez <strong>Keycap</strong> et activez les langues que vous utilisez.</li>\n      <li>Pour les sons et les vibrations des touches, touchez Keycap et activez <strong>Autoriser l'accès complet</strong>.</li>\n      <li>Dans n'importe quel champ de texte, maintenez le doigt sur la touche globe et choisissez <strong>Keycap</strong>.</li>\n      <li>Pour les phrases enregistrées, le presse-papiers, les kaomoji et les notes, ajoutez aussi <strong>Kiku Pocket</strong> au même endroit.</li>\n    </ol>\n\n    <h2>Questions fréquentes</h2>\n    <div class=\"faq\">\n      <details class=\"faq__item\">\n        <summary class=\"faq__question\">Keycap n’apparaît pas dans la liste des claviers</summary>\n        <div class=\"faq__answer\">\n          <p>Ouvrez l’app une fois, puis rouvrez <strong>Réglages &gt; Général &gt; Clavier &gt; Claviers &gt; Ajouter un clavier</strong>. S’il reste introuvable, redémarrez votre iPhone.</p>\n        </div>\n      </details>\n\n      <details class=\"faq__item\">\n        <summary class=\"faq__question\">Je n’entends pas les sons des touches ni ne sens les vibrations</summary>\n        <div class=\"faq__answer\">\n          <p>Vérifiez que <strong>Autoriser l’accès complet</strong> est activé pour le clavier Keycap et que votre iPhone n’est pas en mode silencieux. Vérifiez aussi les réglages Son et Vibrations dans Personnaliser, dans l’app.</p>\n        </div>\n      </details>\n\n      <details class=\"faq__item\">\n        <summary class=\"faq__question\">Les thèmes créés dans l’app n’apparaissent pas sur le clavier</summary>\n        <div class=\"faq__answer\">\n          <p>Le clavier a besoin de <strong>Autoriser l’accès complet</strong> pour charger les thèmes et les sons depuis l’app. Si rien ne change, passez à un autre clavier puis revenez à Keycap.</p>\n        </div>\n      </details>\n\n      <details class=\"faq__item\">\n        <summary class=\"faq__question\">Ce que je tape est-il enregistré ou envoyé quelque part ?</summary>\n        <div class=\"faq__answer\">\n          <p>Non. Keycap n’a aucun serveur et n’enregistre, ne journalise ni n’envoie jamais ce que vous tapez. Consultez la <a href=\"../privacy/\">politique de confidentialité</a> pour en savoir plus.</p>\n        </div>\n      </details>\n\n      <details class=\"faq__item\">\n        <summary class=\"faq__question\">Comment envoyer un thème à un ami ?</summary>\n        <div class=\"faq__answer\">\n          <p>Touchez Partager sur un thème pour envoyer une image de carte ou un fichier de thème. Ouvrir le fichier de thème l’ajoute à Keycap. Les sons enregistrés ou importés ne sont pas inclus dans les fichiers de thème.</p>\n        </div>\n      </details>\n\n      <details class=\"faq__item\">\n        <summary class=\"faq__question\">Comment ajouter un widget ?</summary>\n        <div class=\"faq__answer\">\n          <p>Maintenez le doigt sur l’écran d’accueil, touchez <strong>Modifier &gt; Ajouter un widget</strong> et choisissez Keycap. Les widgets suivent le thème actuel de votre clavier.</p>\n        </div>\n      </details>\n\n      <details class=\"faq__item\">\n        <summary class=\"faq__question\">Comment supprimer toutes mes données ?</summary>\n        <div class=\"faq__answer\">\n          <p>Supprimer Keycap efface tous ses thèmes, sons et réglages.</p>\n        </div>\n      </details>\n    </div>",
+   "privacy": "<h1 class=\"article__title\">Politique de confidentialité</h1>\n    <p class=\"article__meta\">S'applique à l'app Keycap pour iPhone, à l'app Keycap pour Android et à leurs claviers. En vigueur depuis le 5 décembre 2026.</p>\n\n    <div class=\"callout\">\n      <ul>\n        <li>Keycap ne collecte aucune donnée personnelle telle que votre nom ou vos coordonnées.</li>\n        <li>Il n'y a ni compte ni publicité. Pour aider à corriger l'app, les rapports de plantage sont envoyés à Google Firebase. L'app Android envoie aussi des statistiques d'utilisation.</li>\n        <li>Keycap n'enregistre, ne journalise et n'envoie jamais rien de ce que vous tapez avec le clavier Keycap.</li>\n      </ul>\n    </div>\n\n    <h2>1. Informations traitées par l'app</h2>\n    <h3>Ce que vous tapez</h3>\n    <p>Rien de ce que vous tapez avec le clavier Keycap n'est enregistré, journalisé ni envoyé hors de votre appareil. Keycap n'a aucun serveur.</p>\n    <h3>Stockées uniquement sur votre appareil</h3>\n    <p>Votre style et vos réglages, vos thèmes, vos sons et vos motifs de vibration, ainsi que les phrases, éléments du presse-papiers, kaomoji et notes de Kiku Pocket sont enregistrés uniquement dans l'espace privé de l'app sur votre appareil : le App Group sur iPhone, et le stockage privé de l'app sur Android. Supprimer l'app les supprime.</p>\n\n    <h3>Historique du presse-papiers de Kiku Pocket</h3>\n    <p>L'historique du presse-papiers est désactivé par défaut. Si vous l'activez dans l'app Keycap, Kiku Pocket n'enregistre sur cet appareil que le texte nouvellement copié, lorsque vous ouvrez son onglet Presse-papiers. Il conserve au maximum 10 éléments pendant une heure et ignore les textes de plus de 2 000 caractères. Lorsqu'il est désactivé, le clavier ne lit pas le presse-papiers.</p>\n\n    <h2>2. Autorisations</h2>\n    <h3>iPhone</h3>\n    <ul>\n      <li>Accès complet : utilisé uniquement pour que le clavier puisse jouer les sons et les vibrations des touches, charger les thèmes et les sons que vous avez créés dans l'app, et lire et enregistrer les phrases, kaomoji et notes de Kiku Pocket ainsi que l'historique du presse-papiers que vous avez activé, le tout sur cet appareil. Même avec l'accès complet, le clavier n'envoie rien sur internet.</li>\n      <li>Microphone : utilisé uniquement dans Sound Studio lorsque vous touchez Enregistrer. Les enregistrements restent sur votre appareil.</li>\n      <li>Photos : seule la photo que vous choisissez comme arrière-plan du clavier est lue.</li>\n    </ul>\n    <h3>Android</h3>\n    <ul>\n      <li>Activation du clavier : pour utiliser Keycap, vous l'activez comme méthode de saisie dans les Paramètres. Android vous avertit alors qu'une méthode de saisie peut collecter le texte que vous tapez, y compris les mots de passe et les numéros de carte. Android affiche cet avertissement pour tous les claviers ; Keycap n'enregistre ni n'envoie jamais ce que vous tapez.</li>\n      <li>Vibration : utilisée uniquement pour le retour haptique lorsque vous appuyez sur les touches.</li>\n      <li>Microphone : utilisé uniquement dans Sound Studio lorsque vous touchez Enregistrer. Les enregistrements restent sur votre appareil.</li>\n      <li>Photos : seule la photo que vous choisissez comme arrière-plan du clavier est lue.</li>\n    </ul>\n    <p>Vous pouvez désactiver à tout moment une autorisation, ou le clavier lui-même, dans les Réglages. Seules les fonctions qui en dépendent cessent de fonctionner.</p>\n\n    <h2>3. Partage</h2>\n    <p>Une image de carte de thème ou un fichier de thème n'est envoyé que lorsque vous le partagez, vers l'app que vous choisissez : via la feuille de partage sur iPhone (Messages, AirDrop, etc.) ou la feuille de partage d'Android sur Android.</p>\n\n    <h2>4. Tiers</h2>\n    <p><strong>iPhone</strong> : l'app ne contient aucun SDK tiers de publicité ou d'analyse. Pour savoir où l'app échoue et la corriger, l'app Keycap (et non le clavier) utilise Google Firebase Crashlytics. Lorsque l'app plante, elle envoie un rapport de plantage (l'endroit du code où elle s'est arrêtée), le modèle de l'appareil, la version d'iOS, la version de l'app et un identifiant défini pour chaque installation de l'app. Elle n'envoie jamais ce que vous tapez avec le clavier Keycap, vos thèmes, vos sons enregistrés ni vos photos choisies, et le clavier n'inclut pas Crashlytics. Ces données ne servent pas à vous identifier ni à vous suivre. Google les traite conformément à <a href=\"https://firebase.google.com/support/privacy\">Confidentialité et sécurité dans Firebase</a> et à la <a href=\"https://policies.google.com/privacy\">politique de confidentialité de Google</a>.</p>\n    <p><strong>Android</strong> : pour savoir comment l'app est utilisée et où elle échoue, l'app Android utilise Google Firebase Analytics et Firebase Crashlytics. Elle envoie des événements d'utilisation tels que les ouvertures de l'app et l'usage des écrans, le modèle de l'appareil, la version d'Android et de l'app, un identifiant défini pour chaque installation de l'app (identifiant d'instance d'app Firebase) et des rapports de plantage. Elle n'envoie jamais ce que vous tapez avec le clavier Keycap, vos thèmes, vos enregistrements ni les photos que vous choisissez. La collecte de l'identifiant publicitaire est désactivée. Google traite ces données conformément à <a href=\"https://firebase.google.com/support/privacy\">Confidentialité et sécurité dans Firebase</a> et à la <a href=\"https://policies.google.com/privacy\">politique de confidentialité de Google</a>.</p>\n    <p>Les téléchargements depuis l'App Store et les rapports de plantage que vous choisissez de partager sont gérés par Apple selon la <a href=\"https://www.apple.com/legal/privacy/\">politique de confidentialité d'Apple</a>. TeamEntry ne voit que des statistiques anonymes fournies par Apple. Les téléchargements depuis Google Play et les rapports de plantage Android que vous choisissez de partager sont gérés par Google selon la <a href=\"https://policies.google.com/privacy\">politique de confidentialité de Google</a>. TeamEntry ne voit que des statistiques anonymes dans la Play Console.</p>\n\n    <h2>5. Conservation et suppression</h2>\n    <p>TeamEntry ne conserve aucune donnée d'utilisateur sur ses propres serveurs. Google supprime les rapports de plantage envoyés à Firebase après 90 jours et les statistiques d'utilisation envoyées par l'app Android après 2 mois. Les données de votre appareil sont supprimées lorsque vous supprimez l'app.</p>\n\n    <h2>6. Confidentialité des enfants</h2>\n    <p>L'app ne collecte ni le nom, ni les coordonnées, ni aucune donnée personnelle similaire de quiconque, y compris des enfants. L'app est destinée aux utilisateurs de 13 ans et plus.</p>\n\n    <h2>7. Modifications de cette politique</h2>\n    <p>Si cette politique change, nous publierons ici la nouvelle version avec une nouvelle date d'entrée en vigueur.</p>\n\n    <h2>8. Contact</h2>\n    <p>Pour toute question sur la confidentialité, écrivez à <a href=\"mailto:{MAIL}?subject=%5BKiku%5D%20Privacy\">{MAIL}</a>.</p>"
+  },
+  "remote-screen": {
+   "support": "<h1 class=\"article__title\">Assistance RemoteScreen</h1>\n    <p class=\"article__meta\">Prise en main, FAQ et contact</p>\n\n    {CONTACT}\n\n    <h2>Prise en main</h2>\n    <ol>\n      <li>Installez et ouvrez l'app RemoteScreen pour Mac sur le Mac que vous voulez voir.</li>\n      <li>\n        Sur le Mac, ouvrez <strong>Réglages Système &gt; Confidentialité et sécurité</strong> et autorisez\n        <strong>Enregistrement de l'écran et de l'audio système</strong> et <strong>Accessibilité</strong>.\n      </li>\n      <li>\n        Connectez les deux appareils au même réseau <a href=\"https://tailscale.com\">Tailscale</a>.\n        Si vous utilisez seulement le même Wi-Fi, activez <strong>Accepter les connexions du réseau local</strong> dans les réglages de l'app Mac.\n      </li>\n      <li>Cliquez sur <strong>Ajouter un appareil</strong> dans la barre des menus du Mac pour afficher un code QR, puis scannez-le avec l'app iPhone ou iPad pour effectuer le jumelage.</li>\n      <li>Ensuite, touchez votre Mac dans la liste et confirmez avec Face ID.</li>\n    </ol>\n    <p>Pas de Mac à proximité ? Touchez <strong>Explorer avec un Mac de démonstration</strong> sur le premier écran pour essayer toutes les commandes.</p>\n\n    <h2>Questions fréquentes</h2>\n    <div class=\"faq\">\n      <details class=\"faq__item\">\n        <summary class=\"faq__question\">Mon iPhone ne parvient pas à se connecter à mon Mac</summary>\n        <div class=\"faq__answer\">\n          <p>Vérifiez les points suivants dans l'ordre.</p>\n          <ul>\n            <li>Le Mac est réveillé et l'état dans sa barre des menus indique <strong>En attente</strong></li>\n            <li>Si vous utilisez Tailscale, il est activé sur les deux appareils et les deux sont connectés au même compte</li>\n            <li>Si vous avez défini vos propres ACL Tailscale, le port UDP 47100 du Mac est autorisé</li>\n            <li>\n              Si vous vous connectez par Wi-Fi, <strong>Accepter les connexions du réseau local</strong> est activé et le commutateur\n              <strong>Réseau local</strong> de cet appareil est activé dans <strong>Appareils jumelés</strong>\n            </li>\n          </ul>\n        </div>\n      </details>\n\n      <details class=\"faq__item\">\n        <summary class=\"faq__question\">Ai-je besoin de Tailscale ?</summary>\n        <div class=\"faq__answer\">\n          <p>\n            Pas si vous utilisez seulement le même Wi-Fi. Avec <strong>Accepter les connexions du réseau local</strong> activé,\n            vous pouvez effectuer le jumelage et vous connecter sans Tailscale. Pour accéder à votre Mac depuis un autre réseau, Tailscale est nécessaire.\n          </p>\n        </div>\n      </details>\n\n      <details class=\"faq__item\">\n        <summary class=\"faq__question\">Je vois l'écran, mais les clics et la saisie ne fonctionnent pas</summary>\n        <div class=\"faq__answer\">\n          <p>\n            Sur le Mac, vérifiez que RemoteScreen est activé dans\n            <strong>Réglages Système &gt; Confidentialité et sécurité &gt; Accessibilité</strong>.\n            S'il l'est déjà, désactivez puis réactivez le commutateur, puis rouvrez l'app Mac.\n          </p>\n        </div>\n      </details>\n\n      <details class=\"faq__item\">\n        <summary class=\"faq__question\">Un avertissement indique que l'empreinte du certificat a changé</summary>\n        <div class=\"faq__answer\">\n          <p>\n            Il apparaît lorsque la clé du serveur du Mac a changé ou qu'un autre Mac utilise la même adresse.\n            S'il s'agit de votre Mac, supprimez-le sur votre iPhone et effectuez de nouveau le jumelage.\n          </p>\n        </div>\n      </details>\n\n      <details class=\"faq__item\">\n        <summary class=\"faq__question\">Combien de données cellulaires l'app utilise-t-elle ?</summary>\n        <div class=\"faq__answer\">\n          <p>\n            Chaque option de qualité dans les réglages affiche une estimation par heure.\n            Par défaut, Automatique réduit la résolution et la fréquence d'images en mode cellulaire et en mode Économie de données.\n            Sur le même Wi-Fi, l'app n'utilise pas les données de votre forfait.\n          </p>\n        </div>\n      </details>\n\n      <details class=\"faq__item\">\n        <summary class=\"faq__question\">Mon écran est-il enregistré quelque part ?</summary>\n        <div class=\"faq__answer\">\n          <p>\n            Non. Votre écran et vos saisies ne circulent, chiffrés, qu'entre votre Mac et vos appareils, et ne passent jamais par les serveurs de TeamEntry.\n            Consultez la <a href=\"../privacy/\">politique de confidentialité</a> pour en savoir plus.\n          </p>\n        </div>\n      </details>\n\n      <details class=\"faq__item\">\n        <summary class=\"faq__question\">Comment déconnecter ou supprimer un appareil jumelé ?</summary>\n        <div class=\"faq__answer\">\n          <p>\n            Dans la barre des menus du Mac, utilisez <strong>Déconnecter</strong> ou <strong>Tout déconnecter</strong> pour les appareils qui regardent en ce moment.\n            Choisissez <strong>Supprimer le jumelage</strong> dans <strong>Appareils jumelés</strong> pour couper immédiatement l'accès d'un appareil.\n            Sur iPhone ou iPad, utilisez <strong>Supprimer cet ordinateur</strong> sur ce Mac.\n          </p>\n        </div>\n      </details>\n    </div>",
+   "privacy": "<h1 class=\"article__title\">Politique de confidentialité</h1>\n    <p class=\"article__meta\">S'applique aux apps RemoteScreen pour iPhone, iPad et Mac. En vigueur depuis le 16 novembre 2026.</p>\n\n    <div class=\"callout\">\n      <ul>\n        <li>TeamEntry ne collecte aucune donnée personnelle via cette app.</li>\n        <li>Il n'y a ni compte, ni publicité, ni outil d'analyse, ni suivi.</li>\n        <li>\n          Votre écran et vos saisies ne circulent, chiffrés, qu'entre votre Mac et vos appareils.\n          Ils ne passent jamais par les serveurs de TeamEntry et n'y sont jamais stockés.\n        </li>\n      </ul>\n    </div>\n\n    <h2>1. Informations traitées par l'app</h2>\n    <h3>Écran et saisies</h3>\n    <p>\n      L'écran de votre Mac ainsi que vos saisies tactiles et clavier circulent directement entre le Mac et les appareils que vous avez jumelés.\n      Les connexions passent par votre réseau Tailscale ou par un réseau local que vous avez autorisé, chiffrées avec TLS 1.3 sur QUIC.\n      TeamEntry ne reçoit ni ne stocke jamais ce contenu.\n    </p>\n\n    <h3>Stockées uniquement sur vos appareils</h3>\n    <p>L'app conserve ce qui suit uniquement sur vos appareils. Ces données sont supprimées lorsque vous supprimez l'app.</p>\n    <ul>\n      <li>La liste, les noms et les empreintes de certificat des Mac et appareils jumelés</li>\n      <li>Une clé d'appareil créée dans le Secure Enclave et le certificat de serveur du Mac. Les deux restent dans le trousseau et ne peuvent pas être exportés.</li>\n      <li>Les réglages de l'app, comme la qualité et le réseau</li>\n      <li>L'utilisation quotidienne des données Wi-Fi et cellulaires</li>\n      <li>Les conversations Demander à l'IA de l'onglet Guide</li>\n    </ul>\n\n    <h3>Demander à l'IA</h3>\n    <p>Les réponses de l'onglet Guide sont générées sur l'appareil par Apple Intelligence. Vos questions et les réponses ne sont pas envoyées à TeamEntry.</p>\n\n    <h2>2. Autorisations</h2>\n    <ul>\n      <li>Appareil photo (iPhone, iPad) : utilisé uniquement pour scanner le code QR de jumelage sur votre Mac. Rien n'est enregistré ni envoyé.</li>\n      <li>Face ID (iPhone, iPad) : confirme que c'est bien vous avant l'utilisation de la clé d'appareil à chaque connexion. L'app ne reçoit que le résultat.</li>\n      <li>Réseau local : trouve les Mac et appareils du même Wi-Fi et s'y connecte.</li>\n      <li>Enregistrement de l'écran et de l'audio système (Mac) : envoie l'écran à vos appareils jumelés.</li>\n      <li>Accessibilité (Mac) : transmet au Mac les saisies tactiles et clavier de vos appareils jumelés.</li>\n    </ul>\n    <p>Vous pouvez désactiver à tout moment une autorisation dans les Réglages. Seules les fonctions qui en dépendent cessent de fonctionner.</p>\n\n    <h2>3. Services tiers</h2>\n    <p>L'app ne contient aucun SDK tiers de publicité, d'analyse ou de rapports de plantage.</p>\n    <ul>\n      <li>\n        Tailscale est un service distinct que vous installez et auquel vous vous connectez vous-même.\n        Les informations qu'il traite relèvent de la <a href=\"https://tailscale.com/privacy-policy\">politique de confidentialité de Tailscale</a>.\n      </li>\n      <li>\n        Les téléchargements depuis l'App Store et les rapports de plantage que vous choisissez de partager sont gérés par Apple selon la\n        <a href=\"https://www.apple.com/legal/privacy/\">politique de confidentialité d'Apple</a>.\n        TeamEntry ne voit que des statistiques anonymes fournies par Apple.\n      </li>\n    </ul>\n\n    <h2>4. Conservation et suppression</h2>\n    <p>\n      TeamEntry ne conserve aucune donnée d'utilisateur.\n      Les données de vos appareils sont supprimées lorsque vous supprimez un Mac ou une conversation dans l'app, ou lorsque vous supprimez l'app.\n    </p>\n\n    <h2>5. Confidentialité des enfants</h2>\n    <p>L'app ne collecte les données personnelles de personne, y compris celles des enfants.</p>\n\n    <h2>6. Modifications de cette politique</h2>\n    <p>\n      Si cette politique change, nous publierons ici la nouvelle version avec une nouvelle date d'entrée en vigueur.\n      Si la manière dont nous traitons les données change, nous l'indiquerons aussi dans les notes de mise à jour de l'app.\n    </p>\n\n    <h2>7. Contact</h2>\n    <p>\n      Pour toute question sur la confidentialité, écrivez à\n      <a href=\"mailto:{MAIL}?subject=%5BRemoteScreen%5D%20Privacy\">{MAIL}</a>.\n    </p>"
+  },
+  "link-cloud": {
+   "support": "<h1 class=\"article__title\">Assistance LinkCloud</h1>\n    <p class=\"article__meta\">Prise en main, FAQ et contact</p>\n\n    {CONTACT}\n\n    <h2>Prise en main</h2>\n    <ol>\n      <li>Téléchargez LinkCloud depuis l'App Store et ouvrez-le sur votre iPhone et votre Mac. Lorsque les deux sont connectés à iCloud avec le même compte Apple, vos liens se synchronisent tout seuls.</li>\n      <li>Sur iPhone, touchez <strong>+</strong> en bas à droite pour ajouter une adresse, ou choisissez <strong>Partager &gt; LinkCloud</strong> dans des apps comme Safari.</li>\n      <li>Sur Mac, appuyez sur <strong>⌃⌥L</strong> dans votre navigateur pour enregistrer l'onglet que vous regardez. La première fois, macOS demande si LinkCloud peut contrôler le navigateur.</li>\n      <li>Utilisez le bouton <strong>Nouveau dossier</strong> en haut de l'accueil pour créer des dossiers, et maintenez le doigt sur une pastille pour la renommer, choisir où elle s'ouvre ou la verrouiller.</li>\n    </ol>\n\n    <h2>Questions fréquentes</h2>\n    <div class=\"faq\">\n      <details class=\"faq__item\">\n        <summary class=\"faq__question\">Mes liens ne se synchronisent pas entre l'iPhone et le Mac</summary>\n        <div class=\"faq__answer\">\n          <p>Vérifiez que les deux appareils sont connectés à iCloud avec le même compte Apple. <strong>Réglages &gt; Synchronisation</strong> dans l'app affiche l'état actuel. Si iCloud est indiqué comme désactivé, connectez-vous à iCloud dans les réglages de votre appareil et rouvrez l'app.</p>\n        </div>\n      </details>\n\n      <details class=\"faq__item\">\n        <summary class=\"faq__question\">Le raccourci n'enregistre pas mon onglet sur Mac</summary>\n        <div class=\"faq__answer\">\n          <p>Dans <strong>Réglages Système &gt; Confidentialité et sécurité &gt; Automatisation</strong>, assurez-vous que votre navigateur est activé sous LinkCloud. Vous pouvez modifier ou désactiver le raccourci dans les réglages de LinkCloud (⌘,) sous <strong>Général</strong>. Safari, Chrome, Edge et Brave sont pris en charge.</p>\n        </div>\n      </details>\n\n      <details class=\"faq__item\">\n        <summary class=\"faq__question\">Je ne vois pas LinkCloud dans la feuille de partage</summary>\n        <div class=\"faq__answer\">\n          <p>Faites défiler jusqu'à la fin de la rangée d'apps de la feuille de partage, touchez <strong>Plus</strong> et activez LinkCloud. Il apparaît après la première ouverture de l'app.</p>\n        </div>\n      </details>\n\n      <details class=\"faq__item\">\n        <summary class=\"faq__question\">Comment ouvrir un dossier verrouillé ?</summary>\n        <div class=\"faq__answer\">\n          <p>Touchez le dossier et confirmez avec Face ID, Touch ID ou le code de votre appareil. Il se verrouille de nouveau lorsque l'app passe en arrière-plan. Les liens des dossiers verrouillés n'apparaissent pas dans Tous, Récents, la recherche ni Spotlight.</p>\n        </div>\n      </details>\n\n      <details class=\"faq__item\">\n        <summary class=\"faq__question\">Puis-je récupérer un lien supprimé ?</summary>\n        <div class=\"faq__answer\">\n          <p>Les liens supprimés restent dans <strong>Réglages &gt; Corbeille</strong> (sur Mac, la Corbeille dans la barre latérale) pendant 30 jours. En restaurer un le remet dans son dossier.</p>\n        </div>\n      </details>\n\n      <details class=\"faq__item\">\n        <summary class=\"faq__question\">Puis-je importer les favoris de mon navigateur ?</summary>\n        <div class=\"faq__answer\">\n          <p>Choisissez un fichier de favoris dans <strong>Réglages &gt; Importer des favoris</strong> et il est importé avec ses dossiers. Sur Mac, vous pouvez aussi sélectionner directement les favoris des navigateurs basés sur Chrome.</p>\n        </div>\n      </details>\n\n      <details class=\"faq__item\">\n        <summary class=\"faq__question\">Comment partager un dossier avec quelqu'un ?</summary>\n        <div class=\"faq__answer\">\n          <p>Maintenez le doigt sur la pastille du dossier (iPhone) ou faites un clic avec la touche Contrôle dessus dans la barre latérale (Mac) et choisissez <strong>Partager le dossier</strong>. Indiquez si les personnes peuvent seulement consulter ou aussi modifier, puis invitez-les.</p>\n        </div>\n      </details>\n\n      <details class=\"faq__item\">\n        <summary class=\"faq__question\">Comment supprimer toutes mes données ?</summary>\n        <div class=\"faq__answer\">\n          <p>Supprimez vos dossiers et videz la Corbeille, et les données sont aussi supprimées d'iCloud. Supprimer l'app efface les données restantes sur cet appareil. Vous pouvez aussi supprimer ce qui reste dans iCloud depuis <strong>Réglages &gt; compte Apple &gt; iCloud &gt; Gérer le stockage</strong> sur votre appareil.</p>\n        </div>\n      </details>\n    </div>",
+   "privacy": "<h1 class=\"article__title\">Politique de confidentialité</h1>\n    <p class=\"article__meta\">S'applique aux apps LinkCloud pour iPhone et Mac et à leur extension de partage. En vigueur depuis le 5 décembre 2026.</p>\n\n    <div class=\"callout\">\n      <ul>\n        <li>TeamEntry ne collecte aucune donnée personnelle telle que votre nom ou vos coordonnées.</li>\n        <li>Il n'y a ni compte, ni publicité, ni outil d'analyse, ni suivi. Pour aider à corriger l'app, seuls les rapports de plantage sont envoyés à Google Firebase.</li>\n        <li>Les liens que vous enregistrez sont stockés uniquement sur votre appareil et dans votre propre iCloud, et ne sont jamais envoyés à TeamEntry. TeamEntry n'a aucun serveur.</li>\n      </ul>\n    </div>\n\n    <h2>1. Informations traitées par l'app</h2>\n    <h3>Liens enregistrés</h3>\n    <p>L'adresse, le titre, la note, les tags, le dossier, l'état d'épinglage de chaque lien, ainsi que les moments où vous l'avez enregistré et ouvert, sont stockés dans l'espace propre de l'app sur votre appareil. Lorsque vous êtes connecté à iCloud, ils sont aussi stockés dans votre base de données iCloud privée (CloudKit) pour se synchroniser avec vos autres appareils utilisant le même compte Apple. Apple conserve ces données, et TeamEntry ne peut pas les voir.</p>\n\n    <h3>Titres et icônes</h3>\n    <p>Pour renseigner le titre et l'icône d'un lien, l'app se connecte directement au site de ce lien. Comme pour toute visite sur le web, le site peut voir certaines informations, comme l'adresse IP de votre appareil. Les icônes téléchargées sont stockées uniquement sur votre appareil.</p>\n\n    <h3>Suggestions de tags et de dossiers</h3>\n    <p>Sur les appareils compatibles avec Apple Intelligence, l'app suggère des tags et un dossier à partir du titre et de l'adresse d'un lien. Les suggestions sont produites uniquement par le modèle sur l'appareil et ne le quittent jamais.</p>\n\n    <h3>Presse-papiers</h3>\n    <p>Lorsque vous ouvrez l'app, elle vérifie seulement si le presse-papiers contient un lien afin d'afficher un bouton d'enregistrement. Elle ne lit le lien que lorsque vous touchez ce bouton.</p>\n\n    <h2>2. Autorisations</h2>\n    <ul>\n      <li>Face ID : utilisé uniquement pour confirmer que c'est bien vous lors de l'ouverture d'un dossier verrouillé. L'app ne reçoit jamais les données de votre visage.</li>\n      <li>Automatisation (Mac) : utilisée uniquement pour obtenir l'adresse et le titre de l'onglet du navigateur que vous regardez lorsque vous appuyez sur le raccourci.</li>\n      <li>Fichiers : lors de l'importation ou de l'exportation de favoris ou de fichiers LinkCloud, l'app ne lit et n'écrit que les fichiers que vous choisissez.</li>\n    </ul>\n    <p>Vous pouvez désactiver à tout moment une autorisation dans les Réglages ; seules les fonctions qui en dépendent cessent de fonctionner.</p>\n\n    <h2>3. Partage</h2>\n    <p>Lorsque vous partagez un dossier, les personnes que vous invitez voient les liens de ce dossier via iCloud. Lorsque vous exportez ou partagez des liens, ils ne vont qu'aux apps ou aux personnes que vous choisissez.</p>\n\n    <h2>4. Tiers</h2>\n    <p>Nous n'utilisons aucun SDK tiers de publicité ou d'analyse.</p>\n    <p>Pour savoir où l'app échoue et la corriger, l'app utilise Google Firebase Crashlytics. Lorsque l'app plante, elle envoie un rapport de plantage (l'endroit du code où elle s'est arrêtée), le modèle de l'appareil, la version d'iOS ou de macOS, la version de l'app et un identifiant défini pour chaque installation de l'app. Elle n'envoie jamais vos liens, notes, tags ni noms de dossiers. Ces données ne servent pas à vous identifier ni à vous suivre. Google les traite conformément à <a href=\"https://firebase.google.com/support/privacy\">Confidentialité et sécurité dans Firebase</a> et à la <a href=\"https://policies.google.com/privacy\">politique de confidentialité de Google</a>.</p>\n    <p>La synchronisation iCloud, les téléchargements depuis l'App Store et les rapports de plantage que vous choisissez de partager sont gérés par Apple selon la <a href=\"https://www.apple.com/legal/privacy/\">politique de confidentialité d'Apple</a> ; TeamEntry ne voit que des statistiques anonymes fournies par Apple.</p>\n\n    <h2>5. Conservation et suppression</h2>\n    <p>TeamEntry ne conserve aucune donnée d'utilisateur sur ses propres serveurs. Google supprime les rapports de plantage envoyés à Firebase après 90 jours.</p>\n    <p>Les liens supprimés restent dans la Corbeille pendant 30 jours, puis sont effacés. Vider la Corbeille les supprime immédiatement. Supprimer l'app efface ses données de cet appareil, et vous pouvez supprimer ce qui reste dans iCloud depuis les réglages de stockage iCloud de votre appareil.</p>\n\n    <h2>6. Confidentialité des enfants</h2>\n    <p>L'app ne collecte ni le nom, ni les coordonnées, ni aucune donnée personnelle similaire de quiconque, y compris des enfants.</p>\n\n    <h2>7. Modifications de cette politique</h2>\n    <p>Si cette politique change, nous la publierons sur cette page avec une nouvelle date d'entrée en vigueur.</p>\n\n    <h2>8. Contact</h2>\n    <p>Pour toute question sur la confidentialité, écrivez à <a href=\"mailto:{MAIL}?subject=%5BLinkCloud%5D%20Privacy\">{MAIL}</a>.</p>"
+  }
+ }
+}

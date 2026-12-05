@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RemoteScreen Confidentialité | TeamEntry</title>
+<meta name="description" content="TeamEntry crée des apps gratuites pour iPhone, iPad, Mac et Android.">
+<link rel="alternate" hreflang="en" href="../../../../en/apps/remote-screen/privacy/"><link rel="alternate" hreflang="ko" href="../../../../ko/apps/remote-screen/privacy/"><link rel="alternate" hreflang="ja" href="../../../../ja/apps/remote-screen/privacy/"><link rel="alternate" hreflang="zh-Hans" href="../../../../zh/apps/remote-screen/privacy/"><link rel="alternate" hreflang="fr" href="../../../../fr/apps/remote-screen/privacy/">
+<link rel="icon" href="../../../../img/mark.svg">
+<link rel="stylesheet" href="../../../../site.css?v=13">
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="../../../../fr/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3H3v18h4M17 3h4v18h-4" fill="none" stroke="currentColor" stroke-width="2.6"/><rect x="9" y="9" width="6" height="6" fill="currentColor"/></svg>TeamEntry</a><span class="crumb">RemoteScreen</span>
+  <nav><a href="../../../../fr/apps/remote-screen/">Aperçu</a><a href="../../../../fr/apps/remote-screen/support/">Assistance</a><a href="../../../../fr/apps/remote-screen/privacy/" class=on>Confidentialité</a></nav>
+  <details class="lang"><summary><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18"/></svg>Français</summary><div class="menu"><a href="../../../../en/apps/remote-screen/privacy/" hreflang="en" lang="en">English</a><a href="../../../../ko/apps/remote-screen/privacy/" hreflang="ko" lang="ko">한국어</a><a href="../../../../ja/apps/remote-screen/privacy/" hreflang="ja" lang="ja">日本語</a><a href="../../../../zh/apps/remote-screen/privacy/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="../../../../fr/apps/remote-screen/privacy/" hreflang="fr" lang="fr" class=on>Français</a></div></details>
+</div></header>
+<main>
+<section class="doc"><div class="wrap narrow prose"><h1 class="article__title">Politique de confidentialité</h1>
+    <p class="article__meta">S'applique aux apps RemoteScreen pour iPhone, iPad et Mac. En vigueur depuis le 16 novembre 2026.</p>
+
+    <div class="callout">
+      <ul>
+        <li>TeamEntry ne collecte aucune donnée personnelle via cette app.</li>
+        <li>Il n'y a ni compte, ni publicité, ni outil d'analyse, ni suivi.</li>
+        <li>
+          Votre écran et vos saisies ne circulent, chiffrés, qu'entre votre Mac et vos appareils.
+          Ils ne passent jamais par les serveurs de TeamEntry et n'y sont jamais stockés.
+        </li>
+      </ul>
+    </div>
+
+    <h2>1. Informations traitées par l'app</h2>
+    <h3>Écran et saisies</h3>
+    <p>
+      L'écran de votre Mac ainsi que vos saisies tactiles et clavier circulent directement entre le Mac et les appareils que vous avez jumelés.
+      Les connexions passent par votre réseau Tailscale ou par un réseau local que vous avez autorisé, chiffrées avec TLS 1.3 sur QUIC.
+      TeamEntry ne reçoit ni ne stocke jamais ce contenu.
+    </p>
+
+    <h3>Stockées uniquement sur vos appareils</h3>
+    <p>L'app conserve ce qui suit uniquement sur vos appareils. Ces données sont supprimées lorsque vous supprimez l'app.</p>
+    <ul>
+      <li>La liste, les noms et les empreintes de certificat des Mac et appareils jumelés</li>
+      <li>Une clé d'appareil créée dans le Secure Enclave et le certificat de serveur du Mac. Les deux restent dans le trousseau et ne peuvent pas être exportés.</li>
+      <li>Les réglages de l'app, comme la qualité et le réseau</li>
+      <li>L'utilisation quotidienne des données Wi-Fi et cellulaires</li>
+      <li>Les conversations Demander à l'IA de l'onglet Guide</li>
+    </ul>
+
+    <h3>Demander à l'IA</h3>
+    <p>Les réponses de l'onglet Guide sont générées sur l'appareil par Apple Intelligence. Vos questions et les réponses ne sont pas envoyées à TeamEntry.</p>
+
+    <h2>2. Autorisations</h2>
+    <ul>
+      <li>Appareil photo (iPhone, iPad) : utilisé uniquement pour scanner le code QR de jumelage sur votre Mac. Rien n'est enregistré ni envoyé.</li>
+      <li>Face ID (iPhone, iPad) : confirme que c'est bien vous avant l'utilisation de la clé d'appareil à chaque connexion. L'app ne reçoit que le résultat.</li>
+      <li>Réseau local : trouve les Mac et appareils du même Wi-Fi et s'y connecte.</li>
+      <li>Enregistrement de l'écran et de l'audio système (Mac) : envoie l'écran à vos appareils jumelés.</li>
+      <li>Accessibilité (Mac) : transmet au Mac les saisies tactiles et clavier de vos appareils jumelés.</li>
+    </ul>
+    <p>Vous pouvez désactiver à tout moment une autorisation dans les Réglages. Seules les fonctions qui en dépendent cessent de fonctionner.</p>
+
+    <h2>3. Services tiers</h2>
+    <p>L'app ne contient aucun SDK tiers de publicité, d'analyse ou de rapports de plantage.</p>
+    <ul>
+      <li>
+        Tailscale est un service distinct que vous installez et auquel vous vous connectez vous-même.
+        Les informations qu'il traite relèvent de la <a href="https://tailscale.com/privacy-policy">politique de confidentialité de Tailscale</a>.
+      </li>
+      <li>
+        Les téléchargements depuis l'App Store et les rapports de plantage que vous choisissez de partager sont gérés par Apple selon la
+        <a href="https://www.apple.com/legal/privacy/">politique de confidentialité d'Apple</a>.
+        TeamEntry ne voit que des statistiques anonymes fournies par Apple.
+      </li>
+    </ul>
+
+    <h2>4. Conservation et suppression</h2>
+    <p>
+      TeamEntry ne conserve aucune donnée d'utilisateur.
+      Les données de vos appareils sont supprimées lorsque vous supprimez un Mac ou une conversation dans l'app, ou lorsque vous supprimez l'app.
+    </p>
+
+    <h2>5. Confidentialité des enfants</h2>
+    <p>L'app ne collecte les données personnelles de personne, y compris celles des enfants.</p>
+
+    <h2>6. Modifications de cette politique</h2>
+    <p>
+      Si cette politique change, nous publierons ici la nouvelle version avec une nouvelle date d'entrée en vigueur.
+      Si la manière dont nous traitons les données change, nous l'indiquerons aussi dans les notes de mise à jour de l'app.
+    </p>
+
+    <h2>7. Contact</h2>
+    <p>
+      Pour toute question sur la confidentialité, écrivez à
+      <a href="mailto:lgw9898@gmail.com?subject=%5BRemoteScreen%5D%20Privacy">lgw9898@gmail.com</a>.
+    </p></div></section>
+</main>
+<footer><div class="wrap"><span class="math">0 · ∞</span><a href="mailto:lgw9898@gmail.com">lgw9898@gmail.com</a></div></footer>
+<script>
+document.addEventListener("click", function (e) {
+  document.querySelectorAll("details.lang[open]").forEach(function (d) { if (!d.contains(e.target)) d.removeAttribute("open"); });
+});
+</script>
+</body>
+</html>
