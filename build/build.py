@@ -1,0 +1,262 @@
+#!/usr/bin/env python3
+"""TeamEntry 사이트를 다섯 언어로 만듭니다.
+
+공통 문구는 content/site/<언어>.json, 앱 문구는 content/apps/<앱>/<언어>.json,
+스토어 정보는 content/apps/<앱>/app.json, 그림은 assets/에 있습니다. 결과는 _site/에 씁니다.
+"""
+import html, json, math, random, shutil
+from pathlib import Path
+
+REPO = Path(__file__).resolve().parent.parent
+CONTENT = REPO / "content"
+ASSETS = REPO / "assets"
+OUT = REPO / "_site"
+MAIL = "lgw9898@gmail.com"
+# 언어 코드와 주소에 쓰는 폴더 이름입니다. 중국어 간체는 주소를 zh로 유지합니다.
+LANGS = {"en": "en", "ko": "ko", "ja": "ja", "zh-Hans": "zh", "fr": "fr"}
+NAME = {"en": "English", "ko": "한국어", "ja": "日本語", "zh-Hans": "简体中文", "fr": "Français"}
+CSS = "assets/site.css?v=14"
+
+LOGO = ('<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3H3v18h4M17 3h4v18h-4" fill="none" '
+        'stroke="currentColor" stroke-width="2.6"/><rect x="9" y="9" width="6" height="6" fill="currentColor"/></svg>')
+GLOBE = ('<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6">'
+         '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18"/></svg>')
+
+APPS = sorted((dict(json.loads((d / "app.json").read_text()), slug=d.name)
+               for d in (CONTENT / "apps").iterdir() if (d / "app.json").exists()), key=lambda a: a["order"])
+
+
+def lemniscate():
+    pts = []
+    for k in range(361):
+        t = math.radians(k)
+        d = 1 + math.sin(t) ** 2
+        pts.append((500 + 440 * math.cos(t) / d, 180 + 440 * math.sin(t) * math.cos(t) / d))
+    return "M" + " L".join(f"{x:.1f} {y:.1f}" for x, y in pts) + " Z"
+
+
+def stars():
+    rnd = random.Random(7)
+    out = []
+    for k in range(170):
+        x, y = rnd.uniform(0, 1600), rnd.uniform(0, 900)
+        r = rnd.choice([0.6, 0.8, 0.8, 1.0, 1.2, 1.6])
+        tw = ' class="tw"' if k % 9 == 0 else ""
+        out.append(f'<circle{tw} cx="{x:.0f}" cy="{y:.0f}" r="{r}" opacity="{rnd.uniform(0.25, 0.9):.2f}" '
+                   f'style="animation-delay:{rnd.uniform(0, 6):.1f}s"/>')
+    return "".join(out)
+
+
+INF, STARS = lemniscate(), stars()
+
+
+def shots(slug, lang):
+    """그 언어의 스크린샷, 없으면 영어 스크린샷입니다."""
+    for l in (lang, "en"):
+        files = sorted((ASSETS / "apps" / slug / "screens" / l).glob("*.jpg"))
+        if files:
+            return [f"assets/apps/{slug}/screens/{l}/{f.name}" for f in files]
+    return []
+
+
+def wide(slug, lang):
+    """넓은 그림은 wide/<언어>.jpg, wide/en.jpg, wide.jpg 순서로 찾습니다."""
+    for rel in (f"wide/{lang}.jpg", "wide/en.jpg", "wide.jpg"):
+        if (ASSETS / "apps" / slug / rel).exists():
+            return f"assets/apps/{slug}/{rel}"
+    return None
+
+
+def icon(slug):
+    return f"assets/apps/{slug}/icon.png"
+
+
+def fill(s, c):
+    contact = (f'<section class="contact-card"><div><h2>{c["ui"]["contact_title"]}</h2><p>{c["ui"]["contact_body"]}</p></div>'
+               f'<a class="button" href="mailto:{MAIL}">{MAIL}</a></section>')
+    return (s.replace("{CONTACT}", contact).replace("{MAIL}", MAIL))
+
+
+def lang_menu(up, path, lang):
+    items = "".join(f'<a href="{up}{d}/{path}" hreflang="{l}" lang="{l}"'
+                    f'{" class=on" if l == lang else ""}>{NAME[l]}</a>' for l, d in LANGS.items())
+    return f'<details class="lang"><summary>{GLOBE}{NAME[lang]}</summary><div class="menu">{items}</div></details>'
+
+
+def page(c, lang, path, title, body, app=None, active=None):
+    up = "../" * (1 + path.count("/"))
+    home = f"{up}{LANGS[lang]}/"
+    ui = c["ui"]
+    if app:
+        base = f"{up}{LANGS[lang]}/apps/{app}/"
+        items = [(ui["nav_overview"], base, "overview"), (ui["nav_support"], base + "support/", "support"),
+                 (ui["nav_privacy"], base + "privacy/", "privacy")]
+        nav = "".join(f'<a href="{h}"{" class=on" if k == active else ""}>{t}</a>' for t, h, k in items)
+        crumb = f'<span class="crumb">{c["apps"][app]["name"]}</span>'
+    else:
+        nav = f'<a href="{home}#apps">{ui["nav_apps"]}</a><a href="{home}#doctrine">{ui["nav_doctrine"]}</a>'
+        crumb = ""
+    alts = "".join(f'<link rel="alternate" hreflang="{l}" href="{up}{d}/{path}">' for l, d in LANGS.items())
+    return f"""<!doctype html>
+<html lang="{lang}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title}</title>
+<meta name="description" content="{html.escape(c['home']['description'])}">
+{alts}
+<link rel="icon" href="{up}assets/mark.svg">
+<link rel="stylesheet" href="{up}{CSS}">
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="{home}">{LOGO}TeamEntry</a>{crumb}
+  <nav>{nav}</nav>
+  {lang_menu(up, path, lang)}
+</div></header>
+<main>
+{body}
+</main>
+<footer><div class="wrap"><span class="math">0 · ∞</span><a href="mailto:{MAIL}">{MAIL}</a></div></footer>
+<script>
+document.addEventListener("click", function (e) {{
+  document.querySelectorAll("details.lang[open]").forEach(function (d) {{ if (!d.contains(e.target)) d.removeAttribute("open"); }});
+}});
+</script>
+</body>
+</html>
+"""
+
+
+def home(c, lang):
+    up = "../"
+    cards = []
+    for i, a in enumerate(APPS, 1):
+        cards.append(f"""<a class="entry" href="apps/{a['slug']}/">
+  <span class="idx math">a<sub>{i}</sub></span>
+  <img src="{up}{icon(a['slug'])}" alt="">
+  <h3>{c['apps'][a['slug']]['name']}</h3>
+</a>""")
+    cards.append(f"""<div class="entry next">
+  <span class="idx math">a<sub>{len(APPS) + 1}</sub></span>
+  <div class="plus math">n + 1</div>
+</div>""")
+    body = f"""<section class="dark cosmos">
+  <svg class="stars" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">{STARS}</svg>
+  <div class="wrap">
+    <svg class="inf" viewBox="0 0 1000 360" aria-hidden="true">
+      <path id="inf" d="{INF}"/>
+      <circle class="zero" cx="500" cy="180" r="6"/>
+      <circle class="walker" r="4"><animateMotion dur="18s" repeatCount="indefinite"><mpath href="#inf"/></animateMotion></circle>
+    </svg>
+    <h1 class="cosmos-word">Cosmos</h1>
+  </div>
+</section>
+
+<section id="apps" class="block"><div class="wrap">
+  <div class="matrix">
+{chr(10).join(cards)}
+  </div>
+</div></section>
+
+<section id="doctrine" class="dark block axioms"><div class="wrap">
+  <p class="math">p = 0</p>
+  <p class="math">n + 1</p>
+  <p class="math big">0 · ∞</p>
+  <p class="qed">∎</p>
+</div></section>"""
+    return page(c, lang, "", "TeamEntry", body)
+
+
+def app_page(c, lang, i, a):
+    up, ui, t = "../../../", c["ui"], c["apps"][a["slug"]]
+    if a.get("soon"):
+        cta = f'<span class="btn soon">{ui["soon"]}</span>'
+    else:
+        cta = f'<a class="btn" href="{a["appstore"]}">{ui["app_store"]}</a>'
+        if a.get("play"):
+            cta += f'<a class="btn ghost" href="{a["play"]}">{ui["google_play"]}</a>'
+    imgs = "".join(f'<img src="{up}{s}" alt="" loading="lazy">' for s in shots(a["slug"], lang))
+    strip = f'<div class="strip-wrap"><div class="strip">{imgs}</div></div>' if imgs else ""
+    w = wide(a["slug"], lang)
+    wide_html = (f'<section class="dark block"><div class="wrap"><img class="wide" src="{up}{w}" alt="" loading="lazy"></div></section>'
+                 if w else "")
+    roman = ["i", "ii", "iii", "iv", "v", "vi", "vii", "viii"]
+    specs = "".join(f'<li><span class="math">{roman[k]}.</span>{ft}</li>' for k, (ft, _) in enumerate(t["features"]))
+    body = f"""<section class="app-hero"><div class="wrap">
+  <img class="icon" src="{up}{icon(a['slug'])}" alt="">
+  <p class="name"><span class="math">a<sub>{i}</sub></span> &nbsp; {t['name']} &nbsp; <span class="math">p = 0</span></p>
+  <h1 class="display">{t['headline']}</h1>
+  <p class="lead">{t['summary']}</p>
+  <div class="cta">{cta}</div>
+  <p class="platforms">{t['platforms']}</p>
+</div></section>
+{strip}
+<section class="block"><div class="wrap">
+  <ol class="specs">{specs}</ol>
+</div></section>
+{wide_html}"""
+    return page(c, lang, f"apps/{a['slug']}/", f"{t['name']} | TeamEntry", body, a["slug"], "overview")
+
+
+def doc_page(c, lang, a, kind):
+    t = c["apps"][a["slug"]]
+    body = f'<section class="doc"><div class="wrap narrow prose">{fill(t[kind], c)}</div></section>'
+    title = c["ui"]["nav_support"] if kind == "support" else c["ui"]["nav_privacy"]
+    return page(c, lang, f"apps/{a['slug']}/{kind}/", f"{t['name']} {title} | TeamEntry", body, a["slug"], kind)
+
+
+def write(path, text):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(text)
+
+
+def load(lang):
+    c = json.loads((CONTENT / "site" / f"{lang}.json").read_text())
+    c["apps"] = {a["slug"]: json.loads((CONTENT / "apps" / a["slug"] / f"{lang}.json").read_text()) for a in APPS}
+    return c
+
+
+def redirect(path, target, canonical):
+    write(OUT / path / "index.html", f"""<!doctype html>
+<html><head><meta charset="utf-8"><title>TeamEntry</title>
+<meta http-equiv="refresh" content="0; url={target}">
+<link rel="canonical" href="https://teamentry.github.io/{canonical}">
+</head><body><a href="{target}">{target}</a></body></html>
+""")
+
+
+def main():
+    if OUT.exists():
+        shutil.rmtree(OUT)
+    for lang, d in LANGS.items():
+        c = load(lang)
+        write(OUT / d / "index.html", home(c, lang))
+        for i, a in enumerate(APPS, 1):
+            write(OUT / d / "apps" / a["slug"] / "index.html", app_page(c, lang, i, a))
+            for kind in ("support", "privacy"):
+                write(OUT / d / "apps" / a["slug"] / kind / "index.html", doc_page(c, lang, a, kind))
+    # 예전 주소를 새 주소로 넘깁니다. App Store에 적힌 지원, 개인정보 주소가 계속 열려야 합니다.
+    for r in json.loads((REPO / "build" / "redirects.json").read_text()):
+        for kind in ("", "support/", "privacy/"):
+            path = r["from"] + kind
+            redirect(path, "../" * path.count("/") + r["to"] + kind, r["to"] + kind)
+    shutil.copytree(ASSETS, OUT / "assets")
+    write(OUT / "assets" / "mark.svg", LOGO.replace('aria-hidden="true"', 'xmlns="http://www.w3.org/2000/svg"'))
+    alts = "".join(f'<link rel="alternate" hreflang="{l}" href="{d}/">' for l, d in LANGS.items())
+    links = " ".join(f'<a href="{d}/">{NAME[l]}</a>' for l, d in LANGS.items())
+    write(OUT / "index.html", f"""<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>TeamEntry</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{alts}
+<script>
+var s={json.dumps(list(LANGS.values()))},w=navigator.languages||[navigator.language||"en"],l="en";
+for(var i=0;i<w.length;i++){{var p=w[i].toLowerCase().split("-")[0];if(s.indexOf(p)>=0){{l=p;break;}}}}
+location.replace(l+"/");
+</script></head>
+<body><p>{links}</p></body></html>
+""")
+
+
+if __name__ == "__main__":
+    main()

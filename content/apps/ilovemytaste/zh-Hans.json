@@ -1,0 +1,34 @@
+{
+  "name": "ILoveMyTaste",
+  "summary": "汇集所有音乐应用的收听记录，呈现你的音乐品味。",
+  "platforms": "iPhone",
+  "headline": "你的品味，<br>一页呈现。",
+  "features": [
+    [
+      "你的热门网格",
+      ""
+    ],
+    [
+      "回顾卡片",
+      ""
+    ],
+    [
+      "数据会累积",
+      ""
+    ],
+    [
+      "任何音乐应用",
+      ""
+    ],
+    [
+      "小组件",
+      ""
+    ],
+    [
+      "深色而安静",
+      ""
+    ]
+  ],
+  "support": "<h1 class=\"article__title\">ILoveMyTaste 支持</h1>\n<p class=\"article__meta\">入门、常见问题与联系方式</p>\n{CONTACT}\n<h2>入门</h2>\n<ol>\n<li>ILoveMyTaste 上线后，从 App Store 下载。</li>\n<li>从你使用的音乐应用导入收听记录，应用会逐一引导你完成。</li>\n<li>随着记录导入，你的热门网格、统计数据和回顾会逐渐丰富起来。</li>\n</ol>\n<h2>常见问题</h2>\n<div class=\"faq\">\n<details><summary>要花钱吗？</summary><p>不用。ILoveMyTaste 免费，没有订阅，也没有广告。</p></details>\n<details><summary>有些日子显示为空</summary><p>如果你的记录中某天没有播放，ILoveMyTaste 会如实显示为空，而不是去猜测。</p></details>\n</div>",
+  "privacy": "<h1 class=\"article__title\">隐私政策</h1>\n<p class=\"article__meta\">适用于 iPhone 上的 ILoveMyTaste。生效日期：2026年12月5日。</p>\n<div class=\"callout\"><ul>\n<li>ILoveMyTaste 不会收集你的姓名、电子邮件、联系方式等个人数据。</li>\n<li>没有账户，也没有广告。</li>\n<li>你导入的收听记录只保存在你的设备上，不会发送到 TeamEntry 的服务器。</li>\n</ul></div>\n<h2>1. 应用处理的信息</h2>\n<p>当你选择来自 Spotify 或 Apple Music 的播放记录文件时，应用会在设备上读取该文件，并保存歌曲、艺人、专辑名称以及播放时间和时长。统计、Topster 和回顾都在设备上根据这些记录生成。</p>\n<h2>2. 权限</h2>\n<ul>\n<li><strong>Apple Music（可选）：</strong>仅在你于设置中连接后使用，用于读取资料库歌曲的播放次数并添加新的播放记录。</li>\n<li><strong>添加到照片（可选）：</strong>仅在你保存图片或视频时使用。应用不会读取你的照片。</li>\n</ul>\n<h2>3. 专辑封面</h2>\n<p>为了显示专辑封面，应用会把屏幕上歌曲的歌曲、艺人和专辑名称发送给外部音乐搜索服务，并从中加载封面图片。不会发送播放次数或账户信息。与普通网页请求一样，这些服务可以看到你设备的 IP 地址。</p>\n<h2>4. 使用数据</h2>\n<p>为了了解哪些功能被使用以及哪里出现问题，应用使用 Google Firebase Analytics。它会发送功能使用情况（例如导入的播放次数、分享的卡片类型），以及设备型号、iOS 版本、应用版本和每次安装生成的标识符。不会发送歌曲名称等收听记录内容或搜索词。在设置中关闭“Share usage data”即可停止发送。Google 会依据 <a href=\"https://policies.google.com/privacy?hl=zh-CN\">Google 隐私权政策</a>处理这些数据。</p>\n<h2>5. 保留与删除</h2>\n<p>TeamEntry 不在自己的服务器上保存任何用户数据。删除应用后，保存在设备上的记录也会一并删除。</p>\n<h2>6. 儿童隐私</h2>\n<p>本应用不会收集任何人（包括儿童）的姓名、联系方式等个人数据。</p>\n<h2>7. 政策变更</h2>\n<p>如本政策有变更，新版本将连同新的生效日期发布在本页面。</p>\n<h2>8. 联系我们</h2>\n<p>如有隐私相关问题，请发送邮件至 <a href=\"mailto:{MAIL}\">{MAIL}</a>。</p>"
+}

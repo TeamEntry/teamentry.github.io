@@ -1,0 +1,17 @@
+{
+  "ui": {
+    "nav_doctrine": "Doctrine",
+    "nav_apps": "Apps",
+    "nav_overview": "Aperçu",
+    "nav_support": "Assistance",
+    "nav_privacy": "Confidentialité",
+    "app_store": "Télécharger dans l'App Store",
+    "google_play": "Disponible sur Google Play",
+    "soon": "Bientôt disponible",
+    "contact_title": "Contact",
+    "contact_body": "Écrivez-nous pour signaler un bug ou poser une question."
+  },
+  "home": {
+    "description": "TeamEntry crée des apps gratuites pour iPhone, iPad, Mac et Android."
+  }
+}
