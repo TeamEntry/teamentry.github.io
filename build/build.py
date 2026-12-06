@@ -17,10 +17,8 @@ OG_LOCALE = {"en": "en_US", "ko": "ko_KR", "ja": "ja_JP", "zh-Hans": "zh_CN", "f
 # 언어 코드와 주소에 쓰는 폴더 이름입니다. 중국어 간체는 주소를 zh로 유지합니다.
 LANGS = {"en": "en", "ko": "ko", "ja": "ja", "zh-Hans": "zh", "fr": "fr"}
 NAME = {"en": "English", "ko": "한국어", "ja": "日本語", "zh-Hans": "简体中文", "fr": "Français"}
-CSS = "assets/site.css?v=14"
+CSS = "assets/site.css?v=15"
 
-LOGO = ('<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3H3v18h4M17 3h4v18h-4" fill="none" '
-        'stroke="currentColor" stroke-width="2.6"/><rect x="9" y="9" width="6" height="6" fill="currentColor"/></svg>')
 GLOBE = ('<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6">'
          '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18"/></svg>')
 
@@ -193,7 +191,7 @@ def page(c, lang, path, title, body, app=None, active=None):
 </head>
 <body>
 <header><div class="wrap">
-  <a class="brand" href="{home}">{LOGO}TeamEntry</a>{crumb}
+  <a class="brand" href="{home}"><img src="{up}assets/favicon.svg" alt="">TeamEntry</a>{crumb}
   <nav>{nav}</nav>
   {lang_menu(up, path, lang)}
 </div></header>

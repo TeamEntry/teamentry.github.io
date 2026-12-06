@@ -24,7 +24,7 @@ section.block { padding: 140px 0; }
 header { position: sticky; top: 0; z-index: 9; background: rgba(11, 11, 11, 0.92); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); color: var(--paper); }
 header .wrap { display: flex; align-items: center; height: 56px; gap: 20px; }
 .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; letter-spacing: -0.02em; font-size: 17px; }
-.brand svg { width: 22px; height: 22px; }
+.brand img { width: 24px; height: 24px; border-radius: 6px; }
 .crumb { font-size: 14px; color: var(--gray); }
 header nav { margin-left: auto; display: flex; gap: 22px; font-size: 13px; color: #a5a5a5; }
 header nav a:hover, header nav a.on { color: var(--paper); }
