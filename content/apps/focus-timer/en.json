@@ -1,0 +1,34 @@
+{
+  "name": "Focus Timer",
+  "summary": "A focus timer with a single dial. The same time on every device.",
+  "platforms": "iPhone, iPad, Apple Watch, Mac",
+  "headline": "Simple.<br>Free.<br>Synced.",
+  "features": [
+    [
+      "Set it with one dial",
+      ""
+    ],
+    [
+      "Same time on every device",
+      ""
+    ],
+    [
+      "Lock Screen and Dynamic Island",
+      ""
+    ],
+    [
+      "An alarm that rings until you stop it",
+      ""
+    ],
+    [
+      "Records by week, month and year",
+      ""
+    ],
+    [
+      "Your own dial colors",
+      ""
+    ]
+  ],
+  "support": "<h1 class=\"article__title\">Focus Timer Support</h1>\n<p class=\"article__meta\">Getting started, FAQ and contact</p>\n{CONTACT}\n<h2>Getting started</h2>\n<ol>\n<li>Download Focus Timer from the App Store and open it.</li>\n<li>Turn the dial to set the time and tap Start.</li>\n<li>Sign in to iCloud with the same Apple Account on each device, and your iPad and Apple Watch show the same time.</li>\n</ol>\n<h2>Frequently asked questions</h2>\n<div class=\"faq\">\n<details><summary>My devices show different times</summary><p>Make sure every device is signed in to iCloud with the same Apple Account, then open the app again. Your Apple Watch must be paired with your iPhone.</p></details>\n<details><summary>The alarm does not ring</summary><p>Check that notifications for Focus Timer are on in the Settings app, and that this device is chosen to get alerts in the app's settings.</p></details>\n<details><summary>Do I need an account?</summary><p>No. Your records are stored in your own iCloud. There is no TeamEntry account.</p></details>\n<details><summary>Does it cost anything?</summary><p>No. Focus Timer is free, with no subscription and no ads.</p></details>\n</div>",
+  "privacy": "<h1 class=\"article__title\">Privacy Policy</h1>\n<p class=\"article__meta\">Applies to Focus Timer on iPhone, iPad, Apple Watch and Mac. Effective December 6, 2026.</p>\n<div class=\"callout\"><ul>\n<li>Focus Timer does not collect personal data such as your name or contact details. To improve the app, it sends only crash reports and anonymous usage statistics, and you can turn statistics off in Settings.</li>\n<li>No accounts and no ads.</li>\n<li>Your timer and focus records stay on this device and in your own iCloud.</li>\n</ul></div>\n<h2>1. Information the app handles</h2>\n<p>Timer state, focus records and settings are stored on your device. If you are signed in to iCloud, they sync through your own private iCloud so your other devices show them too. Apple Watch exchanges them directly with your iPhone. TeamEntry cannot see this data.</p>\n<h2>2. Permissions</h2>\n<ul>\n<li><strong>Notifications and alarms:</strong> used only to ring when focus or a break ends. Notifications are created on the device.</li>\n</ul>\n<p>You can turn permissions off in Settings at any time; only the features that need them stop.</p>\n<h2>3. Third parties</h2>\n<p>No advertising or tracking tools. Google Firebase is used only for crash reports and usage statistics.</p>\n<p>If the app crashes, it sends Google Firebase Crashlytics a report so we can fix it: where the code stopped, device model, OS version, app version and a random ID for this installation. Focus records are never sent.</p>\n<p>To improve the app, it sends anonymous usage statistics to Google Analytics for Firebase: the screens you open (Settings, Records), how many focus sessions you start and finish on this device and their length in minutes, plus app version, device model, OS, country and a random ID for this installation. It never sends your advertising ID and is not used for advertising or to track you. Widgets and the Apple Watch app send nothing. You can turn it off any time in Settings with Share Usage Statistics.</p>\n<p>Google handles this data under <a href=\"https://firebase.google.com/support/privacy\">Firebase Privacy</a> and the <a href=\"https://policies.google.com/privacy\">Google Privacy Policy</a>. iCloud sync and App Store downloads are handled by Apple under the <a href=\"https://www.apple.com/legal/privacy/\">Apple Privacy Policy</a>.</p>\n<h2>4. Retention and deletion</h2>\n<p>TeamEntry keeps no user data on its own servers. Crash reports are kept on Google's servers for 90 days and usage statistics for up to 14 months. Deleting the app deletes its data on that device; data left in iCloud can be deleted in your device's iCloud storage settings.</p>\n<h2>5. Changes</h2>\n<p>If this policy changes, we will post it here with a new effective date.</p>\n<h2>6. Contact</h2>\n<p>Send privacy questions to {MAIL}.</p>"
+}

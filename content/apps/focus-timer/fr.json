@@ -1,0 +1,34 @@
+{
+  "name": "Focus Timer",
+  "summary": "Un minuteur de concentration à cadran unique. Le même temps sur tous vos appareils.",
+  "platforms": "iPhone, iPad, Apple Watch, Mac",
+  "headline": "Simple.<br>Gratuit.<br>Synchronisé.",
+  "features": [
+    [
+      "Un seul cadran pour régler",
+      ""
+    ],
+    [
+      "Le même temps partout",
+      ""
+    ],
+    [
+      "Écran verrouillé et Dynamic Island",
+      ""
+    ],
+    [
+      "Une alarme qui sonne jusqu'à l'arrêt",
+      ""
+    ],
+    [
+      "Historique par semaine, mois et année",
+      ""
+    ],
+    [
+      "Les couleurs de votre cadran",
+      ""
+    ]
+  ],
+  "support": "<h1 class=\"article__title\">Assistance Focus Timer</h1>\n<p class=\"article__meta\">Prise en main, FAQ et contact</p>\n{CONTACT}\n<h2>Prise en main</h2>\n<ol>\n<li>Téléchargez Focus Timer depuis l'App Store et ouvrez-le.</li>\n<li>Tournez le cadran pour régler la durée, puis touchez Démarrer.</li>\n<li>Connectez-vous à iCloud avec le même compte Apple sur chaque appareil : votre iPad et votre Apple Watch affichent le même temps.</li>\n</ol>\n<h2>Questions fréquentes</h2>\n<div class=\"faq\">\n<details><summary>Mes appareils n'affichent pas le même temps</summary><p>Vérifiez que chaque appareil est connecté à iCloud avec le même compte Apple, puis rouvrez l'app. Votre Apple Watch doit être jumelée à votre iPhone.</p></details>\n<details><summary>L'alarme ne sonne pas</summary><p>Vérifiez que les notifications de Focus Timer sont activées dans Réglages, et que cet appareil est choisi pour recevoir les alertes dans les réglages de l'app.</p></details>\n<details><summary>Faut-il un compte ?</summary><p>Non. Votre historique est enregistré dans votre propre iCloud. Il n'y a pas de compte TeamEntry.</p></details>\n<details><summary>Est-ce payant ?</summary><p>Non. Focus Timer est gratuit, sans abonnement ni publicité.</p></details>\n</div>",
+  "privacy": "<h1 class=\"article__title\">Politique de confidentialité</h1>\n<p class=\"article__meta\">S'applique à Focus Timer sur iPhone, iPad, Apple Watch et Mac. En vigueur depuis le 6 décembre 2026.</p>\n<div class=\"callout\"><ul>\n<li>Focus Timer ne collecte aucune donnée personnelle comme votre nom ou vos coordonnées. Pour améliorer l'app, elle n'envoie que des rapports de plantage et des statistiques d'utilisation anonymes, que vous pouvez désactiver dans Réglages.</li>\n<li>Ni compte ni publicité.</li>\n<li>Votre minuteur et votre historique restent sur cet appareil et dans votre propre iCloud.</li>\n</ul></div>\n<h2>1. Informations traitées par l'app</h2>\n<p>L'état du minuteur, l'historique et les réglages sont enregistrés sur votre appareil. Si vous êtes connecté à iCloud, ils se synchronisent via votre iCloud privé pour s'afficher sur vos autres appareils. L'Apple Watch les échange directement avec votre iPhone. TeamEntry ne peut pas voir ces données.</p>\n<h2>2. Autorisations</h2>\n<ul>\n<li><strong>Notifications et alarmes :</strong> utilisées uniquement pour sonner à la fin d'une session ou d'une pause. Les notifications sont créées sur l'appareil.</li>\n</ul>\n<p>Vous pouvez désactiver ces autorisations à tout moment dans Réglages ; seules les fonctions qui en ont besoin s'arrêtent.</p>\n<h2>3. Tiers</h2>\n<p>Aucun outil de publicité ni de suivi. Google Firebase sert uniquement aux rapports de plantage et aux statistiques d'utilisation.</p>\n<p>Si l'app plante, elle envoie un rapport à Google Firebase Crashlytics pour que nous puissions corriger le problème : l'endroit où le code s'est arrêté, le modèle d'appareil, la version du système, la version de l'app et un identifiant aléatoire propre à cette installation. Votre historique n'est jamais envoyé.</p>\n<p>Pour améliorer l'app, elle envoie des statistiques d'utilisation anonymes à Google Analytics for Firebase : les écrans ouverts (Réglages, Historique), le nombre de sessions démarrées et terminées sur cet appareil et leur durée en minutes, ainsi que la version de l'app, le modèle d'appareil, le système, le pays et un identifiant aléatoire propre à cette installation. L'identifiant publicitaire n'est jamais envoyé, et rien n'est utilisé pour la publicité ou pour vous suivre. Les widgets et l'app Apple Watch n'envoient rien. Vous pouvez désactiver ces statistiques à tout moment dans Réglages.</p>\n<p>Google traite ces données conformément à la <a href=\"https://firebase.google.com/support/privacy?hl=fr\">confidentialité Firebase</a> et aux <a href=\"https://policies.google.com/privacy?hl=fr\">règles de confidentialité de Google</a>. La synchronisation iCloud et les téléchargements sur l'App Store sont traités par Apple selon sa <a href=\"https://www.apple.com/fr/legal/privacy/\">politique de confidentialité</a>.</p>\n<h2>4. Conservation et suppression</h2>\n<p>TeamEntry ne conserve aucune donnée utilisateur sur ses propres serveurs. Les rapports de plantage sont conservés 90 jours et les statistiques jusqu'à 14 mois sur les serveurs de Google. Supprimer l'app efface ses données sur cet appareil ; les données restées dans iCloud peuvent être supprimées dans les réglages de stockage iCloud de l'appareil.</p>\n<h2>5. Modifications</h2>\n<p>Si cette politique change, nous la publierons ici avec une nouvelle date d'entrée en vigueur.</p>\n<h2>6. Contact</h2>\n<p>Envoyez vos questions sur la confidentialité à {MAIL}.</p>"
+}
