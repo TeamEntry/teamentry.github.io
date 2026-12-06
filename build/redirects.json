@@ -1,0 +1,13 @@
+[
+  {"from": "kiku/", "to": "ko/apps/kiku/"},
+  {"from": "en/kiku/", "to": "en/apps/kiku/"},
+  {"from": "link-cloud/", "to": "ko/apps/link-cloud/"},
+  {"from": "en/link-cloud/", "to": "en/apps/link-cloud/"},
+  {"from": "screen-anywhere/", "to": "ko/apps/remote-screen/"},
+  {"from": "en/screen-anywhere/", "to": "en/apps/remote-screen/"},
+  {"from": "en/apps/tunestats/", "to": "en/apps/ilovemytaste/"},
+  {"from": "ko/apps/tunestats/", "to": "ko/apps/ilovemytaste/"},
+  {"from": "ja/apps/tunestats/", "to": "ja/apps/ilovemytaste/"},
+  {"from": "zh/apps/tunestats/", "to": "zh/apps/ilovemytaste/"},
+  {"from": "fr/apps/tunestats/", "to": "fr/apps/ilovemytaste/"}
+]

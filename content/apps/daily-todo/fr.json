@@ -1,0 +1,34 @@
+{
+  "name": "DailyTodo",
+  "summary": "Notes et tâches dans un calendrier, synchronisé sur tous vos appareils.",
+  "platforms": "iPhone, iPad, Mac",
+  "headline": "Simple.<br>Gratuit.<br>Synchronisé.",
+  "features": [
+    [
+      "Le même calendrier partout",
+      ""
+    ],
+    [
+      "Votre semaine sur une page",
+      ""
+    ],
+    [
+      "Des widgets à cocher",
+      ""
+    ],
+    [
+      "Rappels par groupe",
+      ""
+    ],
+    [
+      "Calendriers partagés",
+      ""
+    ],
+    [
+      "Thèmes et stickers",
+      ""
+    ]
+  ],
+  "support": "<h1 class=\"article__title\">Assistance DailyTodo</h1>\n<p class=\"article__meta\">Prise en main, FAQ et contact</p>\n{CONTACT}\n<h2>Prise en main</h2>\n<ol>\n<li>Téléchargez DailyTodo depuis l'App Store sur votre iPhone, iPad ou Mac.</li>\n<li>Touchez une date pour écrire une note ou ajouter une tâche pour ce jour.</li>\n<li>Connectez-vous à iCloud avec le même compte Apple sur chaque appareil, et votre calendrier se synchronise tout seul.</li>\n</ol>\n<h2>Questions fréquentes</h2>\n<div class=\"faq\">\n<details><summary>Mon calendrier ne se synchronise pas entre mes appareils</summary><p>Vérifiez que chaque appareil est connecté à iCloud avec le même compte Apple et qu'iCloud Drive est activé. Rouvrez ensuite l'app.</p></details>\n<details><summary>Ai-je besoin d'un compte ?</summary><p>Non. DailyTodo utilise votre propre iCloud. Il n'y a aucun compte TeamEntry.</p></details>\n<details><summary>Est-ce payant ?</summary><p>Non. DailyTodo est gratuit, sans abonnement et sans publicité.</p></details>\n</div>",
+  "privacy": "<h1 class=\"article__title\">Politique de confidentialité</h1>\n<p class=\"article__meta\">S'applique à DailyTodo sur iPhone, iPad et Mac. En vigueur depuis le 5 décembre 2026.</p>\n<div class=\"callout\"><ul>\n<li>DailyTodo ne collecte aucune donnée personnelle comme votre nom ou vos coordonnées.</li>\n<li>Il n'y a ni compte ni publicité.</li>\n<li>Vos notes et tâches restent sur votre appareil et dans votre propre iCloud.</li>\n</ul></div>\n<h2>1. Informations traitées par l'app</h2>\n<p>Les notes, tâches, rappels, étiquettes et réglages que vous créez sont enregistrés sur votre appareil. Si vous êtes connecté à iCloud, ils se synchronisent via votre base de données iCloud privée pour s'afficher sur vos autres appareils. TeamEntry ne peut pas lire ces données.</p>\n<h2>2. Autorisations</h2>\n<ul>\n<li><strong>Notifications :</strong> utilisées uniquement pour vous envoyer les rappels que vous définissez.</li>\n<li><strong>Ajout à Photos :</strong> utilisé uniquement lorsque vous enregistrez un fond d'écran pour l'écran verrouillé. L'app ne peut pas lire vos photos.</li>\n</ul>\n<p>Vous pouvez désactiver toute autorisation dans Réglages à tout moment ; seule la fonction qui en dépend cesse de fonctionner.</p>\n<h2>3. Partage</h2>\n<p>Un calendrier n'est partagé que lorsque vous invitez quelqu'un, et les personnes invitées le voient via iCloud. Les fichiers ne sont exportés que lorsque vous choisissez de les exporter, vers l'emplacement que vous choisissez.</p>\n<h2>4. Tiers</h2>\n<p>Nous n'utilisons aucun SDK tiers de publicité ou d'analyse.</p>\n<p>Pour savoir où l'app rencontre des problèmes et les corriger, l'app utilise Google Firebase Crashlytics. Lorsque l'app plante, elle envoie un rapport de plantage (l'endroit du code où elle s'est arrêtée), le modèle de l'appareil, la version d'iOS ou de macOS, la version de l'app et un identifiant propre à chaque installation. Elle n'envoie jamais vos notes, vos tâches ni le nom de vos calendriers. Ces données ne servent pas à vous identifier ni à vous suivre. Google les traite conformément à <a href=\"https://firebase.google.com/support/privacy?hl=fr\">Confidentialité et sécurité dans Firebase</a> et aux <a href=\"https://policies.google.com/privacy?hl=fr\">Règles de confidentialité de Google</a>.</p>\n<p>La synchronisation iCloud et les téléchargements sur l'App Store sont gérés par Apple conformément à la <a href=\"https://www.apple.com/fr/legal/privacy/\">Politique de confidentialité d'Apple</a>.</p>\n<h2>5. Conservation et suppression</h2>\n<p>TeamEntry ne conserve aucune donnée utilisateur sur ses propres serveurs. Les rapports de plantage envoyés à Firebase sont supprimés par Google au bout de 90 jours. Supprimer l'app efface les données de cet appareil. Vous pouvez supprimer ce qui reste dans iCloud depuis les réglages de stockage iCloud de votre appareil.</p>\n<h2>6. Modifications</h2>\n<p>Si cette politique change, nous publierons la nouvelle version ici avec une nouvelle date d'entrée en vigueur.</p>\n<h2>7. Contact</h2>\n<p>Pour toute question sur la confidentialité, écrivez à {MAIL}.</p>"
+}

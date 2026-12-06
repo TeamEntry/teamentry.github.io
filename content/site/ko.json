@@ -1,0 +1,17 @@
+{
+  "ui": {
+    "nav_doctrine": "철학",
+    "nav_apps": "앱",
+    "nav_overview": "소개",
+    "nav_support": "지원",
+    "nav_privacy": "개인정보",
+    "app_store": "App Store에서 받기",
+    "google_play": "Google Play에서 받기",
+    "soon": "출시 예정",
+    "contact_title": "문의",
+    "contact_body": "오류나 궁금한 점을 메일로 보내 주세요."
+  },
+  "home": {
+    "description": "TeamEntry는 iPhone, iPad, Mac, Android용 무료 앱을 만듭니다."
+  }
+}

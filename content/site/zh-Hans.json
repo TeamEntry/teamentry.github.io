@@ -1,0 +1,17 @@
+{
+  "ui": {
+    "nav_doctrine": "理念",
+    "nav_apps": "应用",
+    "nav_overview": "概览",
+    "nav_support": "支持",
+    "nav_privacy": "隐私",
+    "app_store": "在 App Store 下载",
+    "google_play": "在 Google Play 获取",
+    "soon": "即将推出",
+    "contact_title": "联系我们",
+    "contact_body": "遇到问题或有疑问，请给我们发邮件。"
+  },
+  "home": {
+    "description": "TeamEntry 为 iPhone、iPad、Mac 和 Android 制作免费应用。"
+  }
+}

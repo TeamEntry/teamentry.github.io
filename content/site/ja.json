@@ -1,0 +1,17 @@
+{
+  "ui": {
+    "nav_doctrine": "理念",
+    "nav_apps": "アプリ",
+    "nav_overview": "概要",
+    "nav_support": "サポート",
+    "nav_privacy": "プライバシー",
+    "app_store": "App Storeでダウンロード",
+    "google_play": "Google Playで手に入れよう",
+    "soon": "近日公開",
+    "contact_title": "お問い合わせ",
+    "contact_body": "不具合やご質問はメールでお知らせください。"
+  },
+  "home": {
+    "description": "TeamEntryは、iPhone、iPad、Mac、Android向けの無料アプリを作っています。"
+  }
+}
