@@ -1,0 +1,34 @@
+{
+  "name": "Yeppi",
+  "summary": "在家拍的四格照。装饰、收藏，还能和朋友一起看。",
+  "platforms": "iPhone、iPad、Mac",
+  "headline": "拍。<br>装饰。<br>收藏。",
+  "features": [
+    [
+      "在家拍四格照",
+      ""
+    ],
+    [
+      "胶片滤镜和相框",
+      ""
+    ],
+    [
+      "贴纸、文字和画笔",
+      ""
+    ],
+    [
+      "全部收进“我的”",
+      ""
+    ],
+    [
+      "拍摄地区地图",
+      ""
+    ],
+    [
+      "和朋友一起的群组",
+      ""
+    ]
+  ],
+  "support": "<h1 class=\"article__title\">Yeppi 支持</h1>\n<p class=\"article__meta\">入门、常见问题和联系我们</p>\n{CONTACT}\n<h2>入门</h2>\n<ol>\n<li>从 App Store 下载并打开 Yeppi。</li>\n<li>在“拍摄”标签选好相框和滤镜，然后按快门。跟着倒数连续拍几张。</li>\n<li>选出喜欢的照片，用贴纸、文字和画笔装饰后保存。保存的四格照会收进“我的”标签。</li>\n<li>想和朋友一起看，就点“我的”标题创建群组，用链接邀请朋友。</li>\n</ol>\n<h2>常见问题</h2>\n<div class=\"faq\">\n<details><summary>设备之间“我的”没有同步</summary><p>请确认所有设备都用同一个 Apple 账户登录 iCloud，并且 Yeppi 设置中的 iCloud 同步已打开。iCloud 存储空间已满时无法上传。</p></details>\n<details><summary>群组邀请链接打不开</summary><p>请确认你用受邀的 Apple 账户登录了 iCloud，把 Yeppi 更新到最新版本后再打开链接。</p></details>\n<details><summary>地图上没有显示拍摄地点</summary><p>请在 Yeppi 设置中打开“记录拍摄地点”并允许位置权限。打开之前拍的照片不会记录地区。</p></details>\n<details><summary>想转移或另外保存照片</summary><p>在 Yeppi 设置中点“保存备份文件”，四格照、照片、群组和日历会存成一个 .yeppi 文件。在另一台设备的 Yeppi 中打开这个文件，就能完整导入。</p></details>\n<details><summary>需要注册吗？</summary><p>不需要。Yeppi 使用你自己的 iCloud，没有 TeamEntry 账户。</p></details>\n</div>",
+  "privacy": "<h1 class=\"article__title\">隐私政策</h1>\n<p class=\"article__meta\">适用于 iPhone、iPad 和 Mac 版 Yeppi。生效日期 2026 年 12 月 6 日。</p>\n<div class=\"callout\"><ul>\n<li>Yeppi 不收集姓名、联系方式等个人信息。</li>\n<li>没有账户、广告和跟踪。</li>\n<li>照片和记录只保存在本设备和你自己的 iCloud 中。</li>\n</ul></div>\n<h2>1. 应用处理的信息</h2>\n<p>拍摄并装饰的四格照、导入的照片和视频、文件夹、标签、备注、日历记录和设置都保存在设备上。如果你登录了 iCloud 并打开了 iCloud 同步，它们会同步到你本人的私有 iCloud 数据库，在其他设备上也能看到。TeamEntry 无法查看这些数据。</p>\n<h2>2. 权限</h2>\n<ul>\n<li><strong>相机：</strong>只用于拍照。相机画面只在设备上处理。</li>\n<li><strong>添加到照片：</strong>只在把完成的四格照和拍摄视频存到“照片”时使用。应用无法读取你的照片图库，导入照片时只会收到你选中的照片。</li>\n<li><strong>位置：</strong>只在打开“记录拍摄地点”时、拍摄的那一刻使用。只保留地区名称和精确到约 1 公里的位置，不保留确切地址。导入的照片带有位置信息时，也同样只保留地区。</li>\n</ul>\n<p>你可以随时在“设置”中关闭任何权限，只有需要该权限的功能会停止。</p>\n<h2>3. 共享</h2>\n<p>群组和留言簿只在你邀请朋友时共享。发到群组的四格照和留言保存在创建群组的人的 iCloud 中，群组成员能看到彼此的名字和发布的四格照。拍摄地点不会发到群组。退出群组后，朋友的四格照会从你的设备上消失，你“我的”中的四格照会保留。群主删除群组后，所有人都看不到了。</p>\n<p>备份文件只在你选择保存时，存到你选的位置。</p>\n<h2>4. 第三方</h2>\n<p>我们不使用任何用于广告、分析或崩溃报告的第三方 SDK。</p>\n<p>iCloud 同步和共享、地区名称查询以及 App Store 下载由 Apple 按照 <a href=\"https://www.apple.com.cn/legal/privacy/\">Apple 隐私政策</a>处理。</p>\n<h2>5. 保存和删除</h2>\n<p>TeamEntry 不在自己的服务器上保存用户数据。删除应用会删除该设备上的数据。iCloud 中剩余的数据可以在设备的 iCloud 储存空间设置中删除。</p>\n<h2>6. 变更</h2>\n<p>如果本政策有变更，我们会在这里发布新版本并注明新的生效日期。</p>\n<h2>7. 联系我们</h2>\n<p>如有隐私相关问题，请发邮件至 {MAIL}。</p>"
+}
