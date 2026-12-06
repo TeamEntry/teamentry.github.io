@@ -100,9 +100,27 @@ def describe(c, app, kind):
     return t["summary"]
 
 
+def plain(s):
+    return re.sub(r"\s+", " ", html.unescape(re.sub("<[^>]+>", " ", s))).strip()
+
+
 def faq_items(text):
-    return [(re.sub("<[^>]+>", "", q).strip(), re.sub("<[^>]+>", "", a).strip())
-            for q, a in re.findall(r"<details><summary>(.*?)</summary><p>(.*?)</p></details>", text, re.S)]
+    """지원 페이지의 <details><summary> 질문과 답입니다. 답 안의 목록과 줄바꿈도 읽습니다."""
+    return [(plain(q), plain(a)) for q, a in
+            re.findall(r"<details[^>]*>\s*<summary[^>]*>(.*?)</summary>(.*?)</details>", text, re.S)]
+
+
+# schema.org applicationCategory와 operatingSystem입니다. Google이 받는 분류만 씁니다.
+OS = {"iPhone": "iOS", "iPad": "iPadOS", "Apple Watch": "watchOS", "Mac": "macOS", "Android": "Android"}
+
+
+def store_name(t):
+    """App Store에 보이는 이름입니다. 아직 없으면 앱 이름을 씁니다."""
+    return t.get("store_name") or t["name"]
+
+
+def systems(en):
+    return ", ".join(OS[p.strip()] for p in re.split("[,、]", plain(en["platforms"])))
 
 
 def data(c, lang, path, app, kind):
@@ -113,11 +131,13 @@ def data(c, lang, path, app, kind):
                 {"@context": "https://schema.org", "@type": "WebSite", "name": "TeamEntry", "url": URL, "inLanguage": lang}]
     t, a = c["apps"][app], APP[app]
     if kind == "overview":
-        soft = {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": t["name"],
+        soft = {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": store_name(t),
                 "description": t["summary"], "url": f"{URL}{LANGS[lang]}/{path}", "image": f"{URL}{icon(app)}",
-                "operatingSystem": re.sub("<[^>]+>", "", t["platforms"]), "applicationCategory": "MobileApplication",
+                "operatingSystem": a["os"], "applicationCategory": a["category"],
                 "inLanguage": lang, "publisher": org,
                 "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}
+        if store_name(t) != t["name"]:
+            soft["alternateName"] = t["name"]
         if a.get("appstore"):
             soft["downloadUrl"] = a["appstore"]
             soft["sameAs"] = [x for x in (a.get("appstore"), a.get("play")) if x]
@@ -259,7 +279,7 @@ def app_page(c, lang, i, a):
   <ol class="specs">{specs}</ol>
 </div></section>
 {wide_html}"""
-    return page(c, lang, f"apps/{a['slug']}/", f"{t['name']} | TeamEntry", body, a["slug"], "overview")
+    return page(c, lang, f"apps/{a['slug']}/", f"{store_name(t)} | TeamEntry", body, a["slug"], "overview")
 
 
 def doc_page(c, lang, a, kind):
@@ -278,6 +298,10 @@ def load(lang):
     c = json.loads((CONTENT / "site" / f"{lang}.json").read_text())
     c["apps"] = {a["slug"]: json.loads((CONTENT / "apps" / a["slug"] / f"{lang}.json").read_text()) for a in APPS}
     return c
+
+
+for _a in APPS:
+    _a["os"] = systems(json.loads((CONTENT / "apps" / _a["slug"] / "en.json").read_text()))
 
 
 def redirect(path, target, canonical):
@@ -307,7 +331,7 @@ def seo():
     for a in APPS:
         t = c["apps"][a["slug"]]
         store = f" App Store: {a['appstore']}" if a.get("appstore") else " Coming soon to the App Store."
-        lines.append(f"- [{t['name']}]({URL}en/apps/{a['slug']}/): {t['summary']} Platforms: "
+        lines.append(f"- [{store_name(t)}]({URL}en/apps/{a['slug']}/): {t['summary']} Platforms: "
                      f"{re.sub('<[^>]+>', '', t['platforms'])}.{store} "
                      f"Support: {URL}en/apps/{a['slug']}/support/ Privacy: {URL}en/apps/{a['slug']}/privacy/")
     lines += ["", "## Contact", "", f"- {MAIL}", ""]

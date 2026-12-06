@@ -1,5 +1,6 @@
 {
   "order": 2,
   "appstore": "https://apps.apple.com/app/id6839604924",
-  "play": "https://play.google.com/store/apps/details?id=io.github.teamentry.kiku"
+  "play": "https://play.google.com/store/apps/details?id=io.github.teamentry.kiku",
+  "category": "UtilitiesApplication"
 }
