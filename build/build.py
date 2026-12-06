@@ -12,6 +12,8 @@ CONTENT = REPO / "content"
 ASSETS = REPO / "assets"
 OUT = REPO / "_site"
 MAIL = "lgw9898@gmail.com"
+URL = "https://teamentry.github.io/"
+OG_LOCALE = {"en": "en_US", "ko": "ko_KR", "ja": "ja_JP", "zh-Hans": "zh_CN", "fr": "fr_FR"}
 # 언어 코드와 주소에 쓰는 폴더 이름입니다. 중국어 간체는 주소를 zh로 유지합니다.
 LANGS = {"en": "en", "ko": "ko", "ja": "ja", "zh-Hans": "zh", "fr": "fr"}
 NAME = {"en": "English", "ko": "한국어", "ja": "日本語", "zh-Hans": "简体中文", "fr": "Français"}
@@ -97,15 +99,25 @@ def page(c, lang, path, title, body, app=None, active=None):
         nav = f'<a href="{home}#apps">{ui["nav_apps"]}</a><a href="{home}#doctrine">{ui["nav_doctrine"]}</a>'
         crumb = ""
     alts = "".join(f'<link rel="alternate" hreflang="{l}" href="{up}{d}/{path}">' for l, d in LANGS.items())
+    # 공유 미리보기는 상대 주소를 읽지 못해 절대 주소를 씁니다. 앱 페이지는 앱 아이콘, 나머지는 사이트 그림을 보입니다.
+    desc = html.escape(c["apps"][app]["summary"] if app else c["home"]["description"])
+    image, card = (f"{URL}{icon(app)}", "summary") if app else (f"{URL}assets/og.png", "summary_large_image")
+    share = (f'<meta property="og:type" content="website">\n<meta property="og:site_name" content="TeamEntry">\n'
+             f'<meta property="og:title" content="{html.escape(title)}">\n<meta property="og:description" content="{desc}">\n'
+             f'<meta property="og:url" content="{URL}{LANGS[lang]}/{path}">\n<meta property="og:locale" content="{OG_LOCALE[lang]}">\n'
+             f'<meta property="og:image" content="{image}">\n<meta name="twitter:card" content="{card}">')
     return f"""<!doctype html>
 <html lang="{lang}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}</title>
-<meta name="description" content="{html.escape(c['home']['description'])}">
+<meta name="description" content="{desc}">
+{share}
 {alts}
-<link rel="icon" href="{up}assets/mark.svg">
+<link rel="icon" href="{up}assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="{up}assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="{up}assets/apple-touch-icon.png">
 <link rel="stylesheet" href="{up}{CSS}">
 </head>
 <body>
@@ -242,12 +254,17 @@ def main():
             path = r["from"] + kind
             redirect(path, "../" * path.count("/") + r["to"] + kind, r["to"] + kind)
     shutil.copytree(ASSETS, OUT / "assets")
-    write(OUT / "assets" / "mark.svg", LOGO.replace('aria-hidden="true"', 'xmlns="http://www.w3.org/2000/svg"'))
     alts = "".join(f'<link rel="alternate" hreflang="{l}" href="{d}/">' for l, d in LANGS.items())
     links = " ".join(f'<a href="{d}/">{NAME[l]}</a>' for l, d in LANGS.items())
     write(OUT / "index.html", f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><title>TeamEntry</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title" content="TeamEntry">
+<meta property="og:url" content="{URL}">
+<meta property="og:image" content="{URL}assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 {alts}
 <script>
 var s={json.dumps(list(LANGS.values()))},w=navigator.languages||[navigator.language||"en"],l="en";
