@@ -4,7 +4,7 @@
 공통 문구는 content/site/<언어>.json, 앱 문구는 content/apps/<앱>/<언어>.json,
 스토어 정보는 content/apps/<앱>/app.json, 그림은 assets/에 있습니다. 결과는 _site/에 씁니다.
 """
-import html, json, math, random, shutil
+import html, json, math, random, re, shutil
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
@@ -85,6 +85,51 @@ def lang_menu(up, path, lang):
     return f'<details class="lang"><summary>{GLOBE}{NAME[lang]}</summary><div class="menu">{items}</div></details>'
 
 
+APP = {a["slug"]: a for a in APPS}
+
+
+def describe(c, app, kind):
+    """지원, 개인정보 페이지는 앱 소개와 겹치지 않게 그 문서의 첫 줄 설명을 씁니다."""
+    if not app:
+        return c["home"]["description"]
+    t = c["apps"][app]
+    if kind in ("support", "privacy"):
+        m = re.search(r'class="article__meta">(.*?)</p>', t[kind], re.S)
+        if m:
+            return f'{t["name"]}: {re.sub("<[^>]+>", "", m.group(1)).strip()}'
+    return t["summary"]
+
+
+def faq_items(text):
+    return [(re.sub("<[^>]+>", "", q).strip(), re.sub("<[^>]+>", "", a).strip())
+            for q, a in re.findall(r"<details><summary>(.*?)</summary><p>(.*?)</p></details>", text, re.S)]
+
+
+def data(c, lang, path, app, kind):
+    """검색엔진과 AI가 읽는 구조화 데이터입니다."""
+    org = {"@type": "Organization", "name": "TeamEntry", "url": URL, "logo": f"{URL}assets/apple-touch-icon.png", "email": MAIL}
+    if not app:
+        return [{"@context": "https://schema.org", **org},
+                {"@context": "https://schema.org", "@type": "WebSite", "name": "TeamEntry", "url": URL, "inLanguage": lang}]
+    t, a = c["apps"][app], APP[app]
+    if kind == "overview":
+        soft = {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": t["name"],
+                "description": t["summary"], "url": f"{URL}{LANGS[lang]}/{path}", "image": f"{URL}{icon(app)}",
+                "operatingSystem": re.sub("<[^>]+>", "", t["platforms"]), "applicationCategory": "MobileApplication",
+                "inLanguage": lang, "publisher": org,
+                "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}
+        if a.get("appstore"):
+            soft["downloadUrl"] = a["appstore"]
+            soft["sameAs"] = [x for x in (a.get("appstore"), a.get("play")) if x]
+        return [soft]
+    if kind == "support":
+        items = faq_items(t["support"])
+        if items:
+            return [{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": lang, "mainEntity": [
+                {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": ans}} for q, ans in items]}]
+    return []
+
+
 def page(c, lang, path, title, body, app=None, active=None):
     up = "../" * (1 + path.count("/"))
     home = f"{up}{LANGS[lang]}/"
@@ -98,14 +143,20 @@ def page(c, lang, path, title, body, app=None, active=None):
     else:
         nav = f'<a href="{home}#apps">{ui["nav_apps"]}</a><a href="{home}#doctrine">{ui["nav_doctrine"]}</a>'
         crumb = ""
-    alts = "".join(f'<link rel="alternate" hreflang="{l}" href="{up}{d}/{path}">' for l, d in LANGS.items())
-    # 공유 미리보기는 상대 주소를 읽지 못해 절대 주소를 씁니다. 앱 페이지는 앱 아이콘, 나머지는 사이트 그림을 보입니다.
-    desc = html.escape(c["apps"][app]["summary"] if app else c["home"]["description"])
+    # 검색엔진과 공유 미리보기는 상대 주소를 읽지 못해 절대 주소를 씁니다.
+    alts = "".join(f'<link rel="alternate" hreflang="{l}" href="{URL}{d}/{path}">' for l, d in LANGS.items())
+    alts += f'\n<link rel="alternate" hreflang="x-default" href="{URL}en/{path}">\n<link rel="canonical" href="{URL}{LANGS[lang]}/{path}">'
+    desc = html.escape(describe(c, app, active))
     image, card = (f"{URL}{icon(app)}", "summary") if app else (f"{URL}assets/og.png", "summary_large_image")
     share = (f'<meta property="og:type" content="website">\n<meta property="og:site_name" content="TeamEntry">\n'
              f'<meta property="og:title" content="{html.escape(title)}">\n<meta property="og:description" content="{desc}">\n'
              f'<meta property="og:url" content="{URL}{LANGS[lang]}/{path}">\n<meta property="og:locale" content="{OG_LOCALE[lang]}">\n'
              f'<meta property="og:image" content="{image}">\n<meta name="twitter:card" content="{card}">')
+    ld = "".join(f'\n<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in data(c, lang, path, app, active))
+    banner = ""
+    if app and active == "overview" and APP.get(app, {}).get("appstore"):
+        app_id = re.search(r"id(\d+)", APP[app]["appstore"]).group(1)
+        banner = f'\n<meta name="apple-itunes-app" content="app-id={app_id}">'
     return f"""<!doctype html>
 <html lang="{lang}">
 <head>
@@ -113,8 +164,8 @@ def page(c, lang, path, title, body, app=None, active=None):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}</title>
 <meta name="description" content="{desc}">
-{share}
-{alts}
+{share}{banner}
+{alts}{ld}
 <link rel="icon" href="{up}assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="{up}assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="{up}assets/apple-touch-icon.png">
@@ -238,6 +289,29 @@ def redirect(path, target, canonical):
 """)
 
 
+def seo():
+    paths = [""] + [f"apps/{a['slug']}/{k}" for a in APPS for k in ("", "support/", "privacy/")]
+    urls = []
+    for p in paths:
+        alt = "".join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{URL}{d}/{p}"/>' for l, d in LANGS.items())
+        urls += [f"<url><loc>{URL}{d}/{p}</loc>{alt}</url>" for d in LANGS.values()]
+    write(OUT / "sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+          'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + "\n".join(urls) + "\n</urlset>\n")
+    write(OUT / "robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {URL}sitemap.xml\n")
+    c = load("en")
+    lines = ["# TeamEntry", "", f"> {c['home']['description']} Every app is free, with no account and no ads.", "",
+             "Pages are available in English (/en/), Korean (/ko/), Japanese (/ja/), Simplified Chinese (/zh/) and French (/fr/).", "",
+             "## Apps", ""]
+    for a in APPS:
+        t = c["apps"][a["slug"]]
+        store = f" App Store: {a['appstore']}" if a.get("appstore") else " Coming soon to the App Store."
+        lines.append(f"- [{t['name']}]({URL}en/apps/{a['slug']}/): {t['summary']} Platforms: "
+                     f"{re.sub('<[^>]+>', '', t['platforms'])}.{store} "
+                     f"Support: {URL}en/apps/{a['slug']}/support/ Privacy: {URL}en/apps/{a['slug']}/privacy/")
+    lines += ["", "## Contact", "", f"- {MAIL}", ""]
+    write(OUT / "llms.txt", "\n".join(lines))
+
+
 def main():
     if OUT.exists():
         shutil.rmtree(OUT)
@@ -254,7 +328,8 @@ def main():
             path = r["from"] + kind
             redirect(path, "../" * path.count("/") + r["to"] + kind, r["to"] + kind)
     shutil.copytree(ASSETS, OUT / "assets")
-    alts = "".join(f'<link rel="alternate" hreflang="{l}" href="{d}/">' for l, d in LANGS.items())
+    seo()
+    alts = "".join(f'<link rel="alternate" hreflang="{l}" href="{URL}{d}/">' for l, d in LANGS.items())
     links = " ".join(f'<a href="{d}/">{NAME[l]}</a>' for l, d in LANGS.items())
     write(OUT / "index.html", f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><title>TeamEntry</title>
