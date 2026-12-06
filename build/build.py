@@ -290,6 +290,8 @@ def redirect(path, target, canonical):
 
 
 def seo():
+    # 검색엔진 소유 확인 파일입니다. 지우면 Search Console 확인이 풀립니다.
+    write(OUT / "google7b5c017b47808cd9.html", "google-site-verification: google7b5c017b47808cd9.html")
     paths = [""] + [f"apps/{a['slug']}/{k}" for a in APPS for k in ("", "support/", "privacy/")]
     urls = []
     for p in paths:
