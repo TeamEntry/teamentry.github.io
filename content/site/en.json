@@ -7,6 +7,9 @@
     "nav_privacy": "Privacy",
     "app_store": "Download on the App Store",
     "google_play": "Get it on Google Play",
+    "download_mac": "Download for Mac",
+    "download_windows": "Download for Windows",
+    "download_note": "{min_os} or later",
     "soon": "Coming soon",
     "contact_title": "Contact",
     "contact_body": "Email us about bugs or questions."

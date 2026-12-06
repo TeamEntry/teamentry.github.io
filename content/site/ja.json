@@ -7,6 +7,9 @@
     "nav_privacy": "プライバシー",
     "app_store": "App Storeでダウンロード",
     "google_play": "Google Playで手に入れよう",
+    "download_mac": "Mac版をダウンロード",
+    "download_windows": "Windows版をダウンロード",
+    "download_note": "{min_os} 以降",
     "soon": "近日公開",
     "contact_title": "お問い合わせ",
     "contact_body": "不具合やご質問はメールでお知らせください。"

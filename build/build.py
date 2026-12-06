@@ -17,7 +17,7 @@ OG_LOCALE = {"en": "en_US", "ko": "ko_KR", "ja": "ja_JP", "zh-Hans": "zh_CN", "f
 # 언어 코드와 주소에 쓰는 폴더 이름입니다. 중국어 간체는 주소를 zh로 유지합니다.
 LANGS = {"en": "en", "ko": "ko", "ja": "ja", "zh-Hans": "zh", "fr": "fr"}
 NAME = {"en": "English", "ko": "한국어", "ja": "日本語", "zh-Hans": "简体中文", "fr": "Français"}
-CSS = "assets/site.css?v=15"
+CSS = "assets/site.css?v=17"
 
 GLOBE = ('<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6">'
          '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18"/></svg>')
@@ -109,7 +109,7 @@ def faq_items(text):
 
 
 # schema.org applicationCategory와 operatingSystem입니다. Google이 받는 분류만 씁니다.
-OS = {"iPhone": "iOS", "iPad": "iPadOS", "Apple Watch": "watchOS", "Mac": "macOS", "Android": "Android"}
+OS = {"iPhone": "iOS", "iPad": "iPadOS", "Apple Watch": "watchOS", "Mac": "macOS", "Android": "Android", "Windows": "Windows"}
 
 
 def store_name(t):
@@ -257,6 +257,13 @@ def app_page(c, lang, i, a):
         cta = f'<a class="btn" href="{a["appstore"]}">{ui["app_store"]}</a>'
         if a.get("play"):
             cta += f'<a class="btn ghost" href="{a["play"]}">{ui["google_play"]}</a>'
+    # 직접 받는 판(Mac, Windows) 버튼입니다. app.json의 downloads 순서대로 놓습니다.
+    dls = a.get("downloads", [])
+    dl_btns = "".join(
+        f'<a class="btn outline" href="{d["url"]}" download>{ui["download_" + d["os"]]}</a>' for d in dls)
+    dl_notes = " · ".join(ui["download_note"].format(**d) for d in dls if d.get("min_os"))
+    downloads = (f'<div class="cta downloads">{dl_btns}</div>'
+                 + (f'<p class="download-note">{dl_notes}</p>' if dl_notes else "")) if dls else ""
     imgs = "".join(f'<img src="{up}{s}" alt="" loading="lazy">' for s in shots(a["slug"], lang))
     strip = f'<div class="strip-wrap"><div class="strip">{imgs}</div></div>' if imgs else ""
     w = wide(a["slug"], lang)
@@ -270,6 +277,7 @@ def app_page(c, lang, i, a):
   <h1 class="display">{t['headline']}</h1>
   <p class="lead">{t['summary']}</p>
   <div class="cta">{cta}</div>
+  {downloads}
   <p class="platforms">{t['platforms']}</p>
 </div></section>
 {strip}

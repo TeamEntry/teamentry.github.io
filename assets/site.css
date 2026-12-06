@@ -84,6 +84,9 @@ footer .lang .menu { top: auto; bottom: 28px; }
 .btn { display: inline-flex; align-items: center; height: 54px; padding: 0 28px; border-radius: 999px; background: var(--ink); color: var(--paper); font-weight: 700; font-size: 16px; }
 .btn.ghost { background: none; color: var(--ink); padding: 0 6px; text-decoration: underline; text-underline-offset: 5px; }
 .btn.soon { background: none; color: var(--gray); padding: 0; font-family: var(--serif); font-style: italic; font-weight: 400; font-size: 20px; }
+.btn.outline { background: none; color: var(--ink); border: 1.5px solid var(--ink); }
+.cta.downloads { margin-top: 14px; }
+.download-note { margin-top: 14px; font-family: var(--mono); font-size: 13px; color: var(--gray); }
 .app-hero .platforms { margin-top: 22px; font-family: var(--mono); font-size: 13px; color: var(--gray); }
 .strip { display: flex; gap: 20px; overflow-x: auto; padding: 0 28px 60px; scroll-snap-type: x mandatory; scrollbar-width: none; }
 .strip::-webkit-scrollbar { display: none; }
