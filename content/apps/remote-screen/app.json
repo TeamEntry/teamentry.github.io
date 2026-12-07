@@ -9,6 +9,12 @@
       "min_os": "macOS 27",
       "url": "https://github.com/TeamEntry/teamentry.github.io/releases/download/remote-screen-mac-1.0.3/RemoteScreen-1.0.3-202612071238.dmg",
       "version": "1.0.3"
+    },
+    {
+      "os": "windows",
+      "min_os": "Windows 10",
+      "url": "https://github.com/TeamEntry/teamentry.github.io/releases/download/remote-screen-windows-1.0.0/RemoteScreen-1.0.0-x64.exe",
+      "version": "1.0.0"
     }
   ]
 }
