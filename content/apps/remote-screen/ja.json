@@ -1,8 +1,8 @@
 {
   "name": "RemoteScreen",
   "store_name": "RemoteScreen: Macリモート操作",
-  "summary": "iPhoneやiPadからMacやWindows PCの画面を見て操作できます。",
-  "platforms": "iPhone, iPad, Mac, Windows",
+  "summary": "iPhone、iPad、AndroidからMacやWindows PCの画面を見て操作できます。",
+  "platforms": "iPhone, iPad, Android, Mac, Windows",
   "headline": "パソコンを、<br>手のひらに。",
   "features": [
     [

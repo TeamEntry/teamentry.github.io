@@ -1,8 +1,8 @@
 {
   "name": "RemoteScreen",
   "store_name": "RemoteScreen: Mac 远程控制",
-  "summary": "用 iPhone 和 iPad 查看并控制你的 Mac 或 Windows 电脑。",
-  "platforms": "iPhone、iPad、Mac、Windows",
+  "summary": "用 iPhone、iPad 和 Android 设备查看并控制你的 Mac 或 Windows 电脑。",
+  "platforms": "iPhone、iPad、Android、Mac、Windows",
   "headline": "你的电脑，<br>就在手中。",
   "features": [
     [

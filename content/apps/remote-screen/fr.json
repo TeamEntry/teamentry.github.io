@@ -1,8 +1,8 @@
 {
   "name": "RemoteScreen",
   "store_name": "RemoteScreen: Mac distant",
-  "summary": "Voyez et contrôlez votre Mac ou PC Windows depuis votre iPhone et votre iPad.",
-  "platforms": "iPhone, iPad, Mac, Windows",
+  "summary": "Voyez et contrôlez votre Mac ou PC Windows depuis votre iPhone, votre iPad ou votre appareil Android.",
+  "platforms": "iPhone, iPad, Android, Mac, Windows",
   "headline": "Votre ordinateur,<br>au creux de la main.",
   "features": [
     [

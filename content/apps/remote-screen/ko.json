@@ -1,8 +1,8 @@
 {
   "name": "RemoteScreen",
   "store_name": "RemoteScreen: Mac 원격 제어",
-  "summary": "iPhone과 iPad에서 Mac과 Windows PC 화면을 보고 조작합니다.",
-  "platforms": "iPhone, iPad, Mac, Windows",
+  "summary": "iPhone, iPad, Android에서 Mac과 Windows PC 화면을 보고 조작합니다.",
+  "platforms": "iPhone, iPad, Android, Mac, Windows",
   "headline": "내 컴퓨터를<br>손 안에.",
   "features": [
     [
