@@ -1,17 +1,5 @@
 {
   "order": 3,
   "appstore": "https://apps.apple.com/app/id6834323738",
-  "category": "UtilitiesApplication",
-  "downloads": [
-    {
-      "os": "mac",
-      "url": "https://github.com/TeamEntry/teamentry.github.io/releases/download/remote-screen-1.0.2/RemoteScreen-Mac.zip",
-      "min_os": "macOS 27"
-    },
-    {
-      "os": "windows",
-      "url": "https://github.com/TeamEntry/teamentry.github.io/releases/download/remote-screen-1.0.2/RemoteScreen-Windows.zip",
-      "min_os": "Windows 10"
-    }
-  ]
+  "category": "UtilitiesApplication"
 }
