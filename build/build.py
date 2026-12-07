@@ -256,7 +256,7 @@ def app_page(c, lang, i, a):
     else:
         cta = f'<a class="btn" href="{a["appstore"]}">{ui["app_store"]}</a>'
         if a.get("play"):
-            cta += f'<a class="btn ghost" href="{a["play"]}">{ui["google_play"]}</a>'
+            cta += f'<a class="btn" href="{a["play"]}">{ui["google_play"]}</a>'
     # 직접 받는 판(Mac, Windows) 버튼입니다. app.json의 downloads 순서대로 놓습니다.
     dls = a.get("downloads", [])
     dl_btns = "".join(
