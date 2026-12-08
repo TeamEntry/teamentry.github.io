@@ -1,0 +1,35 @@
+{
+  "name": "LetterBox",
+  "store_name": "LetterBox: 手紙の保管箱",
+  "summary": "手書きの手紙を写真と文字で残せます。文字起こしはデバイス上で。",
+  "platforms": "iPhone, iPad",
+  "headline": "すべての手紙を。<br>写真と文字で。",
+  "features": [
+    [
+      "複数ページを1通に",
+      ""
+    ],
+    [
+      "手書きをデバイス上で文字に",
+      ""
+    ],
+    [
+      "写真と文字を並べて",
+      ""
+    ],
+    [
+      "手紙の言葉で検索",
+      ""
+    ],
+    [
+      "フォルダとFace IDロック",
+      ""
+    ],
+    [
+      "自分のiCloudで同期",
+      ""
+    ]
+  ],
+  "support": "<h1 class=\"article__title\">LetterBoxサポート</h1>\n<p class=\"article__meta\">はじめに、よくある質問、お問い合わせ</p>\n{CONTACT}\n<h2>はじめに</h2>\n<ol>\n<li>App StoreからLetterBoxをダウンロードして開きます。</li>\n<li><strong>New Letter</strong>をタップし、ページごとに撮影するか写真アプリから選びます。選んだページが1通の手紙になります。</li>\n<li><strong>Next</strong>をタップし、必要なら差出人や受け取った日を入れて保存します。文字起こしは自動で始まります。</li>\n<li>手紙を開いて<strong>Photo</strong>、<strong>Both</strong>、<strong>Text</strong>を切り替えます。文字を直すには<strong>More &gt; Edit Text</strong>をタップします。</li>\n</ol>\n<h2>よくある質問</h2>\n<div class=\"faq\">\n<details><summary>手紙はAIサービスに送られますか？</summary><p>いいえ。文字起こしはこのデバイス上でApple Intelligenceまたはデバイス上の文字認識で行います。手紙の写真や文字がTeamEntryやAIサービスに送られることはありません。</p></details>\n<details><summary>文字が間違っています</summary><p>読み間違えたかもしれない行には印が付きます。<strong>More &gt; Edit Text</strong>で直せます。<strong>Revert to Original Transcription</strong>で最初に読んだ文字に戻ります。</p></details>\n<details><summary>デバイスにApple Intelligenceがありません</summary><p>その場合はデバイス上の文字認識で文字起こしします。<strong>Settings &gt; Transcription</strong>でエンジンを選べます。</p></details>\n<details><summary>デバイス間で手紙が同期されません</summary><p>各デバイスが同じApple AccountでiCloudにサインインし、iCloud Driveがオンになっているか確認して、アプリを開き直してください。サインアウト中に追加した手紙はそのデバイスにあり、サインイン後にアップロードされます。</p></details>\n<details><summary>共有シートにLetterBoxがありません</summary><p>写真アプリで共有をタップし、アプリの列の最後の<strong>その他</strong>でLetterBoxをオンにします。アプリを一度開くと表示されます。</p></details>\n<details><summary>削除した手紙は戻せますか？</summary><p>削除した手紙は<strong>Settings &gt; Recently Deleted</strong>に30日間残ります。復元すると元のフォルダに戻ります。</p></details>\n<details><summary>アカウントは必要ですか？</summary><p>いいえ。LetterBoxは自分のiCloudを使います。TeamEntryのアカウントはありません。</p></details>\n<details><summary>料金はかかりますか？</summary><p>いいえ。LetterBoxは無料で、サブスクリプションも広告もありません。</p></details>\n<details><summary>オフラインでも使えますか？</summary><p>はい。手紙の追加、文字起こし、閲覧、検索はインターネットなしで使えます。オンラインに戻るとiCloudで同期されます。</p></details>\n<details><summary>何を収集しますか？</summary><p>何も収集しません。利用統計、クラッシュレポート、広告、トラッキングはありません。</p></details>\n</div>",
+  "privacy": "<h1 class=\"article__title\">プライバシーポリシー</h1>\n<p class=\"article__meta\">iPhoneとiPad版LetterBoxに適用されます。施行日：2026年12月8日。</p>\n<div class=\"callout\"><ul>\n<li>LetterBoxはデータを一切収集しません。利用統計、クラッシュレポート、広告、トラッキングはありません。</li>\n<li>アカウントはありません。</li>\n<li>手紙の写真、文字起こし、メモはこのデバイスとご自身のiCloudにのみ保存されます。TeamEntryやAIサービスには送られません。</li>\n</ul></div>\n<h2>1. アプリが扱う情報</h2>\n<p>手紙の写真、文字起こし、入力した情報（差出人、日付、記念日、タグ、メモ）、フォルダ、設定はデバイスに保存されます。iCloudにサインインしている場合、ご自身の非公開iCloudで同期され、他のデバイスにも表示されます。TeamEntryはこのデータを見ることができません。</p>\n<h2>2. 文字起こし</h2>\n<p>手書きはデバイス上でApple IntelligenceまたはAppleのデバイス上の文字認識によって文字になります。文字起こしのために手紙の写真や文字をTeamEntry、Apple、その他のAIサービスに送ることはありません。</p>\n<h2>3. アクセス許可</h2>\n<ul>\n<li><strong>カメラ：</strong>手紙のページを撮影するためだけに使います。</li>\n<li><strong>写真：</strong>選んだ写真を追加するためだけに使います。</li>\n<li><strong>Face ID：</strong>ロックしたフォルダを開くためだけに使います。顔のデータはデバイスのFace IDにのみあり、アプリからは見えません。</li>\n</ul>\n<p>アクセス許可は設定でいつでもオフにでき、それを必要とする機能だけが止まります。</p>\n<h2>4. 第三者</h2>\n<p>利用統計、広告、トラッキングのための第三者ツールは使いません。iCloud同期とApp StoreからのダウンロードはAppleが<a href=\"https://www.apple.com/jp/legal/privacy/\">Appleのプライバシーポリシー</a>に基づいて扱います。</p>\n<h2>5. 保存と削除</h2>\n<p>TeamEntryは自社のサーバにユーザーデータを保存しません。削除した手紙はRecently Deletedに30日間残り、その後デバイスとiCloudから削除されます。アプリを削除するとそのデバイスのデータが削除され、iCloudに残ったデータはデバイスのiCloudストレージ設定で削除できます。</p>\n<h2>6. 変更</h2>\n<p>このポリシーを変更する場合は、新しい施行日とともにここに掲載します。</p>\n<h2>7. お問い合わせ</h2>\n<p>プライバシーに関するお問い合わせは{MAIL}までお送りください。</p>"
+}

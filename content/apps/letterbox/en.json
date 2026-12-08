@@ -1,0 +1,35 @@
+{
+  "name": "LetterBox",
+  "store_name": "LetterBox: Handwritten Letters",
+  "summary": "Keep handwritten letters as photo and text. Transcribed on your device.",
+  "platforms": "iPhone, iPad",
+  "headline": "Every letter.<br>Photo and text.",
+  "features": [
+    [
+      "Snap pages into one letter",
+      ""
+    ],
+    [
+      "Handwriting to text on device",
+      ""
+    ],
+    [
+      "Photo and text side by side",
+      ""
+    ],
+    [
+      "Search every word",
+      ""
+    ],
+    [
+      "Folders and Face ID lock",
+      ""
+    ],
+    [
+      "Synced by your iCloud",
+      ""
+    ]
+  ],
+  "support": "<h1 class=\"article__title\">LetterBox Support</h1>\n<p class=\"article__meta\">Getting started, FAQ and contact</p>\n{CONTACT}\n<h2>Getting started</h2>\n<ol>\n<li>Download LetterBox from the App Store and open it.</li>\n<li>Tap <strong>New Letter</strong>, then take photos of each page or pick them from Photos. The pages become one letter.</li>\n<li>Tap <strong>Next</strong>, add who sent it and when if you like, and save. Transcription starts on its own.</li>\n<li>Open the letter and switch between <strong>Photo</strong>, <strong>Both</strong> and <strong>Text</strong>. Tap <strong>More &gt; Edit Text</strong> to fix a word.</li>\n</ol>\n<h2>Frequently asked questions</h2>\n<div class=\"faq\">\n<details><summary>Is my letter sent to an AI service?</summary><p>No. Transcription runs on this device with Apple Intelligence or on-device text recognition. Letter photos and text are never sent to TeamEntry or to any AI service.</p></details>\n<details><summary>The text has a mistake</summary><p>Lines it might have misread are marked. Tap <strong>More &gt; Edit Text</strong> to fix them. <strong>Revert to Original Transcription</strong> brings back what the app first read.</p></details>\n<details><summary>My device doesn't have Apple Intelligence</summary><p>LetterBox uses on-device text recognition instead. You can choose the engine in <strong>Settings &gt; Transcription</strong>.</p></details>\n<details><summary>My letters don't sync between devices</summary><p>Check that each device is signed in to iCloud with the same Apple Account and that iCloud Drive is on, then open the app again. Letters added while signed out stay on that device and upload after you sign in.</p></details>\n<details><summary>I don't see LetterBox in the share sheet</summary><p>In Photos, tap Share, scroll to the end of the row of apps, tap <strong>More</strong> and turn on LetterBox. It appears after you open the app once.</p></details>\n<details><summary>Can I get back a deleted letter?</summary><p>Deleted letters stay in <strong>Settings &gt; Recently Deleted</strong> for 30 days. Restoring one puts it back in its folder.</p></details>\n<details><summary>How do I move my letters to another device?</summary><p>Letters sync through iCloud. You can also export one letter or all of them as PDF, photos and text, and import the export on another device.</p></details>\n<details><summary>Do I need an account?</summary><p>No. LetterBox uses your own iCloud. There is no TeamEntry account.</p></details>\n<details><summary>Does it cost anything?</summary><p>No. LetterBox is free, with no subscription and no ads.</p></details>\n<details><summary>Does it work offline?</summary><p>Yes. Adding, transcribing, reading and searching letters all work without internet. Changes sync through iCloud when you are back online.</p></details>\n<details><summary>What does it collect?</summary><p>Nothing. LetterBox has no analytics, crash reporting, ads or tracking.</p></details>\n</div>",
+  "privacy": "<h1 class=\"article__title\">Privacy Policy</h1>\n<p class=\"article__meta\">Applies to LetterBox on iPhone and iPad. Effective December 8, 2026.</p>\n<div class=\"callout\"><ul>\n<li>LetterBox does not collect any data. No analytics, crash reporting, ads or tracking.</li>\n<li>No accounts.</li>\n<li>Letter photos, transcriptions and notes stay on this device and in your own iCloud. They are never sent to TeamEntry or to an AI service.</li>\n</ul></div>\n<h2>1. Information the app handles</h2>\n<p>Letter photos, transcriptions, the details you add (sender, date, occasion, tags, notes), folders and settings are stored on your device. If you are signed in to iCloud, they sync through your own private iCloud so your other devices show them too. TeamEntry cannot see this data.</p>\n<h2>2. Transcription</h2>\n<p>Handwriting is turned into text on your device with Apple Intelligence or Apple's on-device text recognition. Letter photos and text are not sent to TeamEntry, Apple or any other AI service for transcription.</p>\n<h2>3. Permissions</h2>\n<ul>\n<li><strong>Camera:</strong> used only to photograph letter pages.</li>\n<li><strong>Photos:</strong> used only to add the photos you pick.</li>\n<li><strong>Face ID:</strong> used only to open folders you lock. Your face data stays with Apple's Face ID on the device and is never available to the app.</li>\n</ul>\n<p>You can turn permissions off in Settings at any time; only the features that need them stop.</p>\n<h2>4. Third parties</h2>\n<p>LetterBox uses no third-party analytics, advertising or tracking tools. iCloud sync and App Store downloads are handled by Apple under the <a href=\"https://www.apple.com/legal/privacy/\">Apple Privacy Policy</a>.</p>\n<h2>5. Retention and deletion</h2>\n<p>TeamEntry keeps no user data on its own servers. Deleted letters stay in Recently Deleted for 30 days, then are removed from the device and iCloud. Deleting the app deletes its data on that device; data left in iCloud can be deleted in your device's iCloud storage settings.</p>\n<h2>6. Changes</h2>\n<p>If this policy changes, we will post it here with a new effective date.</p>\n<h2>7. Contact</h2>\n<p>Send privacy questions to {MAIL}.</p>"
+}

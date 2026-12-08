@@ -1,0 +1,35 @@
+{
+  "name": "LetterBox",
+  "store_name": "LetterBox：手写信收藏",
+  "summary": "把手写信以照片和文字一起保存。转写在你的设备上完成。",
+  "platforms": "iPhone, iPad",
+  "headline": "每一封信。<br>照片与文字。",
+  "features": [
+    [
+      "多页合成一封信",
+      ""
+    ],
+    [
+      "在设备上把手写转成文字",
+      ""
+    ],
+    [
+      "照片与文字并排",
+      ""
+    ],
+    [
+      "按信中文字搜索",
+      ""
+    ],
+    [
+      "文件夹与面容 ID 锁定",
+      ""
+    ],
+    [
+      "通过你的 iCloud 同步",
+      ""
+    ]
+  ],
+  "support": "<h1 class=\"article__title\">LetterBox 支持</h1>\n<p class=\"article__meta\">入门、常见问题与联系方式</p>\n{CONTACT}\n<h2>入门</h2>\n<ol>\n<li>从 App Store 下载 LetterBox 并打开。</li>\n<li>轻点<strong>New Letter</strong>，逐页拍照或从照片中选择。所选页面会合成一封信。</li>\n<li>轻点<strong>Next</strong>，可以填写寄信人和收到日期，然后存储。转写会自动开始。</li>\n<li>打开信件，在<strong>Photo</strong>、<strong>Both</strong>和<strong>Text</strong>之间切换。要修改文字，轻点<strong>More &gt; Edit Text</strong>。</li>\n</ol>\n<h2>常见问题</h2>\n<div class=\"faq\">\n<details><summary>我的信会被发送到 AI 服务吗？</summary><p>不会。转写在这台设备上通过 Apple 智能或设备端文字识别完成。信件照片和文字不会发送给 TeamEntry 或任何 AI 服务。</p></details>\n<details><summary>文字有错误</summary><p>可能读错的行会被标出。在<strong>More &gt; Edit Text</strong>中修改。<strong>Revert to Original Transcription</strong>可回到最初读出的文字。</p></details>\n<details><summary>我的设备没有 Apple 智能</summary><p>这时会使用设备端文字识别来转写。你可以在<strong>Settings &gt; Transcription</strong>中选择引擎。</p></details>\n<details><summary>信件没有在设备之间同步</summary><p>请确认每台设备都用同一个 Apple 账户登录 iCloud 并开启了 iCloud 云盘，然后重新打开应用。未登录时添加的信件会留在该设备上，登录后再上传。</p></details>\n<details><summary>共享表单里没有 LetterBox</summary><p>在照片中轻点共享，滚动到应用行末尾，轻点<strong>更多</strong>并打开 LetterBox。打开一次应用后才会出现。</p></details>\n<details><summary>删除的信可以找回吗？</summary><p>删除的信会在<strong>Settings &gt; Recently Deleted</strong>中保留 30 天。恢复后会回到原来的文件夹。</p></details>\n<details><summary>需要注册账户吗？</summary><p>不需要。LetterBox 使用你自己的 iCloud，没有 TeamEntry 账户。</p></details>\n<details><summary>收费吗？</summary><p>不收费。LetterBox 免费，没有订阅和广告。</p></details>\n<details><summary>可以离线使用吗？</summary><p>可以。添加、转写、阅读和搜索信件都不需要网络。重新联网后通过 iCloud 同步。</p></details>\n<details><summary>会收集什么信息？</summary><p>什么都不收集。没有使用统计、崩溃报告、广告或跟踪。</p></details>\n</div>",
+  "privacy": "<h1 class=\"article__title\">隐私政策</h1>\n<p class=\"article__meta\">适用于 iPhone 和 iPad 上的 LetterBox。生效日期：2026 年 12 月 8 日。</p>\n<div class=\"callout\"><ul>\n<li>LetterBox 不收集任何数据。没有使用统计、崩溃报告、广告或跟踪。</li>\n<li>没有账户。</li>\n<li>信件照片、转写文字和备注只保存在这台设备和你自己的 iCloud 中，不会发送给 TeamEntry 或 AI 服务。</li>\n</ul></div>\n<h2>1. 应用处理的信息</h2>\n<p>信件照片、转写文字、你填写的信息（寄信人、日期、场合、标签、备注）、文件夹和设置保存在设备上。如果你已登录 iCloud，它们会通过你自己的私有 iCloud 同步，在其他设备上也能看到。TeamEntry 无法查看这些数据。</p>\n<h2>2. 转写</h2>\n<p>手写内容在设备上通过 Apple 智能或 Apple 的设备端文字识别转成文字。转写时不会把信件照片或文字发送给 TeamEntry、Apple 或任何其他 AI 服务。</p>\n<h2>3. 权限</h2>\n<ul>\n<li><strong>相机：</strong>仅用于拍摄信件页面。</li>\n<li><strong>照片：</strong>仅用于添加你选择的照片。</li>\n<li><strong>面容 ID：</strong>仅用于打开你锁定的文件夹。面部数据只保存在设备的面容 ID 中，应用无法读取。</li>\n</ul>\n<p>你可以随时在设置中关闭权限，只有需要该权限的功能会停止。</p>\n<h2>4. 第三方</h2>\n<p>不使用任何用于统计、广告或跟踪的第三方工具。iCloud 同步和 App Store 下载由 Apple 依据<a href=\"https://www.apple.com.cn/legal/privacy/\">Apple 隐私政策</a>处理。</p>\n<h2>5. 保留与删除</h2>\n<p>TeamEntry 不在自己的服务器上保存用户数据。删除的信会在 Recently Deleted 中保留 30 天，之后从设备和 iCloud 中移除。删除应用会删除该设备上的数据；iCloud 中剩余的数据可在设备的 iCloud 储存空间设置中删除。</p>\n<h2>6. 变更</h2>\n<p>如果本政策有变更，我们会在此发布并注明新的生效日期。</p>\n<h2>7. 联系方式</h2>\n<p>隐私相关问题请发送至 {MAIL}。</p>"
+}

@@ -1,0 +1,35 @@
+{
+  "name": "LetterBox",
+  "store_name": "LetterBox : lettres manuscrites",
+  "summary": "Gardez vos lettres manuscrites en photo et en texte. Transcrites sur votre appareil.",
+  "platforms": "iPhone, iPad",
+  "headline": "Chaque lettre.<br>Photo et texte.",
+  "features": [
+    [
+      "Plusieurs pages, une lettre",
+      ""
+    ],
+    [
+      "L’écriture en texte, sur l’appareil",
+      ""
+    ],
+    [
+      "Photo et texte côte à côte",
+      ""
+    ],
+    [
+      "Recherche dans chaque mot",
+      ""
+    ],
+    [
+      "Dossiers et verrou Face ID",
+      ""
+    ],
+    [
+      "Synchronisé par votre iCloud",
+      ""
+    ]
+  ],
+  "support": "<h1 class=\"article__title\">Assistance LetterBox</h1>\n<p class=\"article__meta\">Prise en main, FAQ et contact</p>\n{CONTACT}\n<h2>Prise en main</h2>\n<ol>\n<li>Téléchargez LetterBox sur l’App Store et ouvrez-le.</li>\n<li>Touchez <strong>New Letter</strong>, puis photographiez chaque page ou choisissez-les dans Photos. Les pages forment une seule lettre.</li>\n<li>Touchez <strong>Next</strong>, ajoutez l’expéditeur et la date si vous voulez, puis enregistrez. La transcription démarre seule.</li>\n<li>Ouvrez la lettre et passez de <strong>Photo</strong> à <strong>Both</strong> ou <strong>Text</strong>. Pour corriger un mot, touchez <strong>More &gt; Edit Text</strong>.</li>\n</ol>\n<h2>Questions fréquentes</h2>\n<div class=\"faq\">\n<details><summary>Ma lettre est-elle envoyée à un service d’IA ?</summary><p>Non. La transcription se fait sur cet appareil avec Apple Intelligence ou la reconnaissance de texte sur l’appareil. Les photos et le texte de vos lettres ne sont jamais envoyés à TeamEntry ni à un service d’IA.</p></details>\n<details><summary>Le texte contient une erreur</summary><p>Les lignes peut-être mal lues sont signalées. Corrigez-les avec <strong>More &gt; Edit Text</strong>. <strong>Revert to Original Transcription</strong> rétablit ce que l’app avait lu.</p></details>\n<details><summary>Mon appareil n’a pas Apple Intelligence</summary><p>LetterBox utilise alors la reconnaissance de texte sur l’appareil. Vous pouvez choisir le moteur dans <strong>Settings &gt; Transcription</strong>.</p></details>\n<details><summary>Mes lettres ne se synchronisent pas</summary><p>Vérifiez que chaque appareil est connecté à iCloud avec le même compte Apple et qu’iCloud Drive est activé, puis rouvrez l’app. Les lettres ajoutées hors connexion restent sur l’appareil et sont envoyées une fois connecté.</p></details>\n<details><summary>LetterBox n’apparaît pas dans la feuille de partage</summary><p>Dans Photos, touchez Partager, allez au bout de la rangée d’apps, touchez <strong>Plus</strong> et activez LetterBox. Elle apparaît après une première ouverture de l’app.</p></details>\n<details><summary>Puis-je récupérer une lettre supprimée ?</summary><p>Les lettres supprimées restent 30 jours dans <strong>Settings &gt; Recently Deleted</strong>. Une fois restaurée, la lettre retourne dans son dossier.</p></details>\n<details><summary>Faut-il un compte ?</summary><p>Non. LetterBox utilise votre propre iCloud. Il n’y a pas de compte TeamEntry.</p></details>\n<details><summary>Est-ce payant ?</summary><p>Non. LetterBox est gratuit, sans abonnement ni publicité.</p></details>\n<details><summary>Fonctionne-t-il hors ligne ?</summary><p>Oui. Ajouter, transcrire, lire et rechercher des lettres fonctionne sans internet. Les changements se synchronisent par iCloud au retour en ligne.</p></details>\n<details><summary>Que collecte l’app ?</summary><p>Rien. LetterBox n’a ni statistiques d’utilisation, ni rapports de plantage, ni publicité, ni pistage.</p></details>\n</div>",
+  "privacy": "<h1 class=\"article__title\">Politique de confidentialité</h1>\n<p class=\"article__meta\">S’applique à LetterBox sur iPhone et iPad. En vigueur le 8 décembre 2026.</p>\n<div class=\"callout\"><ul>\n<li>LetterBox ne collecte aucune donnée. Ni statistiques, ni rapports de plantage, ni publicité, ni pistage.</li>\n<li>Aucun compte.</li>\n<li>Les photos, transcriptions et notes de vos lettres restent sur cet appareil et dans votre propre iCloud. Elles ne sont jamais envoyées à TeamEntry ni à un service d’IA.</li>\n</ul></div>\n<h2>1. Informations traitées par l’app</h2>\n<p>Les photos de lettres, les transcriptions, les informations que vous ajoutez (expéditeur, date, occasion, tags, notes), les dossiers et les réglages sont stockés sur votre appareil. Si vous êtes connecté à iCloud, ils se synchronisent via votre iCloud privé pour apparaître sur vos autres appareils. TeamEntry ne peut pas voir ces données.</p>\n<h2>2. Transcription</h2>\n<p>L’écriture manuscrite est convertie en texte sur votre appareil avec Apple Intelligence ou la reconnaissance de texte d’Apple sur l’appareil. Les photos et le texte ne sont envoyés ni à TeamEntry, ni à Apple, ni à aucun autre service d’IA pour la transcription.</p>\n<h2>3. Autorisations</h2>\n<ul>\n<li><strong>Appareil photo :</strong> sert uniquement à photographier les pages.</li>\n<li><strong>Photos :</strong> sert uniquement à ajouter les photos que vous choisissez.</li>\n<li><strong>Face ID :</strong> sert uniquement à ouvrir les dossiers verrouillés. Vos données faciales restent dans Face ID sur l’appareil et ne sont jamais accessibles à l’app.</li>\n</ul>\n<p>Vous pouvez désactiver une autorisation à tout moment dans Réglages ; seules les fonctions qui en ont besoin s’arrêtent.</p>\n<h2>4. Tiers</h2>\n<p>LetterBox n’utilise aucun outil tiers de statistiques, de publicité ou de pistage. La synchronisation iCloud et les téléchargements sur l’App Store sont gérés par Apple selon la <a href=\"https://www.apple.com/fr/legal/privacy/\">Politique de confidentialité d’Apple</a>.</p>\n<h2>5. Conservation et suppression</h2>\n<p>TeamEntry ne conserve aucune donnée utilisateur sur ses propres serveurs. Les lettres supprimées restent 30 jours dans Recently Deleted, puis sont retirées de l’appareil et d’iCloud. Supprimer l’app efface ses données sur l’appareil ; les données restant dans iCloud peuvent être supprimées dans les réglages de stockage iCloud de l’appareil.</p>\n<h2>6. Modifications</h2>\n<p>Si cette politique change, nous la publierons ici avec une nouvelle date d’entrée en vigueur.</p>\n<h2>7. Contact</h2>\n<p>Envoyez vos questions sur la confidentialité à {MAIL}.</p>"
+}
