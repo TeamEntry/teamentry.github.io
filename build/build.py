@@ -344,6 +344,64 @@ def seo():
     write(OUT / "llms.txt", "\n".join(lines))
 
 
+# 키꾸 테마 공유 링크(/kiku/t/<테마 ID>)를 iPhone 밖에서 열었을 때 보이는 안내 문구입니다.
+SHARED_THEME = {
+    "en": ("Someone shared a Kiku keyboard theme", "Open this link on iPhone to try the keyboard right away, without installing. Or get Kiku:", "Page not found", "Go to TeamEntry"),
+    "ko": ("키꾸 키보드 테마를 공유받았어요", "iPhone에서 이 링크를 열면 설치하지 않고 바로 쳐 볼 수 있어요. 또는 키꾸를 받으세요:", "페이지를 찾을 수 없어요", "TeamEntry로 가기"),
+    "ja": ("キーキャップのキーボードテーマが届きました", "iPhoneでこのリンクを開くと、インストールせずにすぐ打ってみられます。アプリはこちら:", "ページが見つかりません", "TeamEntryへ"),
+    "zh-Hans": ("有人分享了一个键帽键盘主题", "在 iPhone 上打开此链接，无需安装即可直接试打。或者下载键帽键盘：", "找不到页面", "前往 TeamEntry"),
+    "fr": ("On vous a partagé un thème de clavier Keycap", "Ouvrez ce lien sur iPhone pour essayer le clavier tout de suite, sans l’installer. Ou téléchargez Keycap :", "Page introuvable", "Aller sur TeamEntry"),
+}
+
+
+def not_found():
+    """404.html입니다. /kiku/t/로 시작하면 키꾸 테마 공유 안내를, 그 밖에는 페이지 없음 안내를 보입니다.
+
+    iPhone에 키꾸가 있으면 링크가 앱으로, 없으면 앱 클립으로 열려 이 페이지는 Android·PC·다른 브라우저에서만 봅니다.
+    Safari가 앱 클립 카드를 띄우도록 공유 링크에서만 apple-itunes-app 메타를 씁니다.
+    """
+    kiku = next(a for a in APPS if a["slug"] == "kiku")
+    app_id = kiku["appstore"].rsplit("id", 1)[-1]
+    blocks = []
+    for lang, d in LANGS.items():
+        c = load(lang)
+        ui, name = c["ui"], c["apps"]["kiku"]["name"]
+        title, text, missing, home_link = (html.escape(x) for x in SHARED_THEME[lang])
+        blocks.append(f"""<section data-lang="{d}" hidden>
+<div data-kind="theme" hidden><img src="/{icon('kiku')}" alt="" width="96" height="96" style="display:block;margin:0 auto 16px;border-radius:22px">
+<h1>{title}</h1><p>{text}</p>
+<p><a class="btn" href="{kiku['appstore']}">{ui['app_store']}</a> <a class="btn" href="{kiku['play']}">{ui['google_play']}</a></p>
+<p><a href="/{d}/apps/kiku/">{html.escape(name)}</a></p></div>
+<div data-kind="missing" hidden><h1>{missing}</h1><p><a href="/{d}/">{home_link}</a></p></div>
+</section>""")
+    langs = json.dumps(list(LANGS.values()))
+    write(OUT / "404.html", f"""<!doctype html>
+<html><head><meta charset="utf-8"><title>TeamEntry</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<script>
+if (location.pathname.indexOf("/kiku/t/") === 0) document.write('<meta name="apple-itunes-app" content="app-id={app_id}, app-clip-bundle-id=io.github.teamentry.kiku.Clip, app-clip-display=card">');
+</script>
+<link rel="stylesheet" href="/{CSS}">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+</head><body><main class="wrap" style="text-align:center;padding:64px 20px">
+{"".join(blocks)}
+</main>
+<script>
+var s={langs},w=navigator.languages||[navigator.language||"en"],l="en";
+for(var i=0;i<w.length;i++){{var p=w[i].toLowerCase().split("-")[0];if(s.indexOf(p)>=0){{l=p;break;}}}}
+var kind=location.pathname.indexOf("/kiku/t/")===0?"theme":"missing";
+var sec=document.querySelector('section[data-lang="'+l+'"]');sec.hidden=false;sec.querySelector('[data-kind="'+kind+'"]').hidden=false;
+</script></body></html>
+""")
+
+
+def app_links():
+    # 유니버설 링크와 앱 클립 연결 파일입니다. 확장자 없이 .well-known에 둡니다(키꾸 /kiku/t/ 공유 링크).
+    (OUT / ".well-known").mkdir(parents=True, exist_ok=True)
+    shutil.copyfile(REPO / "build" / "apple-app-site-association", OUT / ".well-known" / "apple-app-site-association")
+
+
 def main():
     if OUT.exists():
         shutil.rmtree(OUT)
@@ -361,6 +419,8 @@ def main():
             redirect(path, "../" * path.count("/") + r["to"] + kind, r["to"] + kind)
     shutil.copytree(ASSETS, OUT / "assets")
     seo()
+    not_found()
+    app_links()
     alts = "".join(f'<link rel="alternate" hreflang="{l}" href="{URL}{d}/">' for l, d in LANGS.items())
     links = " ".join(f'<a href="{d}/">{NAME[l]}</a>' for l, d in LANGS.items())
     write(OUT / "index.html", f"""<!doctype html>
