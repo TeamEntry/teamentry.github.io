@@ -3,6 +3,14 @@
   <channel>
     <title>RemoteScreen</title>
     <item>
+      <title>RemoteScreen 1.1.0</title>
+      <pubDate>Fri, 18 Dec 2026 08:04:34 +0900</pubDate>
+      <sparkle:version>202612180755</sparkle:version>
+      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <enclosure url='https://github.com/TeamEntry/teamentry.github.io/releases/download/remote-screen-mac-1.1.0/RemoteScreen-1.1.0-202612180755.zip' length='13398238' type='application/octet-stream' sparkle:edSignature='CoNUKBSHI+OGeay+sUefF3S1gWKni3+fCjVhB2Z9psooGSdNGrVqNTqp5z2ruadm8baZHddwLRaRBK+A22HCAg=='/>
+    </item>
+    <item>
       <title>RemoteScreen 1.0.3</title>
       <pubDate>Mon, 07 Dec 2026 13:05:38 +0900</pubDate>
       <sparkle:version>202612071238</sparkle:version>
