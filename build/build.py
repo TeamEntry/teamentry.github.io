@@ -134,8 +134,10 @@ def data(c, lang, path, app, kind):
                 "operatingSystem": a["os"], "applicationCategory": a["category"],
                 "inLanguage": lang, "publisher": org,
                 "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}
-        if store_name(t) != t["name"]:
-            soft["alternateName"] = t["name"]
+        # 검색엔진과 AI가 다른 표기로 찾아도 같은 앱으로 알게 합니다.
+        names = [n for n in [t["name"], *t.get("aliases", [])] if n != store_name(t)]
+        if names:
+            soft["alternateName"] = names if len(names) > 1 else names[0]
         if a.get("appstore"):
             soft["downloadUrl"] = a["appstore"]
             soft["sameAs"] = [x for x in (a.get("appstore"), a.get("play")) if x]
