@@ -1,8 +1,8 @@
 {
   "name": "LetterBox",
-  "store_name": "LetterBox: 手紙の保管箱",
+  "store_name": "LetterBox: 手紙・メッセージカード保存",
   "summary": "手書きの手紙を写真と文字で残せます。文字起こしはデバイス上で。",
-  "platforms": "iPhone, iPad",
+  "platforms": "iPhone, iPad, Mac",
   "headline": "すべての手紙を。<br>写真と文字で。",
   "features": [
     [

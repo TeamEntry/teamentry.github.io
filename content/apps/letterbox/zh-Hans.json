@@ -1,8 +1,8 @@
 {
   "name": "LetterBox",
-  "store_name": "LetterBox：手写信收藏",
+  "store_name": "LetterBox：手写信与贺卡收藏",
   "summary": "把手写信以照片和文字一起保存。转写在你的设备上完成。",
-  "platforms": "iPhone, iPad",
+  "platforms": "iPhone, iPad, Mac",
   "headline": "每一封信。<br>照片与文字。",
   "features": [
     [

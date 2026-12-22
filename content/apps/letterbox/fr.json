@@ -1,8 +1,8 @@
 {
   "name": "LetterBox",
-  "store_name": "LetterBox : lettres manuscrites",
+  "store_name": "LetterBox : lettres et cartes",
   "summary": "Gardez vos lettres manuscrites en photo et en texte. Transcrites sur votre appareil.",
-  "platforms": "iPhone, iPad",
+  "platforms": "iPhone, iPad, Mac",
   "headline": "Chaque lettre.<br>Photo et texte.",
   "features": [
     [
