@@ -1,0 +1,8 @@
+# 빌드 결과물은 GitHub Actions가 만들어 배포합니다.
+_site/
+
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+.claude/

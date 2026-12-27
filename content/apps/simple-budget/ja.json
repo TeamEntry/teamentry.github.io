@@ -1,0 +1,35 @@
+{
+  "name": "Simple Budget",
+  "store_name": "Simple Budget: Calendar",
+  "summary": "お金を、カレンダーに。広告も登録も銀行連携もありません。",
+  "platforms": "iPhone、iPad",
+  "headline": "お金を、<br>カレンダーに。<br>シンプルに。",
+  "features": [
+    [
+      "カレンダーで見る支出と収入",
+      ""
+    ],
+    [
+      "数秒で終わる記録",
+      ""
+    ],
+    [
+      "ワンタップで隠せる金額",
+      ""
+    ],
+    [
+      "何に使ったかをひと目で",
+      ""
+    ],
+    [
+      "自分のiCloudで同期",
+      ""
+    ],
+    [
+      "暗号化バックアップ",
+      ""
+    ]
+  ],
+  "support": "<h1 class=\"article__title\">Simple Budget サポート</h1>\n<p class=\"article__meta\">はじめに、よくある質問、お問い合わせ</p>\n{CONTACT}\n<h2>はじめに</h2>\n<ol>\n<li>Simple Budgetを開き、カレンダーで＋をタップします。</li>\n<li>金額を入力し、タグを選んで保存します。</li>\n<li>各デバイスで同じApple AccountでiCloudにサインインすると、iPhoneとiPadに同じ記録が表示されます。</li>\n</ol>\n<h2>よくある質問</h2>\n<div class=\"faq\">\n<details><summary>デバイスごとに記録が違います</summary><p>すべてのデバイスが同じApple AccountでiCloudにサインインし、iCloudキーチェーンがオンになっているか確認してから、アプリを開き直してください。</p></details>\n<details><summary>バックアップの方法は？</summary><p>設定からバックアップを書き出して保存します。読み込むと、ファイルの記録が今の記録に加わります。ファイルはSimple Budgetでのみ開けますが、ファイルを持っている人は誰でもアプリで開けるため、安全な場所に保管してください。</p></details>\n<details><summary>間違えて記録を削除しました</summary><p>設定のゴミ箱から元に戻せます。</p></details>\n<details><summary>複数の通貨を使えますか？</summary><p>使えます。設定の通貨で複数をオンにすると、記録ごとに選べます。為替の計算はしません。</p></details>\n<details><summary>アカウントは必要ですか？</summary><p>いいえ。TeamEntryのアカウントも銀行連携もありません。</p></details>\n<details><summary>データはどこに保存されますか？</summary><p>デバイスとご自身の非公開iCloudにのみ保存されます。TeamEntryにはデータを置くサーバーがなく、内容を見ることはできません。</p></details>\n</div>",
+  "privacy": "<h1 class=\"article__title\">プライバシーポリシー</h1>\n<p class=\"article__meta\">iPhone、iPad用のSimple Budgetに適用されます。施行日 2026年12月28日。</p>\n<div class=\"callout\"><ul>\n<li>Simple Budgetは利用者に関する情報を一切収集しません。</li>\n<li>アカウント、広告、利用統計、銀行連携はありません。</li>\n<li>記録は利用者のデバイスとご自身のiCloudにのみあります。</li>\n</ul></div>\n<h2>1. アプリが扱う情報</h2>\n<p>入力した記録、タグ、目標、メモ、設定は暗号化してデバイスに保存します。iCloudにサインインしている場合は、ご自身の非公開iCloudを通じて同期され、ほかのデバイスにも表示されます。鍵はご自身のiCloudキーチェーンにあります。TeamEntryはこのデータを見ることができません。</p>\n<h2>2. Face ID、Touch ID、パスコード</h2>\n<p>金額の表示やバックアップの書き出しの前に、ご本人か確認するためだけに使います。確認はAppleのシステムが行い、アプリは結果だけを受け取ります。</p>\n<h2>3. バックアップファイル</h2>\n<p>ご自身で書き出したときだけ作られ、選んだ場所にだけ保存されます。Simple Budgetでのみ開けるよう暗号化しますが、ファイルを持っている人は誰でもアプリで開けます。</p>\n<h2>4. 第三者</h2>\n<p>広告、追跡、分析のツールは使いません。iCloudの同期とApp Storeのダウンロードは、Appleが<a href=\"https://www.apple.com/jp/legal/privacy/\">Appleのプライバシーポリシー</a>に従って扱います。</p>\n<h2>5. 保管と削除</h2>\n<p>TeamEntryは利用者のデータを保管しません。アプリを削除するとそのデバイスのデータが削除されます。iCloudに残ったデータは、デバイスのiCloudストレージ設定から削除できます。</p>\n<h2>6. 変更</h2>\n<p>このポリシーを変更する場合は、新しい施行日とともにここに掲載します。</p>\n<h2>7. お問い合わせ</h2>\n<p>プライバシーに関するお問い合わせは{MAIL}までお送りください。</p>"
+}

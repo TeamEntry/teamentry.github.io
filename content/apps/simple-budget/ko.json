@@ -1,0 +1,35 @@
+{
+  "name": "심플 가계부",
+  "store_name": "심플 가계부 - 달력",
+  "summary": "돈을, 달력에. 광고도 가입도 은행 연결도 없는 가계부.",
+  "platforms": "iPhone, iPad",
+  "headline": "돈을,<br>달력에.<br>단순하게.",
+  "features": [
+    [
+      "달력에서 보는 지출과 수입",
+      ""
+    ],
+    [
+      "몇 초면 끝나는 기록",
+      ""
+    ],
+    [
+      "한 번에 가리는 금액",
+      ""
+    ],
+    [
+      "어디에 썼는지 한눈에",
+      ""
+    ],
+    [
+      "내 iCloud로 이어지는 기록",
+      ""
+    ],
+    [
+      "암호화 백업",
+      ""
+    ]
+  ],
+  "support": "<h1 class=\"article__title\">심플 가계부 지원</h1>\n<p class=\"article__meta\">시작하기, 자주 묻는 질문, 문의</p>\n{CONTACT}\n<h2>시작하기</h2>\n<ol>\n<li>심플 가계부를 열고 달력에서 +를 누릅니다.</li>\n<li>금액을 적고 태그를 고른 뒤 저장을 누릅니다.</li>\n<li>기기마다 같은 Apple 계정으로 iCloud에 로그인하면 iPhone과 iPad에서 같은 기록이 보입니다.</li>\n</ol>\n<h2>자주 묻는 질문</h2>\n<div class=\"faq\">\n<details><summary>기기마다 기록이 다릅니다</summary><p>모든 기기가 같은 Apple 계정으로 iCloud에 로그인되어 있고 iCloud 키체인이 켜져 있는지 확인한 뒤 앱을 다시 엽니다.</p></details>\n<details><summary>백업은 어떻게 하나요?</summary><p>마이에서 백업 내보내기를 눌러 파일을 저장합니다. 백업 불러오기는 파일의 기록을 지금 기록에 합칩니다. 파일은 심플 가계부에서만 열리지만, 파일을 가진 사람은 누구나 앱으로 열 수 있으니 안전한 곳에 두시기 바랍니다.</p></details>\n<details><summary>실수로 내역을 지웠습니다</summary><p>마이의 휴지통에서 되살릴 수 있습니다.</p></details>\n<details><summary>통화를 여러 개 쓸 수 있나요?</summary><p>쓸 수 있습니다. 마이의 통화에서 여러 개를 켜면 내역을 적을 때 고릅니다. 환율은 계산하지 않습니다.</p></details>\n<details><summary>가입해야 하나요?</summary><p>아닙니다. TeamEntry 계정도 은행 연결도 없습니다.</p></details>\n<details><summary>내 데이터는 어디에 저장되나요?</summary><p>기기와 내 비공개 iCloud에만 저장됩니다. TeamEntry에는 데이터를 두는 서버가 없고, 내용을 볼 수 없습니다.</p></details>\n</div>",
+  "privacy": "<h1 class=\"article__title\">개인정보 처리방침</h1>\n<p class=\"article__meta\">iPhone, iPad용 심플 가계부에 적용됩니다. 시행일 2026년 12월 28일.</p>\n<div class=\"callout\"><ul>\n<li>심플 가계부는 사용자에 대한 어떤 정보도 모으지 않습니다.</li>\n<li>계정, 광고, 사용 통계, 은행 연결이 없습니다.</li>\n<li>기록은 사용자의 기기와 사용자 본인의 iCloud에만 있습니다.</li>\n</ul></div>\n<h2>1. 앱이 다루는 정보</h2>\n<p>직접 적은 내역, 태그, 목표, 메모와 설정은 암호화해 기기에 저장합니다. iCloud에 로그인되어 있으면 사용자 본인의 비공개 iCloud로 동기화되어 다른 기기에서도 보입니다. 암호를 푸는 열쇠는 사용자의 iCloud 키체인에 있습니다. TeamEntry는 이 데이터를 볼 수 없습니다.</p>\n<h2>2. Face ID, Touch ID, 암호</h2>\n<p>금액을 보이거나 백업을 내보내기 전에 본인인지 확인하는 데만 씁니다. 확인은 Apple의 시스템이 하고 앱은 결과만 받습니다.</p>\n<h2>3. 백업 파일</h2>\n<p>백업 파일은 직접 내보낼 때만 만들어지고, 고른 곳에만 저장됩니다. 심플 가계부에서만 열리도록 암호화하지만, 파일을 가진 사람은 누구나 앱으로 열 수 있습니다.</p>\n<h2>4. 제3자</h2>\n<p>광고, 추적, 분석 도구를 쓰지 않습니다. iCloud 동기화와 App Store 다운로드는 Apple이 <a href=\"https://www.apple.com/kr/legal/privacy/\">Apple 개인정보 처리방침</a>에 따라 다룹니다.</p>\n<h2>5. 보관과 삭제</h2>\n<p>TeamEntry는 사용자 데이터를 보관하지 않습니다. 앱을 지우면 그 기기의 데이터가 지워지고, iCloud에 남은 데이터는 기기의 iCloud 저장 공간 설정에서 지울 수 있습니다.</p>\n<h2>6. 변경</h2>\n<p>이 방침이 바뀌면 새 시행일과 함께 이곳에 올립니다.</p>\n<h2>7. 문의</h2>\n<p>개인정보 관련 문의는 {MAIL}로 보내 주세요.</p>"
+}

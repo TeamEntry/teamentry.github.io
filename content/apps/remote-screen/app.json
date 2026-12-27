@@ -1,0 +1,20 @@
+{
+  "order": 3,
+  "appstore": "https://apps.apple.com/app/id6834323738",
+  "play": "https://play.google.com/store/apps/details?id=com.sharing.screen.android",
+  "category": "UtilitiesApplication",
+  "downloads": [
+    {
+      "os": "mac",
+      "min_os": "macOS 27",
+      "url": "https://github.com/TeamEntry/teamentry.github.io/releases/download/remote-screen-mac-1.1.0/RemoteScreen-1.1.0-202612180755.dmg",
+      "version": "1.1.0"
+    },
+    {
+      "os": "windows",
+      "min_os": "Windows 10",
+      "url": "https://github.com/TeamEntry/teamentry.github.io/releases/download/remote-screen-windows-1.0.0/RemoteScreen-1.0.0-x64.exe",
+      "version": "1.0.0"
+    }
+  ]
+}

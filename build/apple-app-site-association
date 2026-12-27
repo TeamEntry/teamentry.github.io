@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["38PD5AHVVF.io.github.teamentry.kiku"],
+        "components": [{ "/": "/kiku/t/*", "comment": "키꾸 테마 공유 링크" }]
+      }
+    ]
+  },
+  "appclips": {
+    "apps": ["38PD5AHVVF.io.github.teamentry.kiku.Clip"]
+  }
+}

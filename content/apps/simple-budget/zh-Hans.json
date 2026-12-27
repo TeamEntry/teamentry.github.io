@@ -1,0 +1,35 @@
+{
+  "name": "Simple Budget",
+  "store_name": "Simple Budget: Calendar",
+  "summary": "把钱记在日历上。没有广告，无需注册，不连接银行。",
+  "platforms": "iPhone、iPad",
+  "headline": "把钱，<br>记在日历上。<br>就这么简单。",
+  "features": [
+    [
+      "在日历上查看支出和收入",
+      ""
+    ],
+    [
+      "几秒记完一笔",
+      ""
+    ],
+    [
+      "一键隐藏金额",
+      ""
+    ],
+    [
+      "钱花在哪里一目了然",
+      ""
+    ],
+    [
+      "通过你的 iCloud 同步",
+      ""
+    ],
+    [
+      "加密备份",
+      ""
+    ]
+  ],
+  "support": "<h1 class=\"article__title\">Simple Budget 支持</h1>\n<p class=\"article__meta\">开始使用、常见问题与联系方式</p>\n{CONTACT}\n<h2>开始使用</h2>\n<ol>\n<li>打开 Simple Budget，在日历上点按 +。</li>\n<li>输入金额，选择标签，然后保存。</li>\n<li>在每台设备上用同一个 Apple 账户登录 iCloud，iPhone 和 iPad 就会显示相同的记录。</li>\n</ol>\n<h2>常见问题</h2>\n<div class=\"faq\">\n<details><summary>各设备上的记录不一致</summary><p>请确认所有设备都用同一个 Apple 账户登录了 iCloud，并已打开 iCloud 钥匙串，然后重新打开 App。</p></details>\n<details><summary>如何备份？</summary><p>在设置中导出备份并保存文件。导入备份会把文件中的记录合并到现有记录中。文件只能用 Simple Budget 打开，但拿到文件的任何人都能用本 App 打开，请妥善保管。</p></details>\n<details><summary>误删了记录</summary><p>可以在设置的回收站中恢复。</p></details>\n<details><summary>可以使用多种货币吗？</summary><p>可以。在设置的货币中开启多种货币后，可为每条记录选择。App 不计算汇率。</p></details>\n<details><summary>需要注册账户吗？</summary><p>不需要。没有 TeamEntry 账户，也不连接银行。</p></details>\n<details><summary>我的数据存储在哪里？</summary><p>只存储在你的设备和你自己的私人 iCloud 中。TeamEntry 没有存放数据的服务器，也无法查看内容。</p></details>\n</div>",
+  "privacy": "<h1 class=\"article__title\">隐私政策</h1>\n<p class=\"article__meta\">适用于 iPhone 和 iPad 版 Simple Budget。生效日期：2026 年 12 月 28 日。</p>\n<div class=\"callout\"><ul>\n<li>Simple Budget 不收集任何关于你的信息。</li>\n<li>没有账户、广告、使用统计，也不连接银行。</li>\n<li>记录只保存在你的设备和你自己的 iCloud 中。</li>\n</ul></div>\n<h2>1. App 处理的信息</h2>\n<p>你写下的记录、标签、目标、备注和设置会加密后存储在设备上。如果已登录 iCloud，它们会通过你自己的私人 iCloud 同步，在其他设备上也能看到。密钥保存在你的 iCloud 钥匙串中。TeamEntry 无法查看这些数据。</p>\n<h2>2. 面容 ID、触控 ID 和密码</h2>\n<p>仅用于在显示金额或导出备份之前确认是你本人。验证由 Apple 的系统完成，App 只会收到结果。</p>\n<h2>3. 备份文件</h2>\n<p>只有在你导出时才会生成备份文件，并且只保存到你选择的位置。文件经过加密，只能用 Simple Budget 打开，但拿到文件的任何人都能用本 App 打开。</p>\n<h2>4. 第三方</h2>\n<p>App 不含广告、跟踪或分析工具。iCloud 同步和 App Store 下载由 Apple 根据 <a href=\"https://www.apple.com.cn/legal/privacy/\">Apple 隐私政策</a>处理。</p>\n<h2>5. 保留与删除</h2>\n<p>TeamEntry 不保留用户数据。删除 App 会删除该设备上的数据。留在 iCloud 中的数据可以在设备的 iCloud 储存空间设置中删除。</p>\n<h2>6. 变更</h2>\n<p>如果本政策有变更，我们会在此公布并注明新的生效日期。</p>\n<h2>7. 联系我们</h2>\n<p>隐私相关问题请发送至 {MAIL}。</p>"
+}

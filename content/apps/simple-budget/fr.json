@@ -1,0 +1,35 @@
+{
+  "name": "Simple Budget",
+  "store_name": "Simple Budget: Calendar",
+  "summary": "Votre argent, sur un calendrier. Sans publicité, sans inscription, sans lien bancaire.",
+  "platforms": "iPhone, iPad",
+  "headline": "Votre argent.<br>Sur un calendrier.<br>Simplement.",
+  "features": [
+    [
+      "Dépenses et revenus sur un calendrier",
+      ""
+    ],
+    [
+      "Une saisie en quelques secondes",
+      ""
+    ],
+    [
+      "Montants masqués d’un geste",
+      ""
+    ],
+    [
+      "Voyez où va votre argent",
+      ""
+    ],
+    [
+      "Synchronisé avec votre iCloud",
+      ""
+    ],
+    [
+      "Sauvegarde chiffrée",
+      ""
+    ]
+  ],
+  "support": "<h1 class=\"article__title\">Assistance Simple Budget</h1>\n<p class=\"article__meta\">Premiers pas, questions fréquentes et contact</p>\n{CONTACT}\n<h2>Premiers pas</h2>\n<ol>\n<li>Ouvrez Simple Budget et touchez + sur le calendrier.</li>\n<li>Saisissez le montant, choisissez une étiquette et enregistrez.</li>\n<li>Connectez-vous à iCloud avec le même compte Apple sur chaque appareil pour retrouver vos données sur iPhone et iPad.</li>\n</ol>\n<h2>Questions fréquentes</h2>\n<div class=\"faq\">\n<details><summary>Mes appareils affichent des données différentes</summary><p>Vérifiez que tous les appareils sont connectés à iCloud avec le même compte Apple et que le trousseau iCloud est activé, puis rouvrez l’app.</p></details>\n<details><summary>Comment faire une sauvegarde ?</summary><p>Dans les réglages de l’app, exportez une sauvegarde et enregistrez le fichier. L’importation ajoute les données du fichier à celles que vous avez déjà. Le fichier ne s’ouvre que dans Simple Budget, mais toute personne qui le possède peut l’ouvrir avec l’app : gardez-le en lieu sûr.</p></details>\n<details><summary>J’ai supprimé une opération par erreur</summary><p>Vous pouvez la restaurer depuis la corbeille, dans les réglages de l’app.</p></details>\n<details><summary>Puis-je utiliser plusieurs devises ?</summary><p>Oui. Activez vos devises dans les réglages, puis choisissez-en une pour chaque opération. L’app ne convertit pas les devises.</p></details>\n<details><summary>Faut-il un compte ?</summary><p>Non. Il n’y a ni compte TeamEntry ni connexion bancaire.</p></details>\n<details><summary>Où sont stockées mes données ?</summary><p>Sur votre appareil et dans votre propre iCloud privé. TeamEntry n’a pas de serveur pour vos données et ne peut pas les voir.</p></details>\n</div>",
+  "privacy": "<h1 class=\"article__title\">Politique de confidentialité</h1>\n<p class=\"article__meta\">S’applique à Simple Budget sur iPhone et iPad. En vigueur le 28 décembre 2026.</p>\n<div class=\"callout\"><ul>\n<li>Simple Budget ne collecte aucune donnée vous concernant.</li>\n<li>Sans compte, sans publicité, sans statistiques d’utilisation et sans connexion bancaire.</li>\n<li>Vos données restent sur vos appareils et dans votre propre iCloud.</li>\n</ul></div>\n<h2>1. Informations traitées par l’app</h2>\n<p>Les opérations, étiquettes, objectifs, notes et réglages que vous saisissez sont chiffrés et stockés sur votre appareil. Si vous êtes connecté à iCloud, ils se synchronisent via votre propre iCloud privé et apparaissent sur vos autres appareils. La clé est conservée dans votre trousseau iCloud. TeamEntry ne peut pas voir ces données.</p>\n<h2>2. Face ID, Touch ID et code</h2>\n<p>Utilisés uniquement pour confirmer votre identité avant d’afficher les montants ou d’exporter une sauvegarde. Le système d’Apple effectue la vérification et l’app n’en reçoit que le résultat.</p>\n<h2>3. Fichiers de sauvegarde</h2>\n<p>Un fichier n’est créé que lorsque vous l’exportez et n’est enregistré qu’à l’endroit choisi. Il est chiffré pour ne s’ouvrir que dans Simple Budget, mais toute personne qui le possède peut l’ouvrir avec l’app.</p>\n<h2>4. Tiers</h2>\n<p>L’app ne contient aucun outil de publicité, de suivi ou d’analyse. La synchronisation iCloud et les téléchargements de l’App Store sont gérés par Apple selon la <a href=\"https://www.apple.com/fr/legal/privacy/\">politique de confidentialité d’Apple</a>.</p>\n<h2>5. Conservation et suppression</h2>\n<p>TeamEntry ne conserve aucune donnée d’utilisateur. Supprimer l’app supprime ses données sur l’appareil. Les données restées dans iCloud peuvent être supprimées dans les réglages de stockage iCloud de l’appareil.</p>\n<h2>6. Modifications</h2>\n<p>Si cette politique change, nous la publierons ici avec une nouvelle date d’entrée en vigueur.</p>\n<h2>7. Contact</h2>\n<p>Envoyez vos questions sur la confidentialité à {MAIL}.</p>"
+}

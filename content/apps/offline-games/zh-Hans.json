@@ -1,0 +1,34 @@
+{
+  "name": "离线游戏",
+  "store_name": "Offline Games: Puzzle & Cards",
+  "summary": "无需联网即可玩的益智、纸牌、棋类和脑力训练游戏合集。",
+  "platforms": "iPhone、iPad",
+  "headline": "无需联网。<br>来一局。<br>随处可玩。",
+  "features": [
+    [
+      "数独、扫雷、数织等益智游戏",
+      ""
+    ],
+    [
+      "纸牌接龙、蜘蛛纸牌、空当接龙",
+      ""
+    ],
+    [
+      "双人对战国际象棋、五子棋、黑白棋",
+      ""
+    ],
+    [
+      "自动保存进行中的游戏",
+      ""
+    ],
+    [
+      "通过蓝牙与身边的人一起玩",
+      ""
+    ]
+  ],
+  "support": "<h1 class=\"article__title\">离线游戏支持</h1>\n<p class=\"article__meta\">开始使用、购买与订阅、常见问题、联系我们</p>\n{CONTACT}\n<h2>开始使用</h2>\n<ol>\n<li>从列表中选择游戏，再选择难度或关卡。</li>\n<li>通过两个游戏的第1关，即可获得更多体力。</li>\n<li>进行中的游戏会自动保存，再次打开即可继续。</li>\n</ol>\n<h2>常见问题</h2>\n<div class=\"faq\">\n<details><summary>没有网络也能玩吗？</summary><p>可以。所有游戏都在设备上运行。只有看广告补充体力和购买时才需要联网。</p></details>\n<details><summary>体力是什么？</summary><p>一局结束而没有通关时，会减少1点体力。体力会随时间恢复，最多恢复到5点，也可以看广告补充。第1关和自由模式不消耗体力。</p></details>\n<details><summary>Pro 和 Max 有什么区别？</summary><p>Pro 去除每局之间的广告。Max 去除每局之间的广告，并提供无限体力。两者都有按月订阅和一次性买断。</p></details>\n<details><summary>如何取消订阅？</summary><p>在 iPhone 的“设置”中轻点你的姓名，再打开“订阅”，选择 Offline Games 并取消。在续订前至少24小时取消，就不会产生下一次费用。</p></details>\n<details><summary>已经买断，但订阅还在</summary><p>购买买断版不会自动取消订阅，请在订阅设置中取消。</p></details>\n<details><summary>换了设备后看不到已购项目</summary><p>使用同一个 Apple 账户登录，然后在应用的设置中恢复购买。</p></details>\n<details><summary>可以退款吗？</summary><p>退款由 Apple 处理，请在 <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a> 申请。</p></details>\n</div>",
+  "privacy": "<h1 class=\"article__title\">隐私政策</h1>\n<p class=\"article__meta\">适用于 iPhone 和 iPad 版离线游戏。生效日期：2026年12月27日。</p>\n<div class=\"callout\"><ul>\n<li>我们不询问你的姓名、电子邮件或电话号码，也没有账户。</li>\n<li>游戏记录和设置只保存在这台设备上。</li>\n<li>为了修复和改进应用，我们会发送崩溃记录和使用统计。</li>\n<li>应用会显示广告。我们对所有人只请求适合儿童的广告，不使用基于兴趣的广告。</li>\n</ul></div>\n<h2>1. 保存在设备上的信息</h2>\n<p>游戏记录、进行中的游戏、星级和收藏品、体力、设置以及已购商品的名称保存在设备上。TeamEntry 无法看到这些信息。如果开启了设备备份，这些信息可能包含在 Apple 的备份中。</p>\n<h2>2. 权限</h2>\n<p>蓝牙只用于与身边的人一起玩。游戏内容在两台设备之间直接传输，不会发送给 TeamEntry。关闭该权限后，只有附近同玩功能无法使用。</p>\n<h2>3. 使用统计和崩溃记录</h2>\n<p>我们使用 Google Analytics for Firebase 和 Firebase Crashlytics。</p>\n<p><strong>使用统计：</strong>你选择、开始和结束的游戏种类、关卡、难度、结果和星级，大致的游戏时间，收藏的游戏，浏览的界面，外观、音效和触感设置，是否使用附近同玩及人数，体力是否用完，是否通过广告补充，是否开始或中止购买，所购商品的名称和价格，当前方案，打开应用的时间，设备类型，系统和应用版本，根据 IP 地址推测的大致地区，以及用于区分本次安装的随机 ID。</p>\n<p><strong>崩溃记录：</strong>错误类型、代码停止的位置、设备类型和状态、系统和应用版本，以及用于区分本次安装的随机 ID。</p>\n<p>我们不发送游戏内容，也不发送附近同玩时使用的名称。应用内没有关闭此项的开关。</p>\n<h2>4. 广告</h2>\n<p>应用显示 Google AdMob 的广告。由于我们不询问年龄，所有广告都按面向儿童的标准请求。此时 Google 会关闭个性化广告和再营销，并且不发送设备的广告 ID。</p>\n<p>为了展示广告、衡量效果和防止欺诈，Google 会接收 IP 地址和大致地区、你看到和点按的广告、设备和应用信息、应用级标识符，以及错误和性能信息。</p>\n<p>在部分地区，应用可能会征求你对广告的同意。这时可以在设置的广告隐私选项中更改选择。详情请参阅<a href=\"https://policies.google.com/technologies/partner-sites?hl=zh-CN\">Google 如何使用来自采用其服务的网站或应用的信息</a>。</p>\n<h2>5. 购买与订阅</h2>\n<p>付款和订阅续订由 App Store 处理。TeamEntry 不会收到卡号等付款信息。应用在设备上保存已购商品的名称，并向 App Store 确认订阅是否有效。</p>\n<h2>6. 接收信息的公司</h2>\n<p>使用统计、崩溃记录和广告信息由 Google 接收，并按照 <a href=\"https://firebase.google.com/support/privacy?hl=zh-CN\">Firebase 隐私权说明</a>和 <a href=\"https://policies.google.com/privacy?hl=zh-CN\">Google 隐私权政策</a>处理。下载、付款和设备备份由 Apple 按照 <a href=\"https://www.apple.com/legal/privacy/\">Apple 隐私政策</a>处理。TeamEntry 不出售信息。</p>\n<h2>7. 保存与删除</h2>\n<p>TeamEntry 没有自己的服务器。崩溃记录在 Google 服务器上保存90天，使用统计最多保存14个月。删除应用会删除保存在设备上的信息。由于没有账户，我们无法判断已发送的统计属于谁，因此很难只删除某个人的统计。</p>\n<h2>8. 儿童</h2>\n<p>本应用不面向13岁以下儿童。由于我们不询问年龄，儿童使用时也会发送上述使用统计和崩溃记录。如果你认为有儿童向我们发送了个人信息，请通过下方邮箱告诉我们。</p>\n<h2>9. 变更与联系</h2>\n<p>如果本政策有变更，我们会在此公布，并注明新的生效日期。联系邮箱：{MAIL}</p>",
+  "aliases": [
+    "Offline Games"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "name": "Simple Budget",
+  "store_name": "Simple Budget: Calendar",
+  "summary": "Your money, on a calendar. No ads, no sign-up, no bank link.",
+  "platforms": "iPhone, iPad",
+  "headline": "Your money.<br>On a calendar.<br>Simply.",
+  "features": [
+    [
+      "Spending and income on a calendar",
+      ""
+    ],
+    [
+      "An entry in seconds",
+      ""
+    ],
+    [
+      "Hide amounts with one tap",
+      ""
+    ],
+    [
+      "See where it went",
+      ""
+    ],
+    [
+      "Synced through your iCloud",
+      ""
+    ],
+    [
+      "Encrypted backup",
+      ""
+    ]
+  ],
+  "support": "<h1 class=\"article__title\">Simple Budget Support</h1>\n<p class=\"article__meta\">Getting started, FAQ and contact</p>\n{CONTACT}\n<h2>Getting started</h2>\n<ol>\n<li>Open Simple Budget and tap + on the calendar.</li>\n<li>Type the amount, choose a tag and tap Save.</li>\n<li>Sign in to iCloud with the same Apple Account on each device to see the same records on your iPhone and iPad.</li>\n</ol>\n<h2>Frequently asked questions</h2>\n<div class=\"faq\">\n<details><summary>My devices show different records</summary><p>Make sure every device is signed in to iCloud with the same Apple Account and that iCloud Keychain is on, then open the app again.</p></details>\n<details><summary>How do I back up?</summary><p>In Settings, tap Export Backup and save the file. Import Backup adds the records in a file to the ones you have. The file opens only in Simple Budget, but anyone who has the file can open it with the app, so keep it safe.</p></details>\n<details><summary>I deleted an entry by mistake</summary><p>Open Trash in Settings to bring it back.</p></details>\n<details><summary>Can I use more than one currency?</summary><p>Yes. Turn on the currencies you use in Settings, then pick one for each entry. The app does not convert between currencies.</p></details>\n<details><summary>Do I need an account?</summary><p>No. There is no TeamEntry account and no bank connection.</p></details>\n<details><summary>Where is my data stored?</summary><p>On your device and in your own private iCloud. TeamEntry has no server for your data and cannot see it.</p></details>\n</div>",
+  "privacy": "<h1 class=\"article__title\">Privacy Policy</h1>\n<p class=\"article__meta\">Applies to Simple Budget on iPhone and iPad. Effective December 28, 2026.</p>\n<div class=\"callout\"><ul>\n<li>Simple Budget does not collect any data about you.</li>\n<li>No accounts, no ads, no usage statistics and no bank connection.</li>\n<li>Your records stay on your devices and in your own iCloud.</li>\n</ul></div>\n<h2>1. Information the app handles</h2>\n<p>The entries, tags, goals, notes and settings you write are encrypted and stored on your device. If you are signed in to iCloud, they sync through your own private iCloud so your other devices show them too. The key is kept in your iCloud Keychain. TeamEntry cannot see this data.</p>\n<h2>2. Face ID, Touch ID and passcode</h2>\n<p>Used only to confirm it is you before showing amounts or exporting a backup. Apple's system does the check, and the app receives only the result.</p>\n<h2>3. Backup files</h2>\n<p>A backup file is made only when you export it, and it goes only where you choose. It is encrypted so that only Simple Budget opens it, but anyone who has the file can open it with the app.</p>\n<h2>4. Third parties</h2>\n<p>The app contains no advertising, tracking or analytics tools. iCloud sync and App Store downloads are handled by Apple under the <a href=\"https://www.apple.com/legal/privacy/\">Apple Privacy Policy</a>.</p>\n<h2>5. Retention and deletion</h2>\n<p>TeamEntry keeps no user data. Deleting the app deletes its data on that device. Data left in iCloud can be deleted in your device's iCloud storage settings.</p>\n<h2>6. Changes</h2>\n<p>If this policy changes, we will post it here with a new effective date.</p>\n<h2>7. Contact</h2>\n<p>Send privacy questions to {MAIL}.</p>"
+}
