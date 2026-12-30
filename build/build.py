@@ -425,6 +425,7 @@ def seo():
     # 검색엔진 소유 확인 파일입니다. 지우면 Search Console 확인이 풀립니다.
     write(OUT / "google7b5c017b47808cd9.html", "google-site-verification: google7b5c017b47808cd9.html")
     write(OUT / "google3605d90543969683.html", "google-site-verification: google3605d90543969683.html")
+    write(OUT / "navere1f2001ebe270ccac959950f01ef1990.html", "naver-site-verification: navere1f2001ebe270ccac959950f01ef1990.html")
     c = load("en")
     paths = [""] + [f"apps/{a['slug']}/{k}" for a in APPS
                     for k in ("", "support/", "privacy/", *(f"{g}/" for g in c["apps"][a["slug"]].get("guides", {})))]
