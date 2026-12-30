@@ -454,10 +454,10 @@ def seo():
     write(OUT / "llms.txt", "\n".join(lines))
 
 
-# 키꾸 테마 공유 링크(/kiku/t/<테마 ID>)를 iPhone 밖에서 열었을 때 보이는 안내 문구입니다.
+# 키쿠 테마 공유 링크(/kiku/t/<테마 ID>)를 iPhone 밖에서 열었을 때 보이는 안내 문구입니다.
 SHARED_THEME = {
-    "en": ("Someone shared a Kiku keyboard theme", "Open this link on iPhone to try the keyboard right away, without installing. Or get Kiku:", "Page not found", "Go to TeamEntry"),
-    "ko": ("키꾸 키보드 테마를 공유받았어요", "iPhone에서 이 링크를 열면 설치하지 않고 바로 쳐 볼 수 있어요. 또는 키꾸를 받으세요:", "페이지를 찾을 수 없어요", "TeamEntry로 가기"),
+    "en": ("Someone shared a Keyku keyboard theme", "Open this link on iPhone to try the keyboard right away, without installing. Or get Keyku:", "Page not found", "Go to TeamEntry"),
+    "ko": ("키쿠 키보드 테마를 공유받았어요", "iPhone에서 이 링크를 열면 설치하지 않고 바로 쳐 볼 수 있어요. 또는 키쿠를 받으세요:", "페이지를 찾을 수 없어요", "TeamEntry로 가기"),
     "ja": ("キーキャップのキーボードテーマが届きました", "iPhoneでこのリンクを開くと、インストールせずにすぐ打ってみられます。アプリはこちら:", "ページが見つかりません", "TeamEntryへ"),
     "zh-Hans": ("有人分享了一个键帽键盘主题", "在 iPhone 上打开此链接，无需安装即可直接试打。或者下载键帽键盘：", "找不到页面", "前往 TeamEntry"),
     "fr": ("On vous a partagé un thème de clavier Keycap", "Ouvrez ce lien sur iPhone pour essayer le clavier tout de suite, sans l’installer. Ou téléchargez Keycap :", "Page introuvable", "Aller sur TeamEntry"),
