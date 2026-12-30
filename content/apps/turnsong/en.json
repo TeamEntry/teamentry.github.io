@@ -1,0 +1,34 @@
+{
+  "name": "Turnsong",
+  "summary": "A tape recorder you turn by hand, and an instrument that slices your songs.",
+  "platforms": "iPhone",
+  "headline": "A tape recorder<br>you turn by hand",
+  "features": [
+    [
+      "Turn the reel to listen",
+      ""
+    ],
+    [
+      "Hold to record a memo",
+      ""
+    ],
+    [
+      "Loop and overdub",
+      ""
+    ],
+    [
+      "Your song in eight slices",
+      ""
+    ],
+    [
+      "Layer it into a track",
+      ""
+    ],
+    [
+      "Stays on your iPhone",
+      ""
+    ]
+  ],
+  "support": "<h1 class=\"article__title\">Turnsong Support</h1>\n<p class=\"article__meta\">Getting started, common questions, contact</p>\n{CONTACT}\n<h2>Getting started</h2>\n<ol>\n<li>Press record, then play, to start recording.</li>\n<li>Turn the reel with a finger and the sound follows your hand.</li>\n<li>Turn your iPhone sideways and the song is split into eight slices on the pads.</li>\n</ol>\n<h2>Common questions</h2>\n<div class=\"faq\">\n<details><summary>How do I add my own music?</summary><p>Tap the down arrow in the middle of the recorder and choose an audio file, such as an mp3, from Files. Songs downloaded in streaming apps are not available as files and cannot be used.</p></details>\n<details><summary>Turning the phone does not open the instrument</summary><p>It does not switch while you are recording, preparing to record or editing a recording, or while another window is open. If rotation is locked, tap the square button in the middle of the recorder.</p></details>\n<details><summary>Can I bring back a deleted recording?</summary><p>No. Overdubbed and overwritten sound cannot be undone either.</p></details>\n<details><summary>Where are my recordings kept?</summary><p>Only on your iPhone. Deleting the app deletes them too. Export any recording you want to keep.</p></details>\n</div>",
+  "privacy": "<h1 class=\"article__title\">Privacy Policy</h1>\n<p class=\"article__meta\">Applies to Turnsong for iPhone. Effective December 29, 2026.</p>\n<div class=\"callout\"><ul>\n<li>Turnsong does not collect personal information.</li>\n<li>There are no accounts, ads or analytics.</li>\n<li>Your recordings and imported songs are not sent anywhere.</li>\n</ul></div>\n<h2>1. Information the app handles</h2>\n<p>Sound you record, audio files you import, the layers you play on the instrument and your settings are stored on your device. Finding the beat also happens on the device.</p>\n<h2>2. Permissions</h2>\n<p>The microphone is used only when you use the record or memo button. You can use the app with imported songs without allowing it.</p>\n<h2>3. Storage and deletion</h2>\n<p>TeamEntry keeps no user data on servers. Deleting the app deletes the sound stored on your device. If you back up your device, app data may be included in your Apple backup. Files you export go to the app or person you choose.</p>\n<h2>4. Children</h2>\n<p>The app does not collect personal information from anyone, including children.</p>\n<h2>5. Changes</h2>\n<p>If this policy changes, it will be posted here with a new effective date.</p>\n<h2>6. Contact</h2>\n<p>For privacy questions, write to <a href=\"mailto:{MAIL}\">{MAIL}</a>.</p>"
+}

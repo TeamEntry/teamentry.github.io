@@ -1,0 +1,34 @@
+{
+  "name": "Turnsong",
+  "summary": "用手转动来听的磁带录音机，也是切开歌曲来演奏的乐器。",
+  "platforms": "iPhone",
+  "headline": "转动卷盘来听的<br>录音机",
+  "features": [
+    [
+      "转动卷盘来听",
+      ""
+    ],
+    [
+      "按住即录备忘",
+      ""
+    ],
+    [
+      "循环与叠录",
+      ""
+    ],
+    [
+      "把歌曲切成八段",
+      ""
+    ],
+    [
+      "叠成一首曲子",
+      ""
+    ],
+    [
+      "只保存在 iPhone 上",
+      ""
+    ]
+  ],
+  "support": "<h1 class=\"article__title\">Turnsong 支持</h1>\n<p class=\"article__meta\">开始使用、常见问题、联系</p>\n{CONTACT}\n<h2>开始使用</h2>\n<ol>\n<li>按下录音键，再按播放键，即开始录音。</li>\n<li>用手指转动卷盘，声音会跟着手移动。</li>\n<li>把 iPhone 横过来，歌曲会分成八段放到按键上。</li>\n</ol>\n<h2>常见问题</h2>\n<div class=\"faq\">\n<details><summary>怎样加入自己的歌曲？</summary><p>点按录音机中间的向下箭头，从“文件”中选择 mp3 等音频文件。流媒体应用中下载的歌曲无法作为文件取出，因此不能使用。</p></details>\n<details><summary>横过来没有变成乐器</summary><p>录音中、准备录音、编辑录音或打开其他窗口时不会切换。如果锁定了屏幕旋转，请点按录音机中间的方形按钮。</p></details>\n<details><summary>删除的录音能恢复吗？</summary><p>不能。叠录或覆盖的声音也无法撤销。</p></details>\n<details><summary>录音保存在哪里？</summary><p>只保存在 iPhone 上。删除应用时会一并删除。想保留的录音请导出。</p></details>\n</div>",
+  "privacy": "<h1 class=\"article__title\">隐私政策</h1>\n<p class=\"article__meta\">适用于 iPhone 版 Turnsong。生效日期 2026年12月29日。</p>\n<div class=\"callout\"><ul>\n<li>Turnsong 不收集个人信息。</li>\n<li>没有账户、广告和使用统计。</li>\n<li>不会把录音和导入的歌曲发送到外部。</li>\n</ul></div>\n<h2>1. 应用处理的信息</h2>\n<p>录制的声音、导入的音频文件、在乐器中叠加的演奏和设置都保存在设备上。节拍检测也在设备上完成。</p>\n<h2>2. 权限</h2>\n<p>仅在使用录音键或备忘键时使用麦克风。不允许也可以用导入的歌曲使用本应用。</p>\n<h2>3. 保存与删除</h2>\n<p>TeamEntry 不在服务器上保存用户数据。删除应用时，设备上的声音也会删除。如果启用了设备备份，应用数据可能包含在 Apple 备份中。导出的文件会交给你选择的应用或联系人。</p>\n<h2>4. 儿童隐私</h2>\n<p>本应用不收集包括儿童在内任何人的个人信息。</p>\n<h2>5. 政策变更</h2>\n<p>如有变更，将连同新的生效日期发布在本页。</p>\n<h2>6. 联系</h2>\n<p>有关隐私的问题，请发送邮件至 <a href=\"mailto:{MAIL}\">{MAIL}</a>。</p>"
+}
