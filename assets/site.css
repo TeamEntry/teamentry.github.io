@@ -94,6 +94,7 @@ footer .lang .menu { top: auto; bottom: 28px; }
 .strip-wrap { max-width: calc(var(--width) + 400px); margin: 0 auto; }
 ol.specs { list-style: none; columns: 2; column-gap: 60px; max-width: 880px; }
 ol.specs li { break-inside: avoid; font-weight: 800; font-size: clamp(22px, 2.6vw, 32px); letter-spacing: -0.03em; line-height: 1.2; margin-bottom: 30px; }
+ol.specs li p { margin: 10px 0 0 54px; font-weight: 400; font-size: 17px; letter-spacing: 0; line-height: 1.6; color: var(--gray); }
 ol.specs li .math { display: inline-block; min-width: 54px; font-weight: 400; font-size: 0.8em; color: var(--gray); }
 .wide { width: 100%; border-radius: 20px; }
 
@@ -107,6 +108,7 @@ ol.specs li .math { display: inline-block; min-width: 54px; font-weight: 400; fo
 .prose p { margin: 10px 0; }
 .prose ol, .prose ul { margin: 12px 0 12px 22px; }
 .prose li { margin: 6px 0; }
+.prose .figure { display: block; width: min(100%, 420px); height: auto; margin-top: 40px; border-radius: 8px; }
 .prose a { text-decoration: underline; text-underline-offset: 3px; text-decoration-color: #bbb; }
 .prose strong { color: var(--ink); }
 .prose .contact-card { margin-top: 56px; display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; }

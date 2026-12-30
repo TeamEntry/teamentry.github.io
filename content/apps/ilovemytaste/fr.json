@@ -1,34 +1,138 @@
 {
-  "name": "ILoveMyTaste",
-  "summary": "Vos écoutes de toutes vos apps de musique, en un seul portrait de vos goûts.",
-  "platforms": "iPhone",
-  "headline": "Vos goûts,<br>sur une page.",
+  "name": "Vinylog",
+  "store_name": "Vinylog : Topster & musique",
+  "title": "Vinylog : topster, statistiques musicales et récap",
+  "aliases": [
+    "Vinylog",
+    "ILoveMyTaste"
+  ],
+  "summary": "Vinylog est une app gratuite pour iPhone, iPad et Android qui transforme votre historique Spotify et Apple Music en topster, statistiques musicales et récap.",
+  "platforms": "iPhone, iPad, Android",
+  "headline": "Vos albums,<br>sur une étagère.",
   "features": [
     [
-      "Votre grille des favoris",
-      ""
+      "Étagère d’albums",
+      "Vos albums les plus écoutés remplissent l’étagère un à un. Sortez-en un et écoutez-le sur une platine, comme un vinyle."
     ],
     [
-      "Cartes de bilan",
-      ""
+      "Topster",
+      "Choisissez une période et la grille se remplit de vos albums les plus écoutés. Pas d’historique ? Choisissez les albums vous-même."
     ],
     [
-      "Des stats qui comptent",
-      ""
+      "Statistiques musicales",
+      "Consultez votre temps d’écoute et vos titres, artistes et albums les plus écoutés par période."
     ],
     [
-      "Toute app de musique",
-      ""
+      "Récap",
+      "Faites défiler des cartes qui reviennent sur votre mois, votre saison ou votre année."
+    ],
+    [
+      "Programme de festival",
+      "Ajoutez vos photos de festival et l’app les range comme un programme."
     ],
     [
       "Widgets",
-      ""
-    ],
-    [
-      "Sombre et discret",
-      ""
+      "Gardez le titre le plus écouté de la semaine sur l’écran d’accueil ou l’écran verrouillé."
     ]
   ],
-  "support": "<h1 class=\"article__title\">Assistance ILoveMyTaste</h1>\n<p class=\"article__meta\">Prise en main, FAQ et contact</p>\n{CONTACT}\n<h2>Prise en main</h2>\n<ol>\n<li>Téléchargez ILoveMyTaste depuis l'App Store dès sa sortie.</li>\n<li>Importez votre historique d'écoute depuis les apps de musique que vous utilisez. L'app vous guide pour chacune.</li>\n<li>Votre grille des favoris, vos stats et votre bilan se remplissent au fil de l'arrivée de votre historique.</li>\n</ol>\n<h2>Questions fréquentes</h2>\n<div class=\"faq\">\n<details><summary>Est-ce payant ?</summary><p>Non. ILoveMyTaste est gratuit, sans abonnement et sans publicité.</p></details>\n<details><summary>Certains jours semblent vides</summary><p>Si votre historique ne contient aucune écoute pour un jour, ILoveMyTaste l'affiche comme vide plutôt que de deviner.</p></details>\n<details><summary>Ai-je besoin d'un compte ?</summary><p>Non. Il n'y a aucun compte. Vous importez votre historique d'écoute depuis des fichiers sur votre appareil.</p></details>\n<details><summary>Fonctionne-t-elle hors ligne ?</summary><p>En grande partie. L'import de l'historique et les statistiques se font sur l'appareil. Les pochettes d'album demandent internet, car elles viennent de services de recherche musicale en ligne.</p></details>\n<details><summary>Sur quels appareils fonctionne-t-elle ?</summary><p>iPhone. Des widgets pour l'écran d'accueil sont inclus.</p></details>\n<details><summary>Quelles données sont collectées ?</summary><p>Ni nom, ni e-mail, ni coordonnées, ni titres de votre historique. L'app envoie des statistiques anonymes d'usage des fonctions à Google Firebase. Pour afficher les pochettes, elle envoie le nom des morceaux à l'écran à des services de recherche musicale.</p></details>\n<details><summary>Où sont stockées mes données ?</summary><p>Uniquement sur votre appareil. L'historique n'est jamais envoyé aux serveurs de TeamEntry, et supprimer l'app l'efface.</p></details>\n</div>",
-  "privacy": "<h1 class=\"article__title\">Politique de confidentialité</h1>\n<p class=\"article__meta\">S'applique à ILoveMyTaste sur iPhone et Android. En vigueur depuis le 25 décembre 2026.</p>\n<div class=\"callout\"><ul>\n<li>ILoveMyTaste ne collecte aucune donnée personnelle telle que votre nom, votre e-mail ou vos coordonnées.</li>\n<li>Il n'y a ni compte, ni publicité.</li>\n<li>L'historique d'écoute que vous importez reste sur votre appareil et n'est jamais envoyé aux serveurs de TeamEntry.</li>\n</ul></div>\n<h2>1. Informations traitées par l'app</h2>\n<p>Lorsque vous choisissez un fichier d'historique d'écoute Spotify ou Apple Music, l'app le lit sur votre appareil et enregistre les titres, artistes et albums avec les dates et durées d'écoute. Les statistiques, topsters et récaps sont créés à partir de cet historique sur votre appareil.</p>\n<h2>2. Autorisations</h2>\n<ul>\n<li><strong>Apple Music (facultatif, iPhone) :</strong> uniquement si vous le connectez dans les Réglages, pour lire le nombre d'écoutes des morceaux de votre bibliothèque et ajouter les nouvelles écoutes.</li>\n<li><strong>Ajout à Photos (facultatif, iPhone) :</strong> utilisé uniquement lorsque vous enregistrez une image ou une vidéo. L'app ne lit pas vos photos.</li>\n<li><strong>Android :</strong> l'app ne demande pas l'accès à vos photos. Lorsque vous enregistrez une image ou une vidéo, elle est ajoutée à votre galerie comme nouveau fichier. L'app lit uniquement, sur votre appareil, les photos et vidéos que vous choisissez pour la décoration.</li>\n</ul>\n<h2>3. Pochettes d'album</h2>\n<p>Pour afficher les pochettes, l'app envoie le titre, l'artiste et l'album des morceaux affichés à des services externes de recherche musicale et charge les images de pochette depuis ces services. Le nombre d'écoutes et les informations de compte ne sont pas envoyés. Comme pour toute requête web, ces services peuvent voir l'adresse IP de votre appareil.</p>\n<h2>4. Données d'utilisation et rapports de plantage</h2>\n<p>Pour savoir quelles fonctions sont utilisées et où surviennent les problèmes, l'app utilise Google Firebase Analytics. Elle envoie l'utilisation des fonctions (par exemple le nombre d'écoutes importées ou le type de carte partagée), ainsi que le modèle d'appareil, la version du système d'exploitation, la version de l'app et un identifiant propre à chaque installation. Elle n'envoie pas le contenu de votre historique, comme les titres des morceaux, ni vos recherches. Aucun réglage de l'app ne permet d'activer ou de désactiver l'envoi des données d'utilisation. Si vous l'aviez déjà désactivé dans une version précédente, l'app ne les envoie toujours pas. Google traite ces données conformément aux <a href=\"https://policies.google.com/privacy?hl=fr\">Règles de confidentialité de Google</a>.</p>\n<p>Si l'app plante, elle envoie un rapport de plantage à Google Firebase Crashlytics afin que nous puissions corriger le problème. Un rapport contient l'endroit où l'erreur s'est produite (pile d'appels), le modèle d'appareil, la version du système d'exploitation, la version de l'app et un identifiant propre à chaque installation. Il ne contient jamais le contenu de votre historique, comme les titres des morceaux, ni vos recherches. Les rapports de plantage étant nécessaires pour corriger l'app, ils sont envoyés même si vous avez désactivé l'envoi des données d'utilisation dans une version précédente, et sont conservés sur les serveurs de Google pendant 90 jours au maximum.</p>\n<p>Ni les données d'utilisation ni les rapports de plantage ne collectent votre identifiant publicitaire (IDFA sur iPhone, identifiant publicitaire sur Android), et aucun n'est utilisé pour la publicité ou pour vous suivre. Le widget de l'écran d'accueil de l'iPhone ne les inclut pas. Le widget Android s'exécute dans l'app et peut donc envoyer un rapport de plantage s'il plante.</p>\n<h2>5. Conservation et suppression</h2>\n<p>TeamEntry ne conserve aucune donnée utilisateur sur ses propres serveurs. Supprimer l'app efface l'historique enregistré sur votre appareil.</p>\n<h2>6. Confidentialité des enfants</h2>\n<p>L'app ne collecte de données personnelles telles que le nom ou les coordonnées de personne, y compris des enfants.</p>\n<h2>7. Modifications de cette politique</h2>\n<p>Si cette politique change, la nouvelle version est publiée sur cette page avec une nouvelle date d'entrée en vigueur.</p>\n<h2>8. Contact</h2>\n<p>Pour toute question sur la confidentialité, écrivez à <a href=\"mailto:{MAIL}\">{MAIL}</a>.</p>"
+  "support": "<h1 class=\"article__title\">Assistance Vinylog</h1>\n<p class=\"article__meta\">Prise en main, FAQ et contact</p>\n{CONTACT}\n<h2>Prise en main</h2>\n<ol>\n<li>Téléchargez Vinylog depuis l'App Store ou Google Play.</li>\n<li>Importez votre historique d'écoute depuis les apps de musique que vous utilisez. L'app vous guide pour chacune.</li>\n<li>Votre étagère, votre topster, vos stats et votre récap se remplissent au fil de l'arrivée de votre historique.</li>\n</ol>\n<h2>Questions fréquentes</h2>\n<div class=\"faq\">\n<details><summary>Qu’est-ce que Vinylog ?</summary><p>Une app iPhone, iPad et Android qui transforme votre historique Spotify et Apple Music en étagère d’albums, topster, statistiques musicales et récap.</p></details>\n<details><summary>Qu’est-ce qu’un topster ?</summary><p>Une image qui range en grille les pochettes de vos albums préférés ou les plus écoutés. Vinylog la remplit selon la période choisie, ou vous choisissez les albums vous-même.</p></details>\n<details><summary>Comment ajouter mon historique Spotify ?</summary><p>Demandez à Spotify votre historique de streaming étendu, puis importez le fichier. Cela prend en général 1 à 3 semaines, jusqu’à 30 jours. L’app vous guide à chaque étape.</p></details>\n<details><summary>Est-ce compatible avec Apple Music ?</summary><p>Oui. Connectez-le directement dans l’app. Pour voir aussi les anciennes écoutes, importez le fichier d’activité de lecture fourni par Apple.</p></details>\n<details><summary>Est-ce payant ?</summary><p>Non. Vinylog est gratuit, sans abonnement et sans publicité.</p></details>\n<details><summary>Certains jours semblent vides</summary><p>Si votre historique ne contient aucune écoute pour un jour, Vinylog l'affiche comme vide plutôt que de deviner.</p></details>\n<details><summary>Ai-je besoin d'un compte ?</summary><p>Non. Il n'y a aucun compte. Vous importez votre historique d'écoute depuis des fichiers sur votre appareil ou en connectant Apple Music.</p></details>\n<details><summary>Fonctionne-t-elle hors ligne ?</summary><p>En grande partie. L'import de l'historique et les statistiques se font sur l'appareil. Les pochettes d'album demandent internet, car elles viennent de services de recherche musicale en ligne.</p></details>\n<details><summary>Sur quels appareils fonctionne-t-elle ?</summary><p>iPhone sous iOS 26 ou version ultérieure, iPad sous iPadOS 26 ou version ultérieure et Android 10 ou version ultérieure. Les widgets de l'écran verrouillé et la connexion directe à Apple Music sont réservés à l'iPhone et à l'iPad.</p></details>\n<details><summary>Quelles données sont collectées ?</summary><p>Ni nom, ni e-mail, ni coordonnées, ni titres de votre historique. L'app envoie des statistiques anonymes d'usage des fonctions à Google Firebase. Pour afficher les pochettes, elle envoie le nom des morceaux à l'écran à des services de recherche musicale.</p></details>\n<details><summary>Où sont stockées mes données ?</summary><p>Uniquement sur votre appareil. L'historique n'est jamais envoyé aux serveurs de TeamEntry, et supprimer l'app l'efface.</p></details>\n</div>",
+  "privacy": "<h1 class=\"article__title\">Politique de confidentialité</h1>\n<p class=\"article__meta\">S'applique à Vinylog sur iPhone et Android. En vigueur depuis le 25 décembre 2026.</p>\n<div class=\"callout\"><ul>\n<li>Vinylog ne collecte aucune donnée personnelle telle que votre nom, votre e-mail ou vos coordonnées.</li>\n<li>Il n'y a ni compte, ni publicité.</li>\n<li>L'historique d'écoute que vous importez reste sur votre appareil et n'est jamais envoyé aux serveurs de TeamEntry.</li>\n</ul></div>\n<h2>1. Informations traitées par l'app</h2>\n<p>Lorsque vous choisissez un fichier d'historique d'écoute Spotify ou Apple Music, l'app le lit sur votre appareil et enregistre les titres, artistes et albums avec les dates et durées d'écoute. Les statistiques, topsters et récaps sont créés à partir de cet historique sur votre appareil.</p>\n<h2>2. Autorisations</h2>\n<ul>\n<li><strong>Apple Music (facultatif, iPhone) :</strong> uniquement si vous le connectez dans les Réglages, pour lire le nombre d'écoutes des morceaux de votre bibliothèque et vos morceaux récemment écoutés, et ajouter les nouvelles écoutes. Il sert aussi à lire l'album que vous choisissez.</li>\n<li><strong>Ajout à Photos (facultatif, iPhone) :</strong> utilisé uniquement lorsque vous enregistrez une image ou une vidéo. L'app ne lit pas toute votre photothèque. Elle lit uniquement, sur votre appareil, les photos et vidéos que vous choisissez et, pour les photos ajoutées à un festival, l'heure de prise de vue. Les photos et vidéos choisies ne sont pas envoyées aux serveurs de TeamEntry.</li>\n<li><strong>Appareil photo (facultatif, iPhone) :</strong> utilisé uniquement lorsque vous photographiez un bracelet de festival. La photo est enregistrée sur votre appareil.</li>\n<li><strong>Android :</strong> l'app ne demande pas l'accès à vos photos. Lorsque vous enregistrez une image ou une vidéo, elle est ajoutée à votre galerie comme nouveau fichier. L'app lit uniquement, sur votre appareil, les photos et vidéos que vous choisissez pour la décoration.</li>\n</ul>\n<h2>3. Pochettes d'album et extraits</h2>\n<p>Pour afficher les pochettes, l'app envoie le titre, l'artiste et l'album des morceaux affichés à des services externes de recherche musicale et charge les images de pochette depuis ces services. Lorsque vous écoutez un extrait sur iPhone, l'app envoie les mêmes noms et charge un extrait de 30 secondes. Le nombre d'écoutes et les informations de compte ne sont pas envoyés. Comme pour toute requête web, ces services peuvent voir l'adresse IP de votre appareil.</p>\n<h2>4. Données d'utilisation et rapports de plantage</h2>\n<p>Pour savoir quelles fonctions sont utilisées et où surviennent les problèmes, l'app utilise Google Firebase Analytics. Elle envoie l'utilisation des fonctions (par exemple le nombre d'écoutes importées ou le type de carte partagée), ainsi que les services de musique d'où vient votre historique, une tranche pour votre nombre d'écoutes, la langue de l'app, l'utilisation ou non des fonctions payantes, le modèle d'appareil, la version du système d'exploitation, la version de l'app et un identifiant propre à chaque installation. Elle n'envoie pas le contenu de votre historique, comme les titres des morceaux, ni vos recherches. Aucun réglage de l'app ne permet d'activer ou de désactiver l'envoi des données d'utilisation. Si vous l'aviez déjà désactivé dans une version précédente, l'app ne les envoie toujours pas. Google traite ces données conformément aux <a href=\"https://policies.google.com/privacy?hl=fr\">Règles de confidentialité de Google</a>.</p>\n<p>Si l'app plante, elle envoie un rapport de plantage à Google Firebase Crashlytics afin que nous puissions corriger le problème. Un rapport contient l'endroit où l'erreur s'est produite (pile d'appels), le modèle d'appareil, la version du système d'exploitation, la version de l'app et un identifiant propre à chaque installation. Il ne contient jamais le contenu de votre historique, comme les titres des morceaux, ni vos recherches. Les rapports de plantage étant nécessaires pour corriger l'app, ils sont envoyés même si vous avez désactivé l'envoi des données d'utilisation dans une version précédente, et sont conservés sur les serveurs de Google pendant 90 jours au maximum.</p>\n<p>Ni les données d'utilisation ni les rapports de plantage ne collectent votre identifiant publicitaire (IDFA sur iPhone, identifiant publicitaire sur Android), et aucun n'est utilisé pour la publicité ou pour vous suivre. Le widget de l'écran d'accueil de l'iPhone ne les inclut pas. Le widget Android s'exécute dans l'app et peut donc envoyer un rapport de plantage s'il plante.</p>\n<h2>5. Conservation et suppression</h2>\n<p>TeamEntry ne conserve aucune donnée utilisateur sur ses propres serveurs. Supprimer l'app efface l'historique enregistré sur votre appareil.</p>\n<h2>6. Confidentialité des enfants</h2>\n<p>L'app ne collecte de données personnelles telles que le nom ou les coordonnées de personne, y compris des enfants.</p>\n<h2>7. Modifications de cette politique</h2>\n<p>Si cette politique change, la nouvelle version est publiée sur cette page avec une nouvelle date d'entrée en vigueur.</p>\n<h2>8. Contact</h2>\n<p>Pour toute question sur la confidentialité, écrivez à <a href=\"mailto:{MAIL}\">{MAIL}</a>.</p>",
+  "story": {
+    "get": "Obtenir",
+    "cover_note": "Les pochettes appartiennent à leurs ayants droit respectifs.",
+    "model": "La platine est adaptée de {model} par Glowbox 3D ({license}).",
+    "hero": [
+      "Vos goûts musicaux<br>en un coup d’œil",
+      "Vinylog analyse vos goûts à partir de votre historique Spotify et Apple Music et range vos albums les plus écoutés sur une étagère."
+    ],
+    "cabinet": "Une étagère en bois garnie de pochettes et d’une platine",
+    "lines": [
+      [
+        "Votre année<br>en récap",
+        "Par mois, par saison ou par année."
+      ],
+      [
+        "Ce que vous<br>aimez vraiment",
+        "Vos genres les plus écoutés, en pourcentage."
+      ],
+      [
+        "Un titre à<br>votre image",
+        "72 % des artistes étaient nouveaux."
+      ],
+      [
+        "Qui est<br>numéro un ?",
+        "Touchez une pochette à l’écran."
+      ],
+      [
+        [
+          "C’est<br>Daft Punk",
+          "Oui, c’est<br>Daft Punk"
+        ],
+        "629 écoutes cette année."
+      ],
+      [
+        "84 jours<br>d’affilée",
+        "Un point, c’est un jour."
+      ],
+      [
+        "Partagez-le à votre façon",
+        "En ticket de caisse, billet, affiche ou cassette."
+      ]
+    ],
+    "wall": [
+      "Vos albums préférés<br>dans un topster",
+      "Choisissez une période, les albums se rangent dans l’ordre.<br>Vous pouvez aussi en faire une vidéo."
+    ],
+    "days": [
+      "Chaque jour d’écoute<br>empile des albums",
+      "Plus vous écoutez, plus le jour est haut. 2026 : 410 heures."
+    ],
+    "rest": [
+      [
+        "Goûts",
+        "Un titre tiré de vos artistes et genres les plus écoutés."
+      ],
+      [
+        "Statistiques",
+        "Votre temps d’écoute et votre numéro un."
+      ],
+      [
+        "Platine",
+        "Sortez un album de l’étagère et écoutez-le comme un vinyle."
+      ],
+      [
+        "Jeux",
+        "Les albums que vous avez écoutés deviennent des énigmes."
+      ]
+    ],
+    "last": [
+      "Quel album<br>en premier ?",
+      "Pas d’historique ? Choisissez quelques artistes que vous aimez."
+    ],
+    "need": "iPhone et iPad : iOS 26 ou ultérieur. Android : 10 ou ultérieur",
+    "pad": [
+      "Une étagère plus large<br>sur iPad",
+      "Plus d’albums d’un coup, en portrait ou en paysage."
+    ]
+  },
+  "guides_title": "Guides",
+  "guides": {
+    "topster": {
+      "title": "Comment créer un topster",
+      "description": "Créez un topster avec vos albums les plus écoutés, ou choisissez les albums vous-même. Aucun historique nécessaire.",
+      "body": "<h1 class=\"article__title\">Comment créer un topster</h1>\n<p>Un topster est une image qui range des pochettes d’albums dans une grille. Dans Vinylog, choisissez une période et la grille se remplit avec vos albums les plus écoutés. Sans historique, choisissez les albums vous-même.</p>\n<h2>À partir de votre historique</h2>\n<ol>\n<li>Importez votre historique Spotify ou Apple Music dans Vinylog.</li>\n<li>Dans le topster, choisissez cette semaine, les 4 dernières semaines, ce mois-ci, cette année ou depuis toujours. Vous pouvez aussi fixer vos dates.</li>\n<li>Choisissez la taille de la grille. Vos albums les plus écoutés passent en premier.</li>\n<li>Enregistrez ou partagez l’image, ou faites-en une vidéo.</li>\n</ol>\n<h2>Sans historique</h2>\n<ol>\n<li>Touchez « Créer avec vos albums préférés ».</li>\n<li>Cherchez par album ou par artiste, puis choisissez. S’il manque un album, utilisez votre propre photo comme pochette.</li>\n<li>Touchez « Créer le topster ».</li>\n</ol>\n<h2>Questions fréquentes</h2>\n<div class=\"faq\">\n<details><summary>Est-ce gratuit ?</summary><p>Oui. Vous pouvez créer un topster gratuitement, sans compte.</p></details>\n<details><summary>Combien d’albums peut-on mettre ?</summary><p>Choisissez une taille comme 3x3 ou 5x5, ou fixez vous-même les colonnes et les lignes.</p></details>\n<details><summary>Est-ce possible sur iPad ?</summary><p>Oui. Vous pouvez en créer un sur iPhone, iPad et téléphone Android.</p></details>\n</div>\n{GET}",
+      "image": "topster.jpg",
+      "alt": "Un topster 5x5 créé avec Vinylog"
+    },
+    "spotify-history": {
+      "title": "Comment obtenir tout votre historique Spotify",
+      "description": "Demandez votre historique de streaming étendu à Spotify, puis voyez le nombre d’écoutes de chaque titre et album.",
+      "body": "<h1 class=\"article__title\">Comment obtenir tout votre historique Spotify</h1>\n<p>Demandez l’« Historique de streaming étendu » sur la page de confidentialité de votre compte Spotify pour recevoir un fichier de toutes vos écoutes. Comptez 1 à 3 semaines en général, jusqu’à 30 jours.</p>\n<h2>Demander le fichier</h2>\n<ol>\n<li>Ouvrez la page de confidentialité de votre compte <a href=\"https://www.spotify.com/account/privacy/\">Spotify</a>.</li>\n<li>Cochez seulement « Historique de streaming étendu » et envoyez la demande. « Données du compte » ne couvre que l’année écoulée.</li>\n<li>Confirmez dans l’e-mail et passez la vérification anti-robot. Spotify ne prépare le fichier qu’après cette étape. Le lien expire au bout de 14 jours.</li>\n<li>Quand l’e-mail annonce que le fichier est prêt, téléchargez le ZIP. Inutile de le décompresser.</li>\n</ol>\n<h2>Voir votre historique</h2>\n<ol>\n<li>Dans Vinylog, touchez « Importer l’historique » et choisissez le ZIP.</li>\n<li>Vous voyez votre temps d’écoute, vos titres et albums les plus écoutés et leur nombre d’écoutes, sur la période de votre choix.</li>\n</ol>\n<h2>Questions fréquentes</h2>\n<div class=\"faq\">\n<details><summary>L’e-mail de confirmation n’arrive pas</summary><p>Vérifiez vos spams. S’il n’y est pas, renvoyez l’e-mail depuis la page Spotify.</p></details>\n<details><summary>Que contient le fichier ?</summary><p>Le titre, l’artiste, l’album, l’heure et la durée de chaque écoute.</p></details>\n<details><summary>Où va mon fichier ?</summary><p>Vinylog lit le fichier uniquement sur votre appareil. Il n’est pas envoyé à un serveur.</p></details>\n</div>\n{GET}"
+    },
+    "apple-music-play-count": {
+      "title": "Comment voir le nombre d’écoutes sur Apple Music",
+      "description": "Voyez le nombre d’écoutes de vos titres et albums Apple Music préférés sur iPhone et iPad.",
+      "body": "<h1 class=\"article__title\">Comment voir le nombre d’écoutes sur Apple Music</h1>\n<p>Sur iPhone ou iPad, connectez Vinylog à Apple Music pour classer aussitôt les titres de votre bibliothèque par nombre d’écoutes. Pour voir les écoutes plus anciennes par date, importez le fichier d’activité fourni par Apple.</p>\n<h2>Connexion directe</h2>\n<ol>\n<li>Connectez Apple Music dans Vinylog.</li>\n<li>L’app lit le nombre d’écoutes des titres de votre bibliothèque et vos écoutes récentes.</li>\n</ol>\n<h2>Ajouter les écoutes plus anciennes</h2>\n<ol>\n<li>Sur <a href=\"https://privacy.apple.com/\">privacy.apple.com</a>, choisissez « Demander une copie de vos données ».</li>\n<li>Cochez seulement « Informations sur les services multimédias Apple ». Votre historique Apple Music s’y trouve, même s’il n’est pas mentionné.</li>\n<li>L’e-mail peut prendre jusqu’à une semaine environ. Le fichier est supprimé 14 jours après sa mise à disposition.</li>\n<li>Importez le ZIP dans Vinylog sans le décompresser.</li>\n</ol>\n<h2>Questions fréquentes</h2>\n<div class=\"faq\">\n<details><summary>Faut-il un abonnement Apple Music ?</summary><p>Pas pour les statistiques de votre fichier. Il en faut un pour écouter les titres en entier dans l’app.</p></details>\n<details><summary>Est-ce possible sur Android ?</summary><p>Sur téléphone Android, importez le fichier. La connexion directe n’existe que sur iPhone et iPad.</p></details>\n</div>\n{GET}"
+    }
+  }
 }

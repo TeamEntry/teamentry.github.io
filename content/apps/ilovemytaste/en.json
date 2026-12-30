@@ -1,34 +1,138 @@
 {
-  "name": "ILoveMyTaste",
-  "summary": "Your listening from every music app, as one picture of your taste.",
-  "platforms": "iPhone",
-  "headline": "Your taste,<br>on one page.",
+  "name": "Vinylog",
+  "store_name": "Vinylog: Topster, Music Stats",
+  "title": "Vinylog: Topster Maker, Music Stats and Recap App",
+  "aliases": [
+    "Vinylog",
+    "ILoveMyTaste"
+  ],
+  "summary": "Vinylog is a free iPhone, iPad and Android app that turns your Spotify and Apple Music history into a topster, music stats and a recap.",
+  "platforms": "iPhone, iPad, Android",
+  "headline": "Your albums,<br>on a shelf.",
   "features": [
     [
-      "Your top grid",
-      ""
+      "Album shelf",
+      "Your most played albums fill the shelf one by one. Pull one out and play it on a turntable like an LP."
     ],
     [
-      "Recap cards",
-      ""
+      "Topster",
+      "Pick a period and the grid fills with your most played albums. No history yet? Choose the albums yourself."
     ],
     [
-      "Stats that add up",
-      ""
+      "Music stats",
+      "See your listening time and your top songs, artists and albums for any period."
     ],
     [
-      "Any music app",
-      ""
+      "Recap",
+      "Swipe through cards that look back on your month, season or year."
+    ],
+    [
+      "Festival timetable",
+      "Add your festival photos and the app organizes them like a timetable."
     ],
     [
       "Widgets",
-      ""
-    ],
-    [
-      "Dark and quiet",
-      ""
+      "Keep this week’s most played song on your Home Screen or Lock Screen."
     ]
   ],
-  "support": "<h1 class=\"article__title\">ILoveMyTaste Support</h1>\n<p class=\"article__meta\">Getting started, FAQ and contact</p>\n{CONTACT}\n<h2>Getting started</h2>\n<ol>\n<li>Download ILoveMyTaste from the App Store when it launches.</li>\n<li>Bring in your listening history from the music apps you use. The app guides you through each one.</li>\n<li>Your top grid, stats and recap fill in as your history arrives.</li>\n</ol>\n<h2>Frequently asked questions</h2>\n<div class=\"faq\">\n<details><summary>Does it cost anything?</summary><p>No. ILoveMyTaste is free, with no subscription and no ads.</p></details>\n<details><summary>Some days look empty</summary><p>If your history has no plays for a day, ILoveMyTaste shows it as empty rather than guessing.</p></details>\n<details><summary>Do I need an account?</summary><p>No. There are no accounts. You bring in your listening history from files on your device.</p></details>\n<details><summary>Does it work offline?</summary><p>Mostly. Importing your history and building stats happen on your device. Album covers need internet, because they load from online music search services.</p></details>\n<details><summary>Which devices does it run on?</summary><p>iPhone. Home Screen widgets are included.</p></details>\n<details><summary>What does it collect?</summary><p>No name, email or contact details, and no song names from your history. It sends anonymous feature usage to Google Firebase. To show covers, it sends the names of songs on screen to music search services.</p></details>\n<details><summary>Where is my data stored?</summary><p>Only on your device. Your history is never sent to TeamEntry servers, and deleting the app removes it.</p></details>\n</div>",
-  "privacy": "<h1 class=\"article__title\">Privacy Policy</h1>\n<p class=\"article__meta\">Applies to ILoveMyTaste on iPhone and Android. Effective December 25, 2026.</p>\n<div class=\"callout\"><ul>\n<li>ILoveMyTaste does not collect personal data such as your name, email, or contact details.</li>\n<li>There are no accounts and no ads.</li>\n<li>Listening history you import stays on your device and is never sent to TeamEntry servers.</li>\n</ul></div>\n<h2>1. Information the app handles</h2>\n<p>When you choose a play history file from Spotify or Apple Music, the app reads it on your device and saves song, artist, and album names with play times and durations. Stats, topsters, and recaps are made from this history on your device.</p>\n<h2>2. Permissions</h2>\n<ul>\n<li><strong>Apple Music (optional, iPhone):</strong> only if you connect it in Settings, to read play counts of your library songs and add new plays.</li>\n<li><strong>Add to Photos (optional, iPhone):</strong> used only when you save an image or video. The app does not read your photos.</li>\n<li><strong>Android:</strong> the app does not ask for access to your photos. When you save an image or video, it is added to your gallery as a new file. The app reads only the photos and videos you pick to decorate with, on your device.</li>\n</ul>\n<h2>3. Album covers</h2>\n<p>To show album covers, the app sends the song, artist, and album names of songs on screen to outside music search services and loads cover images from them. Play counts and account details are not sent. Like any web request, these services can see your device's IP address.</p>\n<h2>4. Usage data and crash reports</h2>\n<p>To learn which features are used and where problems happen, the app uses Google Firebase Analytics. It sends feature usage (for example, how many plays were imported or which card was shared) along with device model, operating system version, app version, and an identifier set for each app install. It does not send listening history content such as song names, or search terms. There is no setting in the app to turn usage data on or off. If you already turned it off in an earlier version, the app still does not send it. Google processes this data under the <a href=\"https://policies.google.com/privacy?hl=en\">Google Privacy Policy</a>.</p>\n<p>If the app crashes, it sends a crash report to Google Firebase Crashlytics so we can fix the bug. A report contains where the error happened (stack trace), device model, operating system version, app version, and an identifier set for each app install. It never contains listening history content such as song names, or search terms. Crash reports are needed to fix the app, so they are sent even if you turned usage data off in an earlier version, and they are kept on Google's servers for up to 90 days.</p>\n<p>Neither usage data nor crash reports collect your advertising identifier (IDFA on iPhone, advertising ID on Android), and neither is used for advertising or to track you. The iPhone Home Screen widget does not include them. The Android widget runs as part of the app, so it can send a crash report if it crashes.</p>\n<h2>5. Retention and deletion</h2>\n<p>TeamEntry keeps no user data on its own servers. Deleting the app removes the history saved on your device.</p>\n<h2>6. Children's privacy</h2>\n<p>The app does not collect personal data such as names or contact details from anyone, including children.</p>\n<h2>7. Changes to this policy</h2>\n<p>If this policy changes, the new version is posted on this page with a new effective date.</p>\n<h2>8. Contact</h2>\n<p>For privacy questions, email <a href=\"mailto:{MAIL}\">{MAIL}</a>.</p>"
+  "support": "<h1 class=\"article__title\">Vinylog Support</h1>\n<p class=\"article__meta\">Getting started, FAQ and contact</p>\n{CONTACT}\n<h2>Getting started</h2>\n<ol>\n<li>Download Vinylog from the App Store or Google Play.</li>\n<li>Bring in your listening history from the music apps you use. The app guides you through each one.</li>\n<li>Your shelf, topster, stats and recap fill in as your history arrives.</li>\n</ol>\n<h2>Frequently asked questions</h2>\n<div class=\"faq\">\n<details><summary>What is Vinylog?</summary><p>An iPhone, iPad and Android app that turns your Spotify and Apple Music history into an album shelf, a topster, music stats and a recap.</p></details>\n<details><summary>What is a topster?</summary><p>An image that arranges the covers of your favorite or most played albums in a grid. Vinylog fills it from your history for the period you pick, or you can choose the albums yourself.</p></details>\n<details><summary>How do I add my Spotify history?</summary><p>Request your extended streaming history from Spotify, then import the file. It usually takes 1–3 weeks, up to 30 days. The app walks you through each step.</p></details>\n<details><summary>Does it work with Apple Music?</summary><p>Yes. Connect right in the app. To see older plays too, import the play activity file you get from Apple.</p></details>\n<details><summary>Does it cost anything?</summary><p>No. Vinylog is free, with no subscription and no ads.</p></details>\n<details><summary>Some days look empty</summary><p>If your history has no plays for a day, Vinylog shows it as empty rather than guessing.</p></details>\n<details><summary>Do I need an account?</summary><p>No. There are no accounts. You bring in your listening history from files on your device or by connecting Apple Music.</p></details>\n<details><summary>Does it work offline?</summary><p>Mostly. Importing your history and building stats happen on your device. Album covers need internet, because they load from online music search services.</p></details>\n<details><summary>Which devices does it run on?</summary><p>iPhone with iOS 26 or later, iPad with iPadOS 26 or later, and Android 10 or later. Lock Screen widgets and the direct Apple Music connection are on iPhone and iPad only.</p></details>\n<details><summary>What does it collect?</summary><p>No name, email or contact details, and no song names from your history. It sends anonymous feature usage to Google Firebase. To show covers, it sends the names of songs on screen to music search services.</p></details>\n<details><summary>Where is my data stored?</summary><p>Only on your device. Your history is never sent to TeamEntry servers, and deleting the app removes it.</p></details>\n</div>",
+  "privacy": "<h1 class=\"article__title\">Privacy Policy</h1>\n<p class=\"article__meta\">Applies to Vinylog on iPhone and Android. Effective December 25, 2026.</p>\n<div class=\"callout\"><ul>\n<li>Vinylog does not collect personal data such as your name, email, or contact details.</li>\n<li>There are no accounts and no ads.</li>\n<li>Listening history you import stays on your device and is never sent to TeamEntry servers.</li>\n</ul></div>\n<h2>1. Information the app handles</h2>\n<p>When you choose a play history file from Spotify or Apple Music, the app reads it on your device and saves song, artist, and album names with play times and durations. Stats, topsters, and recaps are made from this history on your device.</p>\n<h2>2. Permissions</h2>\n<ul>\n<li><strong>Apple Music (optional, iPhone):</strong> only if you connect it in Settings, to read play counts of your library songs and your recently played songs and add new plays. It is also used to play an album you choose.</li>\n<li><strong>Add to Photos (optional, iPhone):</strong> used only when you save an image or video. The app does not read your whole photo library. It reads only the photos and videos you pick, on your device, and for photos you add to a festival it also reads the time they were taken. Photos and videos you pick are not sent to TeamEntry servers.</li>\n<li><strong>Camera (optional, iPhone):</strong> used only when you photograph a festival wristband. The photo is stored on your device.</li>\n<li><strong>Android:</strong> the app does not ask for access to your photos. When you save an image or video, it is added to your gallery as a new file. The app reads only the photos and videos you pick to decorate with, on your device.</li>\n</ul>\n<h2>3. Album covers and previews</h2>\n<p>To show album covers, the app sends the song, artist, and album names of songs on screen to outside music search services and loads cover images from them. When you play a preview on iPhone, the app sends the same names and loads a 30-second clip. Play counts and account details are not sent. Like any web request, these services can see your device's IP address.</p>\n<h2>4. Usage data and crash reports</h2>\n<p>To learn which features are used and where problems happen, the app uses Google Firebase Analytics. It sends feature usage (for example, how many plays were imported or which card was shared) along with the music services your history came from, a range for how many plays you have, app language, whether paid features are in use, device model, operating system version, app version, and an identifier set for each app install. It does not send listening history content such as song names, or search terms. There is no setting in the app to turn usage data on or off. If you already turned it off in an earlier version, the app still does not send it. Google processes this data under the <a href=\"https://policies.google.com/privacy?hl=en\">Google Privacy Policy</a>.</p>\n<p>If the app crashes, it sends a crash report to Google Firebase Crashlytics so we can fix the bug. A report contains where the error happened (stack trace), device model, operating system version, app version, and an identifier set for each app install. It never contains listening history content such as song names, or search terms. Crash reports are needed to fix the app, so they are sent even if you turned usage data off in an earlier version, and they are kept on Google's servers for up to 90 days.</p>\n<p>Neither usage data nor crash reports collect your advertising identifier (IDFA on iPhone, advertising ID on Android), and neither is used for advertising or to track you. The iPhone Home Screen widget does not include them. The Android widget runs as part of the app, so it can send a crash report if it crashes.</p>\n<h2>5. Retention and deletion</h2>\n<p>TeamEntry keeps no user data on its own servers. Deleting the app removes the history saved on your device.</p>\n<h2>6. Children's privacy</h2>\n<p>The app does not collect personal data such as names or contact details from anyone, including children.</p>\n<h2>7. Changes to this policy</h2>\n<p>If this policy changes, the new version is posted on this page with a new effective date.</p>\n<h2>8. Contact</h2>\n<p>For privacy questions, email <a href=\"mailto:{MAIL}\">{MAIL}</a>.</p>",
+  "story": {
+    "get": "Get",
+    "cover_note": "Album covers belong to their respective owners.",
+    "model": "The turntable is adapted from {model} by Glowbox 3D ({license}).",
+    "hero": [
+      "See your taste<br>in music",
+      "Vinylog reads your Spotify and Apple Music history, maps your taste, and puts your most played albums on a shelf."
+    ],
+    "cabinet": "A wooden shelf filled with album covers and a turntable",
+    "lines": [
+      [
+        "Your year,<br>in a recap",
+        "Look back by month, season or year."
+      ],
+      [
+        "What you’re<br>really into",
+        "See the genres you play most, by share."
+      ],
+      [
+        "A title that<br>fits your taste",
+        "72% of the artists were new to you."
+      ],
+      [
+        "Who’s your<br>number one?",
+        "Tap a cover on the screen."
+      ],
+      [
+        [
+          "It’s<br>Daft Punk",
+          "Yes, it’s<br>Daft Punk"
+        ],
+        "629 plays this year."
+      ],
+      [
+        "84 days<br>in a row",
+        "Every dot is a day."
+      ],
+      [
+        "Share it your way",
+        "As a receipt, a ticket, a poster or a cassette."
+      ]
+    ],
+    "wall": [
+      "Your top albums<br>in one topster",
+      "Pick a period and the albums fall into order.<br>You can turn it into a video, too."
+    ],
+    "days": [
+      "Every day you listen,<br>the albums stack up",
+      "The more you play, the taller the day. 2026 added up to 410 hours."
+    ],
+    "rest": [
+      [
+        "Taste",
+        "A title based on the artists and genres you play most."
+      ],
+      [
+        "Stats",
+        "How long you listened, and who came first."
+      ],
+      [
+        "Turntable",
+        "Take an album off the shelf and play it like an LP."
+      ],
+      [
+        "Games",
+        "The albums you’ve played become the puzzle."
+      ]
+    ],
+    "last": [
+      "Which album<br>goes on your shelf first?",
+      "No history? Just pick a few artists you like."
+    ],
+    "need": "iPhone and iPad: iOS 26 or later. Android: 10 or later",
+    "pad": [
+      "A wider shelf<br>on iPad",
+      "More albums at once, upright or sideways."
+    ]
+  },
+  "guides_title": "Guides",
+  "guides": {
+    "topster": {
+      "title": "How to make a topster",
+      "description": "Make a topster from your most played albums, or choose the albums yourself. No listening history needed.",
+      "body": "<h1 class=\"article__title\">How to make a topster</h1>\n<p>A topster is an image that arranges album covers in a grid. In Vinylog, pick a period and it fills with your most played albums. With no history, choose the albums yourself.</p>\n<h2>From your listening history</h2>\n<ol>\n<li>Import your Spotify or Apple Music history into Vinylog.</li>\n<li>In the topster, pick this week, the last 4 weeks, this month, this year or all time. You can also set your own dates.</li>\n<li>Pick a grid size. Your most played albums go in first.</li>\n<li>Save or share it as a picture, or turn it into a video.</li>\n</ol>\n<h2>Without any history</h2>\n<ol>\n<li>Tap “Make one with albums you love.”</li>\n<li>Search by album or artist and choose. If an album is missing, use your own photo as the cover.</li>\n<li>Tap “Make topster.”</li>\n</ol>\n<h2>Frequently asked questions</h2>\n<div class=\"faq\">\n<details><summary>Is it free?</summary><p>Yes. You can make a topster for free, without an account.</p></details>\n<details><summary>How many albums fit?</summary><p>Pick a size such as 3x3 or 5x5, or set the columns and rows yourself.</p></details>\n<details><summary>Does it work on iPad?</summary><p>Yes. You can make one on iPhone, iPad and Android phones.</p></details>\n</div>\n{GET}",
+      "image": "topster.jpg",
+      "alt": "A 5x5 topster made with Vinylog"
+    },
+    "spotify-history": {
+      "title": "How to get your full Spotify listening history",
+      "description": "Request your extended streaming history from Spotify, then see play counts for every song and album.",
+      "body": "<h1 class=\"article__title\">How to get your full Spotify listening history</h1>\n<p>Request “Extended streaming history” on your Spotify account’s privacy page to get a file of everything you have played. It usually takes 1–3 weeks, up to 30 days.</p>\n<h2>Request the file</h2>\n<ol>\n<li>Open the privacy page of your <a href=\"https://www.spotify.com/account/privacy/\">Spotify</a> account.</li>\n<li>Select only “Extended streaming history” and request it. “Account data” covers only the past year.</li>\n<li>Confirm in the email and pass the human check. Spotify starts preparing the file only after this. The link expires in 14 days.</li>\n<li>When the email says the file is ready, download the ZIP. No need to unzip it.</li>\n</ol>\n<h2>See your history</h2>\n<ol>\n<li>In Vinylog, tap “Import history” and choose the ZIP.</li>\n<li>You get your listening time, top songs and albums, and play counts for any period.</li>\n</ol>\n<h2>Frequently asked questions</h2>\n<div class=\"faq\">\n<details><summary>The confirmation email never came</summary><p>Check your spam folder. If it isn’t there, resend the email from the Spotify page.</p></details>\n<details><summary>What is in the file?</summary><p>The song, artist, album, time and length of each play.</p></details>\n<details><summary>Where does my file go?</summary><p>Vinylog reads the file on your device only. It is not sent to a server.</p></details>\n</div>\n{GET}"
+    },
+    "apple-music-play-count": {
+      "title": "How to see your Apple Music play counts",
+      "description": "See play counts for your most played Apple Music songs and albums on iPhone and iPad.",
+      "body": "<h1 class=\"article__title\">How to see your Apple Music play counts</h1>\n<p>On iPhone or iPad, connect Vinylog to Apple Music and it ranks your library by play count right away. For older plays by date, import the play activity file you get from Apple.</p>\n<h2>Connect directly</h2>\n<ol>\n<li>Connect Apple Music in Vinylog.</li>\n<li>It reads the play counts of songs in your library and the songs you played recently.</li>\n</ol>\n<h2>Add older plays</h2>\n<ol>\n<li>Go to <a href=\"https://privacy.apple.com/\">privacy.apple.com</a> and choose “Request a copy of your data.”</li>\n<li>Select only “Apple Media Services information.” Your Apple Music history is in it, even though it isn’t listed.</li>\n<li>The email can take up to about a week. The file is removed 14 days after it is ready.</li>\n<li>Import the ZIP into Vinylog without unzipping it.</li>\n</ol>\n<h2>Frequently asked questions</h2>\n<div class=\"faq\">\n<details><summary>Do I need an Apple Music subscription?</summary><p>Not for stats from your file. You need one to play full songs in the app.</p></details>\n<details><summary>Does it work on Android?</summary><p>On Android phones, import the file. The direct connection is on iPhone and iPad only.</p></details>\n</div>\n{GET}"
+    }
+  }
 }

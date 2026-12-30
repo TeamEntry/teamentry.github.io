@@ -1,34 +1,136 @@
 {
-  "name": "ILoveMyTaste",
-  "summary": "汇集所有音乐应用的收听记录，呈现你的音乐品味。",
-  "platforms": "iPhone",
-  "headline": "你的品味，<br>一页呈现。",
+  "name": "Vinylog",
+  "title": "Vinylog：Topster、音乐统计与回顾应用",
+  "aliases": [
+    "ILoveMyTaste"
+  ],
+  "summary": "Vinylog 是一款免费的 iPhone、iPad 和 Android 应用，用你的 Spotify 和 Apple Music 收听记录生成 Topster、音乐统计和回顾。",
+  "platforms": "iPhone, iPad, Android",
+  "headline": "听过的专辑，<br>摆上唱片架。",
   "features": [
     [
-      "你的热门网格",
-      ""
+      "唱片架",
+      "听得最多的专辑会一格一格填满。取出一张放上唱盘，像黑胶一样播放。"
     ],
     [
-      "回顾卡片",
-      ""
+      "Topster",
+      "选好时间段，就用听得最多的专辑填满网格。没有记录也可以自己挑专辑制作。"
     ],
     [
-      "数据会累积",
-      ""
+      "音乐统计",
+      "按时间段查看收听时长，以及最常听的歌曲、歌手和专辑。"
     ],
     [
-      "任何音乐应用",
-      ""
+      "回顾",
+      "滑动卡片，回顾你的一个月、一季或一年。"
+    ],
+    [
+      "音乐节时间表",
+      "添加在音乐节拍的照片，就会像时间表一样整理好。"
     ],
     [
       "小组件",
-      ""
-    ],
-    [
-      "深色而安静",
-      ""
+      "在主屏幕和锁定屏幕上查看本周听得最多的歌曲。"
     ]
   ],
-  "support": "<h1 class=\"article__title\">ILoveMyTaste 支持</h1>\n<p class=\"article__meta\">入门、常见问题与联系方式</p>\n{CONTACT}\n<h2>入门</h2>\n<ol>\n<li>ILoveMyTaste 上线后，从 App Store 下载。</li>\n<li>从你使用的音乐应用导入收听记录，应用会逐一引导你完成。</li>\n<li>随着记录导入，你的热门网格、统计数据和回顾会逐渐丰富起来。</li>\n</ol>\n<h2>常见问题</h2>\n<div class=\"faq\">\n<details><summary>要花钱吗？</summary><p>不用。ILoveMyTaste 免费，没有订阅，也没有广告。</p></details>\n<details><summary>有些日子显示为空</summary><p>如果你的记录中某天没有播放，ILoveMyTaste 会如实显示为空，而不是去猜测。</p></details>\n<details><summary>需要注册账户吗？</summary><p>不需要。没有账户。收听记录从设备上的文件导入。</p></details>\n<details><summary>没有网络也能用吗？</summary><p>大部分可以。导入记录和生成统计都在设备上完成。专辑封面需要从在线音乐搜索服务加载，因此需要网络。</p></details>\n<details><summary>可以在哪些设备上使用？</summary><p>iPhone。也提供主屏幕小组件。</p></details>\n<details><summary>会收集哪些信息？</summary><p>不收集姓名、邮箱、联系方式，也不收集记录中的歌曲名。会向 Google Firebase 发送匿名的功能使用统计。为了显示封面，会把屏幕上歌曲的名称发送给音乐搜索服务。</p></details>\n<details><summary>我的数据存在哪里？</summary><p>只保存在你的设备上。记录不会发送到 TeamEntry 服务器，删除应用后会一并删除。</p></details>\n</div>",
-  "privacy": "<h1 class=\"article__title\">隐私政策</h1>\n<p class=\"article__meta\">适用于 iPhone 和 Android 上的 ILoveMyTaste。生效日期：2026年12月25日。</p>\n<div class=\"callout\"><ul>\n<li>ILoveMyTaste 不会收集你的姓名、电子邮件、联系方式等个人数据。</li>\n<li>没有账户，也没有广告。</li>\n<li>你导入的收听记录只保存在你的设备上，不会发送到 TeamEntry 的服务器。</li>\n</ul></div>\n<h2>1. 应用处理的信息</h2>\n<p>当你选择来自 Spotify 或 Apple Music 的播放记录文件时，应用会在设备上读取该文件，并保存歌曲、艺人、专辑名称以及播放时间和时长。统计、Topster 和回顾都在设备上根据这些记录生成。</p>\n<h2>2. 权限</h2>\n<ul>\n<li><strong>Apple Music（可选，iPhone）：</strong>仅在你于设置中连接后使用，用于读取资料库歌曲的播放次数并添加新的播放记录。</li>\n<li><strong>添加到照片（可选，iPhone）：</strong>仅在你保存图片或视频时使用。应用不会读取你的照片。</li>\n<li><strong>Android：</strong>应用不会请求访问照片的权限。保存图片或视频时，会将其作为新文件添加到相册。应用只会在设备上读取你为装饰而亲自选择的照片和视频。</li>\n</ul>\n<h2>3. 专辑封面</h2>\n<p>为了显示专辑封面，应用会把屏幕上歌曲的歌曲、艺人和专辑名称发送给外部音乐搜索服务，并从中加载封面图片。不会发送播放次数或账户信息。与普通网页请求一样，这些服务可以看到你设备的 IP 地址。</p>\n<h2>4. 使用数据与崩溃报告</h2>\n<p>为了了解哪些功能被使用以及哪里出现问题，应用使用 Google Firebase Analytics。它会发送功能使用情况（例如导入的播放次数、分享的卡片类型），以及设备型号、操作系统版本、应用版本和每次安装生成的标识符。不会发送歌曲名称等收听记录内容或搜索词。应用内没有开启或关闭使用数据的设置。如果你已在之前的版本中关闭，应用仍不会发送。Google 会依据 <a href=\"https://policies.google.com/privacy?hl=zh-CN\">Google 隐私权政策</a>处理这些数据。</p>\n<p>如果应用异常退出，它会向 Google Firebase Crashlytics 发送崩溃报告，以便我们修复问题。报告包含出错位置（堆栈）、设备型号、操作系统版本、应用版本和每次安装生成的标识符，不包含歌曲名称等收听记录内容或搜索词。崩溃报告是修复应用所必需的，因此即使你在之前的版本中关闭了使用数据也会发送，并在 Google 服务器上最多保存 90 天。</p>\n<p>使用数据和崩溃报告都不会收集广告标识符（iPhone 的 IDFA、Android 的广告 ID），也不会用于广告或追踪你。iPhone 主屏幕小组件不包含这些功能。Android 小组件作为应用的一部分运行，异常退出时可能会发送崩溃报告。</p>\n<h2>5. 保留与删除</h2>\n<p>TeamEntry 不在自己的服务器上保存任何用户数据。删除应用后，保存在设备上的记录也会一并删除。</p>\n<h2>6. 儿童隐私</h2>\n<p>本应用不会收集任何人（包括儿童）的姓名、联系方式等个人数据。</p>\n<h2>7. 政策变更</h2>\n<p>如本政策有变更，新版本将连同新的生效日期发布在本页面。</p>\n<h2>8. 联系我们</h2>\n<p>如有隐私相关问题，请发送邮件至 <a href=\"mailto:{MAIL}\">{MAIL}</a>。</p>"
+  "support": "<h1 class=\"article__title\">Vinylog 支持</h1>\n<p class=\"article__meta\">入门、常见问题与联系方式</p>\n{CONTACT}\n<h2>入门</h2>\n<ol>\n<li>从 App Store 或 Google Play 下载 Vinylog。</li>\n<li>从你使用的音乐应用导入收听记录，应用会逐一引导你完成。</li>\n<li>随着记录导入，你的唱片架、Topster、统计数据和回顾会逐渐丰富起来。</li>\n</ol>\n<h2>常见问题</h2>\n<div class=\"faq\">\n<details><summary>Vinylog 是什么应用？</summary><p>一款 iPhone、iPad 和 Android 应用，用你的 Spotify 和 Apple Music 收听记录生成唱片架、Topster、音乐统计和回顾。</p></details>\n<details><summary>Topster 是什么？</summary><p>把喜欢或常听的专辑封面排成网格的图片。选好时间段就会用你的记录填满，也可以自己挑专辑。</p></details>\n<details><summary>怎样添加 Spotify 记录？</summary><p>向 Spotify 申请完整的流媒体播放记录，收到文件后导入应用。通常需要 1–3 周，最长 30 天。应用会一步步引导你。</p></details>\n<details><summary>支持 Apple Music 吗？</summary><p>支持。可直接在应用中连接。想看更早的记录，可导入从 Apple 获取的播放活动文件。</p></details>\n<details><summary>要花钱吗？</summary><p>不用。Vinylog 免费，没有订阅，也没有广告。</p></details>\n<details><summary>有些日子显示为空</summary><p>如果你的记录中某天没有播放，Vinylog 会如实显示为空，而不是去猜测。</p></details>\n<details><summary>需要注册账户吗？</summary><p>不需要。没有账户。收听记录可从设备上的文件导入，也可连接 Apple Music。</p></details>\n<details><summary>没有网络也能用吗？</summary><p>大部分可以。导入记录和生成统计都在设备上完成。专辑封面需要从在线音乐搜索服务加载，因此需要网络。</p></details>\n<details><summary>可以在哪些设备上使用？</summary><p>iOS 26 或更高版本的 iPhone，以及 iPadOS 26 或更高版本的 iPad，还有 Android 10 或更高版本。锁定屏幕小组件和直接连接 Apple Music 仅限 iPhone 和 iPad。</p></details>\n<details><summary>会收集哪些信息？</summary><p>不收集姓名、邮箱、联系方式，也不收集记录中的歌曲名。会向 Google Firebase 发送匿名的功能使用统计。为了显示封面，会把屏幕上歌曲的名称发送给音乐搜索服务。</p></details>\n<details><summary>我的数据存在哪里？</summary><p>只保存在你的设备上。记录不会发送到 TeamEntry 服务器，删除应用后会一并删除。</p></details>\n</div>",
+  "privacy": "<h1 class=\"article__title\">隐私政策</h1>\n<p class=\"article__meta\">适用于 iPhone 和 Android 上的 Vinylog。生效日期：2026年12月25日。</p>\n<div class=\"callout\"><ul>\n<li>Vinylog 不会收集你的姓名、电子邮件、联系方式等个人数据。</li>\n<li>没有账户，也没有广告。</li>\n<li>你导入的收听记录只保存在你的设备上，不会发送到 TeamEntry 的服务器。</li>\n</ul></div>\n<h2>1. 应用处理的信息</h2>\n<p>当你选择来自 Spotify 或 Apple Music 的播放记录文件时，应用会在设备上读取该文件，并保存歌曲、艺人、专辑名称以及播放时间和时长。统计、Topster 和回顾都在设备上根据这些记录生成。</p>\n<h2>2. 权限</h2>\n<ul>\n<li><strong>Apple Music（可选，iPhone）：</strong>仅在你于设置中连接后使用，用于读取资料库歌曲的播放次数和最近播放的歌曲，并添加新的播放记录。播放你选择的专辑时也会使用。</li>\n<li><strong>添加到照片（可选，iPhone）：</strong>仅在你保存图片或视频时使用。应用不会读取你的整个照片图库，只会在设备上读取你亲自选择的照片和视频；对于添加到音乐节的照片，还会读取拍摄时间。你选择的照片和视频不会发送到 TeamEntry 的服务器。</li>\n<li><strong>相机（可选，iPhone）：</strong>仅在你拍摄音乐节手环时使用。拍摄的照片保存在你的设备上。</li>\n<li><strong>Android：</strong>应用不会请求访问照片的权限。保存图片或视频时，会将其作为新文件添加到相册。应用只会在设备上读取你为装饰而亲自选择的照片和视频。</li>\n</ul>\n<h2>3. 专辑封面与试听</h2>\n<p>为了显示专辑封面，应用会把屏幕上歌曲的歌曲、艺人和专辑名称发送给外部音乐搜索服务，并从中加载封面图片。在 iPhone 上试听时，也会发送同样的名称并加载 30 秒音频。不会发送播放次数或账户信息。与普通网页请求一样，这些服务可以看到你设备的 IP 地址。</p>\n<h2>4. 使用数据与崩溃报告</h2>\n<p>为了了解哪些功能被使用以及哪里出现问题，应用使用 Google Firebase Analytics。它会发送功能使用情况（例如导入的播放次数、分享的卡片类型），以及记录来自哪些音乐服务、播放次数所在的范围、应用语言、是否使用付费功能、设备型号、操作系统版本、应用版本和每次安装生成的标识符。不会发送歌曲名称等收听记录内容或搜索词。应用内没有开启或关闭使用数据的设置。如果你已在之前的版本中关闭，应用仍不会发送。Google 会依据 <a href=\"https://policies.google.com/privacy?hl=zh-CN\">Google 隐私权政策</a>处理这些数据。</p>\n<p>如果应用异常退出，它会向 Google Firebase Crashlytics 发送崩溃报告，以便我们修复问题。报告包含出错位置（堆栈）、设备型号、操作系统版本、应用版本和每次安装生成的标识符，不包含歌曲名称等收听记录内容或搜索词。崩溃报告是修复应用所必需的，因此即使你在之前的版本中关闭了使用数据也会发送，并在 Google 服务器上最多保存 90 天。</p>\n<p>使用数据和崩溃报告都不会收集广告标识符（iPhone 的 IDFA、Android 的广告 ID），也不会用于广告或追踪你。iPhone 主屏幕小组件不包含这些功能。Android 小组件作为应用的一部分运行，异常退出时可能会发送崩溃报告。</p>\n<h2>5. 保留与删除</h2>\n<p>TeamEntry 不在自己的服务器上保存任何用户数据。删除应用后，保存在设备上的记录也会一并删除。</p>\n<h2>6. 儿童隐私</h2>\n<p>本应用不会收集任何人（包括儿童）的姓名、联系方式等个人数据。</p>\n<h2>7. 政策变更</h2>\n<p>如本政策有变更，新版本将连同新的生效日期发布在本页面。</p>\n<h2>8. 联系我们</h2>\n<p>如有隐私相关问题，请发送邮件至 <a href=\"mailto:{MAIL}\">{MAIL}</a>。</p>",
+  "story": {
+    "get": "获取",
+    "cover_note": "专辑封面的权利归各自权利人所有。",
+    "model": "唱机模型改编自 Glowbox 3D 的 {model}（{license}）。",
+    "hero": [
+      "你的音乐品味<br>一目了然",
+      "根据 Spotify 和 Apple Music 的收听记录分析你的品味，并把最常听的专辑摆上唱片架。"
+    ],
+    "cabinet": "摆满专辑和唱机的木质唱片架",
+    "lines": [
+      [
+        "一整年<br>变成一份回顾",
+        "可以按月、季节或年份回顾。"
+      ],
+      [
+        "你到底<br>爱听什么",
+        "按比例查看最常听的曲风。"
+      ],
+      [
+        "还有适合你<br>品味的称号",
+        "听过的歌手里 72% 是第一次遇见。"
+      ],
+      [
+        "第一名<br>会是谁？",
+        "点一下屏幕里的封面。"
+      ],
+      [
+        [
+          "答案是<br>Daft Punk",
+          "答对了，<br>Daft Punk"
+        ],
+        "今年听了 629 次。"
+      ],
+      [
+        "连续 84 天<br>每天都在听",
+        "一个点就是一天。"
+      ],
+      [
+        "用喜欢的样子分享",
+        "可以做成小票、门票、海报或磁带。"
+      ]
+    ],
+    "wall": [
+      "最常听的专辑<br>拼成一张 Topster",
+      "所选时间段的专辑会按顺序排好。<br>也可以做成视频。"
+    ],
+    "days": [
+      "每听一天<br>专辑就叠高一层",
+      "听得越多，那天就越高。2026 年一共听了 410 小时。"
+    ],
+    "rest": [
+      [
+        "品味",
+        "根据常听的歌手和曲风给你一个称号。"
+      ],
+      [
+        "统计",
+        "看看听了多久，谁是第一名。"
+      ],
+      [
+        "唱机播放",
+        "从架子上取出专辑，放上唱盘。"
+      ],
+      [
+        "游戏",
+        "你听过的专辑会变成题目。"
+      ]
+    ],
+    "last": [
+      "第一格<br>会放哪张专辑？",
+      "没有收听记录，选几位喜欢的歌手也可以。"
+    ],
+    "need": "iPhone 和 iPad 需要 iOS 26 或更高版本，Android 需要 10 或更高版本",
+    "pad": [
+      "在 iPad 上<br>唱片架更宽",
+      "一次能看到更多专辑，横屏也能用。"
+    ]
+  },
+  "guides_title": "指南",
+  "guides": {
+    "topster": {
+      "title": "如何制作 Topster",
+      "description": "用最常听的专辑或自己喜欢的专辑制作 Topster，没有收听记录也可以。",
+      "body": "<h1 class=\"article__title\">如何制作 Topster</h1>\n<p>Topster 是把专辑封面排成网格的图片。在 Vinylog 中选择一段时间，网格就会填满你最常听的专辑。没有记录时，可以自己挑选专辑。</p>\n<h2>用收听记录制作</h2>\n<ol>\n<li>把 Spotify 或 Apple Music 记录导入 Vinylog。</li>\n<li>在 Topster 中选择本周、最近 4 周、本月、今年或全部时间，也可以自己设定日期。</li>\n<li>选择网格大小，最常听的专辑会排在前面。</li>\n<li>保存或分享图片，也可以做成视频。</li>\n</ol>\n<h2>没有记录也能制作</h2>\n<ol>\n<li>轻点“用喜欢的专辑制作”。</li>\n<li>按专辑或歌手名称搜索并选择。找不到时，可以用自己的照片当封面。</li>\n<li>轻点“制作 Topster”。</li>\n</ol>\n<h2>常见问题</h2>\n<div class=\"faq\">\n<details><summary>制作 Topster 免费吗？</summary><p>免费，也不需要注册账户。</p></details>\n<details><summary>最多能放多少张专辑？</summary><p>可以选择 3x3、5x5 等大小，也可以自己设定行数和列数。</p></details>\n<details><summary>iPad 上能用吗？</summary><p>可以。iPhone、iPad 和 Android 手机都能制作。</p></details>\n</div>\n{GET}",
+      "image": "topster.jpg",
+      "alt": "用 Vinylog 制作的 5x5 Topster"
+    },
+    "spotify-history": {
+      "title": "如何获取完整的 Spotify 收听记录",
+      "description": "向 Spotify 申请扩展流媒体播放记录，查看每首歌和每张专辑的播放次数。",
+      "body": "<h1 class=\"article__title\">如何获取完整的 Spotify 收听记录</h1>\n<p>在 Spotify 账户的隐私页面申请“扩展流媒体播放记录”，就能收到包含全部收听记录的文件。通常需要 1–3 周，最长 30 天。</p>\n<h2>申请步骤</h2>\n<ol>\n<li>打开 <a href=\"https://www.spotify.com/account/privacy/\">Spotify</a> 账户的隐私页面。</li>\n<li>只勾选“扩展流媒体播放记录”并提交申请。“账户数据”只包含最近一年的记录。</li>\n<li>在邮件中确认，并通过人机验证。完成后 Spotify 才会开始准备文件。链接 14 天后失效。</li>\n<li>收到文件已准备好的邮件后，下载 ZIP。无需解压。</li>\n</ol>\n<h2>查看记录</h2>\n<ol>\n<li>在 Vinylog 中轻点“导入记录”，选择收到的 ZIP。</li>\n<li>可以按时间段查看收听时长、最常听的歌曲和专辑，以及播放次数。</li>\n</ol>\n<h2>常见问题</h2>\n<div class=\"faq\">\n<details><summary>没有收到确认邮件</summary><p>请查看垃圾邮件。如果仍然没有，请在 Spotify 页面重新发送邮件。</p></details>\n<details><summary>文件里有什么？</summary><p>每次播放的歌曲、歌手、专辑、播放时间和时长。</p></details>\n<details><summary>文件会发送到哪里？</summary><p>Vinylog 只在设备上读取文件，不会发送到服务器。</p></details>\n</div>\n{GET}"
+    },
+    "apple-music-play-count": {
+      "title": "如何查看 Apple Music 播放次数",
+      "description": "在 iPhone 和 iPad 上查看 Apple Music 中最常听的歌曲和专辑的播放次数。",
+      "body": "<h1 class=\"article__title\">如何查看 Apple Music 播放次数</h1>\n<p>在 iPhone 或 iPad 上把 Vinylog 连接到 Apple Music，就能立即按资料库歌曲的播放次数查看排行。想按日期查看更早的记录，可以导入从 Apple 获取的播放活动文件。</p>\n<h2>直接连接</h2>\n<ol>\n<li>在 Vinylog 中连接 Apple Music。</li>\n<li>App 会读取资料库歌曲的播放次数和最近播放的歌曲。</li>\n</ol>\n<h2>加入更早的记录</h2>\n<ol>\n<li>前往 <a href=\"https://privacy.apple.com/\">privacy.apple.com</a>，选择“请求获取你的数据副本”。</li>\n<li>只勾选“Apple 媒体服务信息”。虽然说明里没写，Apple Music 记录就在其中。</li>\n<li>邮件最长约需一周。文件准备好 14 天后会被删除。</li>\n<li>无需解压，直接把 ZIP 导入 Vinylog。</li>\n</ol>\n<h2>常见问题</h2>\n<div class=\"faq\">\n<details><summary>需要订阅 Apple Music 吗？</summary><p>查看文件中的统计不需要订阅。在 App 中播放完整歌曲需要订阅。</p></details>\n<details><summary>Android 上能用吗？</summary><p>在 Android 手机上可以导入文件。直接连接只支持 iPhone 和 iPad。</p></details>\n</div>\n{GET}"
+    }
+  }
 }

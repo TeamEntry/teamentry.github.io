@@ -1,5 +1,6 @@
 {
   "order": 5,
-  "soon": true,
+  "appstore": "https://apps.apple.com/app/id6842926287",
+  "play": "https://play.google.com/store/apps/details?id=io.github.teamentry.musicstatics",
   "category": "MultimediaApplication"
 }
