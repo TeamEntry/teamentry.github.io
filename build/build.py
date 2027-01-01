@@ -358,6 +358,8 @@ def app_page(c, lang, i, a):
                  if w else "")
     roman = ["i", "ii", "iii", "iv", "v", "vi", "vii", "viii"]
     specs = "".join(f'<li><span class="math">{roman[k]}.</span>{ft}{f"<p>{fb}</p>" if fb else ""}</li>' for k, (ft, fb) in enumerate(t["features"]))
+    links = "".join(f'<li><a href="{k}/">{g["title"]}</a></li>' for k, g in t.get("guides", {}).items())
+    guides = f'<section class="doc"><div class="wrap narrow prose"><h2>{t["guides_title"]}</h2><ul>{links}</ul></div></section>' if links else ""
     body = f"""<section class="app-hero"><div class="wrap">
   <img class="icon" src="{up}{icon(a['slug'])}" alt="">
   <p class="name"><span class="math">a<sub>{i}</sub></span> &nbsp; {t['name']} &nbsp; <span class="math">p = 0</span></p>
@@ -371,7 +373,7 @@ def app_page(c, lang, i, a):
 <section class="block"><div class="wrap">
   <ol class="specs">{specs}</ol>
 </div></section>
-{wide_html}"""
+{wide_html}{guides}"""
     return page(c, lang, f"apps/{a['slug']}/", f"{t.get('title') or store_name(t)} | TeamEntry", body, a["slug"], "overview")
 
 
@@ -386,7 +388,11 @@ def guide_page(c, lang, a, slug):
     """검색하는 질문 하나에 답하는 안내 페이지입니다. 글은 앱 텍스트의 guides에 있습니다."""
     t, ui, up = c["apps"][a["slug"]], c["ui"], "../../../../"
     g = t["guides"][slug]
-    get = (f'<p><a class="button" href="{a["appstore"]}">{ui["app_store"]}</a> <a class="button" href="{a["play"]}">{ui["google_play"]}</a></p>\n'
+    if a.get("soon"):
+        buttons = f'<span class="btn soon">{ui["soon"]}</span>'
+    else:
+        buttons = " ".join(f'<a class="button" href="{a[k]}">{ui[label]}</a>' for k, label in (("appstore", "app_store"), ("play", "google_play")) if a.get(k))
+    get = (f'<p>{buttons}</p>\n'
            f'<h2>{t["guides_title"]}</h2>\n<ul>'
            + "".join(f'<li><a href="{up}{LANGS[lang]}/apps/{a["slug"]}/{k}/">{x["title"]}</a></li>' for k, x in t["guides"].items() if k != slug) + "</ul>")
     text = g["body"].replace("{GET}", get)
