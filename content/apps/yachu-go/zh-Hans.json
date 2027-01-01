@@ -1,0 +1,35 @@
+{
+  "name": "Yachu Go",
+  "store_name": "Yacht Dice: Yachu Go",
+  "summary": "由海浪掷出的快艇骰子，可以一个人玩，也可以最多四人共用一台设备玩。",
+  "platforms": "iPhone、iPad",
+  "headline": "海浪掷出的<br>骰子",
+  "features": [
+    [
+      "随海浪而来、碰撞后停下的3D骰子",
+      ""
+    ],
+    [
+      "单人、对战对手，或二到四人共用一台设备",
+      ""
+    ],
+    [
+      "每日骰子，所有人掷出相同的点数",
+      ""
+    ],
+    [
+      "显示每一格得分的计分表",
+      ""
+    ],
+    [
+      "无需联网即可玩",
+      ""
+    ]
+  ],
+  "support": "<h1 class=\"article__title\">Yachu Go 支持</h1>\n<p class=\"article__meta\">开始使用、体力与购买、常见问题、联系我们</p>\n{CONTACT}\n<h2>开始使用</h2>\n<ol>\n<li>在首页选择玩法。</li>\n<li>掷出五颗骰子，点按要保留的，其余最多再掷两次。</li>\n<li>在计分表中选择一格记分。填满十二格，一局结束。</li>\n</ol>\n<h2>常见问题</h2>\n<div class=\"faq\">\n<details><summary>没有网络也能玩吗？</summary><p>可以。游戏全部在设备上运行。只有看广告和购买时才需要联网。</p></details>\n<details><summary>体力是什么？</summary><p>在单人模式和对手对战中开始新的一局会消耗1点。体力每30分钟恢复1点，最多3点，也可以看广告恢复1点。同屏对战、每日骰子和继续未完成的对局不消耗体力。</p></details>\n<details><summary>Pro 和 Max 有什么区别？</summary><p>两者都开放全部主题，并去除两局之间的广告。Pro 的体力恢复速度为2倍，最多6点。Max 的体力无限。两者都有按月订阅和永久版。</p></details>\n<details><summary>购买后骰子会更有利吗？</summary><p>不会。广告和购买都不影响骰子。</p></details>\n<details><summary>如何取消订阅？</summary><p>在 iPhone 的“设置”中轻点你的姓名，再打开“订阅”，选择 Yachu Go 并取消。在续订前至少24小时取消，就不会产生下一次费用。</p></details>\n<details><summary>已经购买永久版，但订阅还在</summary><p>购买永久版不会自动取消订阅，请在订阅设置中单独取消。</p></details>\n<details><summary>换了设备后看不到已购项目</summary><p>使用同一个 Apple 账户登录，然后在应用的设置中轻点“恢复购买”。</p></details>\n<details><summary>可以把记录转移到新设备吗？</summary><p>在应用的设置中将记录导出为文件，再在新设备上打开该文件。</p></details>\n<details><summary>可以退款吗？</summary><p>退款由 Apple 处理，请在 <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a> 申请。</p></details>\n</div>",
+  "privacy": "<h1 class=\"article__title\">隐私政策</h1>\n<p class=\"article__meta\">适用于 Yachu Go。生效日期：2027年1月1日。</p>\n<div class=\"callout\"><ul>\n<li>我们不询问你的姓名、电子邮件或电话号码，也没有账户。</li>\n<li>游戏记录和设置只保存在这台设备上。</li>\n<li>应用中没有使用统计工具。</li>\n<li>在 iPhone、iPad 和 Android 上会显示 Google 的广告，Google 会为此接收信息。即使不允许跟踪，游戏玩法也完全相同。</li>\n</ul></div>\n<h2>1. 保存在设备上的信息</h2>\n<p>游戏记录、未完成的对局、体力、设置以及已购商品的名称保存在设备上。TeamEntry 无法看到这些信息。如果开启了设备备份，这些信息可能包含在 Apple 或 Google 的备份中。</p>\n<p>将记录转移到其他设备时，由你自己生成文件并发送到所选的位置。该文件同样不会发送给 TeamEntry。</p>\n<h2>2. 广告</h2>\n<p>应用显示 Google AdMob 的广告。为了展示广告、衡量效果和防止欺诈，Google 会接收 IP 地址和据此推测的大致地区、你看到和点按的广告、你与应用的互动、设备和应用信息、设备或应用的标识符，以及错误和性能信息。</p>\n<p>如果你使用的方案不需要广告，应用不会请求广告。</p>\n<h2>3. 跟踪与个性化广告</h2>\n<p>在 iPhone 和 iPad 上，应用会在首次显示广告前询问是否允许跟踪。如果允许，可能会使用设备的广告 ID 显示符合你兴趣的广告。如果不允许，则不使用广告 ID，并请求非个性化广告。广告次数和奖励相同。你可以在设备“设置”的“隐私与安全性”中的“跟踪”里更改选择。</p>\n<p>在 Android 上，可能会使用设备的广告 ID。你可以在设备的设置中重置或删除它。</p>\n<p>在欧洲等需要征得同意的地区，应用会先征求你对广告的同意。之后可以在应用设置的“广告隐私设置”中更改选择。详情请参阅<a href=\"https://policies.google.com/technologies/partner-sites?hl=zh-CN\">Google 如何使用来自采用其服务的网站或应用的信息</a>。</p>\n<h2>4. 购买与订阅</h2>\n<p>付款和续订由你获取应用的 App Store 或 Google Play 处理。TeamEntry 不会收到卡号等付款信息。应用在设备上保存已购商品的名称，并向商店确认其是否有效。</p>\n<h2>5. 接收信息的公司</h2>\n<p>广告信息由 Google 接收，并按照 <a href=\"https://policies.google.com/privacy?hl=zh-CN\">Google 隐私权政策</a>处理。下载、付款和设备备份由 Apple 按照 <a href=\"https://www.apple.com/legal/privacy/\">Apple 隐私政策</a>处理，或由 Google 处理。TeamEntry 不会为了金钱出售信息。</p>\n<h2>6. 保存与删除</h2>\n<p>TeamEntry 没有自己的服务器，也不保存来自本应用的个人信息。删除应用会删除保存在设备上的信息。广告信息的保存期限由 Google 的政策决定。</p>\n<h2>7. 儿童</h2>\n<p>本应用不面向13岁以下儿童。如果你认为有儿童的信息被发送，请通过下方邮箱告诉我们。</p>\n<h2>8. 变更与联系</h2>\n<p>如果本政策有变更，我们会在此公布，并注明新的生效日期。联系邮箱：{MAIL}</p>",
+  "aliases": [
+    "Yachu Go",
+    "Yacht Dice: Yachu Go"
+  ]
+}
